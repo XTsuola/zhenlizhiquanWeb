@@ -18,26 +18,19 @@
 
 <script lang="ts" setup>
 import router from "@/router";
-import img110 from "@/assets/yiji/110.jpg";
-import img100 from "@/assets/yiji/100.jpg";
-import img90 from "@/assets/yiji/90.jpg";
-import img85 from "@/assets/yiji/85.jpg";
-import img80 from "@/assets/yiji/80.jpg";
-import img60 from "@/assets/yiji/60.jpg";
-import img50 from "@/assets/yiji/50.jpg";
-import jiangli from "@/assets/yiji/jiangli.jpg";
-import other from "@/assets/yiji/1.jpg";
 
+const base = import.meta.env.BASE_URL;
 const sections = [
-    { title: "101-110层遗迹", src: img110 },
-    { title: "91-100层遗迹", src: img100 },
-    { title: "86-90层遗迹", src: img90 },
-    { title: "80-85层遗迹", src: img85 },
-    { title: "60-80层遗迹", src: img80 },
-    { title: "50-60层遗迹", src: img60 },
-    { title: "40-50层遗迹", src: img50 },
-    { title: "遗迹暴击奖励图", src: jiangli },
-    { title: "其他遗迹", src: other },
+    { title: "111-120层遗迹", src: `${base}yiji/120.jpg` },
+    { title: "101-110层遗迹", src: `${base}yiji/110.jpg` },
+    { title: "91-100层遗迹", src: `${base}yiji/100.jpg` },
+    { title: "86-90层遗迹", src: `${base}yiji/90.jpg` },
+    { title: "80-85层遗迹", src: `${base}yiji/85.jpg` },
+    { title: "60-80层遗迹", src: `${base}yiji/80.jpg` },
+    { title: "50-60层遗迹", src: `${base}yiji/60.jpg` },
+    { title: "40-50层遗迹", src: `${base}yiji/50.jpg` },
+    { title: "遗迹暴击奖励图", src: `${base}yiji/jiangli.jpg` },
+    { title: "其他遗迹", src: `${base}yiji/1.jpg` },
 ];
 
 function openImage(src: string) {

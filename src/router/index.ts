@@ -15,6 +15,7 @@ const ADMIN_GUARD_PATHS = [
   { path: "/questionAdmin", superOnly: true },
   { path: "/answerAdmin", superOnly: true },
   { path: "/skinDiyAdmin", superOnly: true },
+  { path: "/moheAdmin", superOnly: false },
   // { path: "/jinzhusai", superOnly: false }
 ] as const;
 
@@ -62,6 +63,17 @@ const routeList: RouteRecordRaw[] = [
     path: "/yiji",
     name: "yiji",
     component: () => import("@/views/source/yiji.vue")
+  },
+  {
+    path: "/mohe",
+    name: "mohe",
+    component: () => import("@/views/source/mohe.vue")
+  },
+  {
+    path: "/moheAdmin",
+    name: "moheAdmin",
+    component: () => import("@/views/source/mohe.vue"),
+    meta: { moheManage: true }
   },
   {
     path: "/resourceCard",

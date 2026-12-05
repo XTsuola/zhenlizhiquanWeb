@@ -3,12 +3,18 @@
 </template>
 
 <script lang="ts" setup>
+import { computed } from "vue";
+import { isAdmin } from "@/utils/admin";
+
 const tab = defineModel<string>({ required: true });
 
-const options = [
-    { label: "英雄统计", value: "stats" },
-    { label: "英雄评测", value: "review" }
-];
+const options = computed(() => {
+    const list = [{ label: "英雄统计", value: "stats" }];
+    if (isAdmin()) {
+        list.push({ label: "英雄评测", value: "review" });
+    }
+    return list;
+});
 </script>
 
 <style lang="less" scoped>

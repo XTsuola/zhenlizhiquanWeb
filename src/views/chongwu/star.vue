@@ -14,8 +14,8 @@
 <script lang="ts" setup>
 import { ref, onMounted, onBeforeUnmount } from "vue";
 import router from "@/router";
-import starImg from "@/assets/yiji/chongwu.jpg";
 
+const starImg = `${import.meta.env.BASE_URL}yiji/chongwu.jpg`;
 const width = ref("100%");
 const mql = window.matchMedia("(max-width: 768px)");
 

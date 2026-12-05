@@ -56,49 +56,49 @@ const zhenyinNameList: ZhenyinItem[] = [{
     name_cn: "帝国",
     name_en: "simangdiguo",
     color: "#e69500",
-    touxiang: new URL("@/assets/fengmian/simangdiguo.jpg", import.meta.url).href,
+    touxiang: `${import.meta.env.BASE_URL}fengmian/simangdiguo.jpg`,
     tubiao: new URL("@/assets/zhongzu/simangdiguo.png", import.meta.url).href
 }, {
     id: 2,
     name_cn: "隐秘",
     name_en: "yinmizhe",
     color: "#8a2be2",
-    touxiang: new URL("@/assets/fengmian/yinmizhe.jpg", import.meta.url).href,
+    touxiang: `${import.meta.env.BASE_URL}fengmian/yinmizhe.jpg`,
     tubiao: new URL("@/assets/zhongzu/yinmizhe.png", import.meta.url).href
 }, {
     id: 3,
     name_cn: "禅意",
     name_en: "chanyigu",
     color: "#2e8b57",
-    touxiang: new URL("@/assets/fengmian/chanyigu.jpg", import.meta.url).href,
+    touxiang: `${import.meta.env.BASE_URL}fengmian/chanyigu.jpg`,
     tubiao: new URL("@/assets/zhongzu/chanyigu.png", import.meta.url).href
 }, {
     id: 4,
     name_cn: "海港",
     name_en: "tiantanggang",
     color: "#1a6fa5",
-    touxiang: new URL("@/assets/fengmian/tiantanggang.jpg", import.meta.url).href,
+    touxiang: `${import.meta.env.BASE_URL}fengmian/tiantanggang.jpg`,
     tubiao: new URL("@/assets/zhongzu/tiantanggang.png", import.meta.url).href
 }, {
     id: 5,
     name_cn: "炼狱",
     name_en: "lianyushenyuan",
     color: "#c01b10",
-    touxiang: new URL("@/assets/fengmian/lianyushenyuan.jpg", import.meta.url).href,
+    touxiang: `${import.meta.env.BASE_URL}fengmian/lianyushenyuan.jpg`,
     tubiao: new URL("@/assets/zhongzu/lianyushenyuan.png", import.meta.url).href
 }, {
     id: 6,
     name_cn: "蛮石",
     name_en: "manshikuangye",
     color: "#8b5a2b",
-    touxiang: new URL("@/assets/fengmian/manshikuangye.jpg", import.meta.url).href,
+    touxiang: `${import.meta.env.BASE_URL}fengmian/manshikuangye.jpg`,
     tubiao: new URL("@/assets/zhongzu/manshikuangye.png", import.meta.url).href
 }, {
     id: 7,
     name_cn: "冬神",
     name_en: "dongshenshitu",
     color: "#0290b5",
-    touxiang: new URL("@/assets/fengmian/dongshenshitu.jpg", import.meta.url).href,
+    touxiang: `${import.meta.env.BASE_URL}fengmian/dongshenshitu.jpg`,
     tubiao: new URL("@/assets/zhongzu/dongshenshitu.png", import.meta.url).href
 }];
 const TOOL_COLORS = ["#4f9bc4", "#45a8b0", "#5a8fc0", "#6a9bb0"];
@@ -174,11 +174,10 @@ const whereList: WhereItem[] = [{
     bgColor: TOOL_COLORS[1],
     log: "查询英雄"
 }, {
-    name: "英雄评测",
-    url: "/heroList",
-    query: { tab: "review" },
+    name: "魔盒通关",
+    url: "/mohe",
     bgColor: TOOL_COLORS[2],
-    log: "英雄评测"
+    log: "魔盒通关"
 },
 // { name: "金主赛", url: "/jinzhusai", bgColor: TOOL_COLORS[2], log: "金主赛" },
 {

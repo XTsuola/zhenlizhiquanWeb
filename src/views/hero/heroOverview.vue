@@ -7,7 +7,7 @@
             </div>
             <div class="head-actions">
                 <a-button size="small" type="primary" :loading="exporting" @click="exportImage">导出图片</a-button>
-                <a-button size="small" type="primary" ghost @click="goReview">雷达评测</a-button>
+                <a-button v-if="canReview" size="small" type="primary" ghost @click="goReview">雷达评测</a-button>
                 <a-button size="small" @click="goBack">返回</a-button>
             </div>
         </header>
@@ -94,6 +94,7 @@ import {
     type ReviewAxisKey
 } from "@/data/heroData/review";
 import router from "@/router";
+import { isAdmin } from "@/utils/admin";
 import iconEmpire from "@/assets/zhongzu/simangdiguo.png";
 import iconYinmi from "@/assets/zhongzu/yinmizhe.png";
 import iconChanyi from "@/assets/zhongzu/chanyigu.png";
@@ -103,6 +104,7 @@ import iconManshi from "@/assets/zhongzu/manshikuangye.png";
 import iconDongshen from "@/assets/zhongzu/dongshenshitu.png";
 
 const tab = defineModel<string>("tab", { required: true });
+const canReview = isAdmin();
 
 type ScoreAxis = {
     key: Exclude<ReviewAxisKey, "sample">;

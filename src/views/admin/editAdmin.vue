@@ -54,6 +54,8 @@ const allMenuList = [
     { name: "查询评级", path: "/gradeOutline", color: "#8b6b4a", roles: ["super", "normal"] },
     // { name: "魔塔小游戏", path: "/game/mota", color: "#6b4a8b", roles: ["super", "normal"] },
     { name: "金主赛", path: "/jinzhusai", color: "#c9a227", roles: ["super", "normal"] },
+    { name: "英雄评测", path: "/heroList?tab=review", color: "#4a7c59", roles: ["super", "normal"] },
+    { name: "魔盒通关", path: "/moheAdmin", color: "#5b7c99", roles: ["super", "normal"] },
 ];
 
 const visibleMenu = computed(() => {
@@ -96,6 +98,12 @@ function logout() {
 }
 
 function goAdmin(path: string) {
+    if (path.includes("?")) {
+        const [pathname, search = ""] = path.split("?");
+        const query = Object.fromEntries(new URLSearchParams(search).entries());
+        router.push({ path: pathname, query });
+        return;
+    }
     router.push(path);
 }
 

@@ -33,7 +33,7 @@ export const clearAdminRole = () => {
 };
 
 /** 普通管理员可访问的路径 */
-export const NORMAL_ADMIN_PATHS = ["/msgDetail", "/cardGrade", "/gradeOutline", "/admin"] as const;
+export const NORMAL_ADMIN_PATHS = ["/msgDetail", "/cardGrade", "/gradeOutline", "/moheAdmin", "/admin"] as const;
 
 export const canAccessAdminPath = (path: string) => {
   if (isSuperAdmin()) return true;
