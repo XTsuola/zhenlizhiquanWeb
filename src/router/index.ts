@@ -70,8 +70,19 @@ const routeList: RouteRecordRaw[] = [
     component: () => import("@/views/source/mohe.vue")
   },
   {
+    path: "/mohe/:heroKey",
+    name: "moheDetail",
+    component: () => import("@/views/source/mohe.vue")
+  },
+  {
     path: "/moheAdmin",
     name: "moheAdmin",
+    component: () => import("@/views/source/mohe.vue"),
+    meta: { moheManage: true }
+  },
+  {
+    path: "/moheAdmin/:heroKey",
+    name: "moheAdminDetail",
     component: () => import("@/views/source/mohe.vue"),
     meta: { moheManage: true }
   },

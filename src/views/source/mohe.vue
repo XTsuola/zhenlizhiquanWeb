@@ -46,19 +46,48 @@
                             <div class="name">{{ current.name }}</div>
                             <div class="key">通关阵容 · {{ current.count }} 次</div>
                         </div>
-                        <a-button
-                            v-if="canManage"
-                            size="small"
-                            :loading="uploadingId === current.id"
-                            @click="triggerUpload(current)"
-                        >
-                            上传
-                        </a-button>
+                        <div class="detail-actions">
+                            <a-button
+                                v-if="current.images.length && previewAll"
+                                size="small"
+                                @click="previewAll = false"
+                            >
+                                返回名称列表
+                            </a-button>
+                            <a-button
+                                v-if="current.images.length && !previewAll"
+                                size="small"
+                                type="primary"
+                                ghost
+                                @click="previewAll = true"
+                            >
+                                预览全部图片
+                            </a-button>
+                            <a-button
+                                v-if="canManage"
+                                size="small"
+                                :loading="uploadingId === current.id"
+                                @click="triggerUpload(current)"
+                            >
+                                上传
+                            </a-button>
+                        </div>
                     </div>
-                    <div v-if="current.images.length" class="img-list">
-                        <div v-for="(img, index) in current.images" :key="img.id || img.url" class="img-card">
-                            <div class="img-head">
-                                <div class="img-title">{{ img.name || `阵容${index + 1}` }}</div>
+
+                    <template v-if="!current.images.length">
+                        <div class="empty">
+                            {{ canManage ? "该英雄暂无通关图，可点击上传" : "该英雄暂无通关图" }}
+                        </div>
+                    </template>
+
+                    <!-- 默认：名称列表，点击直接打开图片 -->
+                    <template v-else-if="!previewAll">
+                        <div class="name-list">
+                            <div v-for="(img, index) in current.images" :key="img.id || img.url" class="name-row">
+                                <button type="button" class="name-main" @click="openImage(img.url)">
+                                    <span class="name-index">{{ index + 1 }}</span>
+                                    <span class="name-text">{{ displayImageName(img, index) }}</span>
+                                </button>
                                 <a-button
                                     v-if="canManage"
                                     size="small"
@@ -69,15 +98,37 @@
                                     删除
                                 </a-button>
                             </div>
-                            <button type="button" class="img-btn" @click="openImage(img.url)">
-                                <img :src="img.url" :alt="img.name || `${current.name} ${index + 1}`" loading="lazy" />
-                            </button>
                         </div>
-                    </div>
-                    <div v-else class="empty">
-                        {{ canManage ? "该英雄暂无通关图，可点击上传" : "该英雄暂无通关图" }}
-                    </div>
-                    <div v-if="current.images.length" class="hint">点击图片可查看大图</div>
+                        <div class="hint">点击名称直接打开图片，或点上方「预览全部图片」</div>
+                    </template>
+
+                    <!-- 预览全部图片 -->
+                    <template v-else>
+                        <div class="img-list">
+                            <div v-for="(img, index) in current.images" :key="img.id || img.url" class="img-card">
+                                <div class="img-head">
+                                    <div class="img-title">{{ displayImageName(img, index) }}</div>
+                                    <a-button
+                                        v-if="canManage"
+                                        size="small"
+                                        danger
+                                        :loading="deletingId === img.id"
+                                        @click="removeImage(img)"
+                                    >
+                                        删除
+                                    </a-button>
+                                </div>
+                                <button type="button" class="img-btn" @click="openImage(img.url)">
+                                    <img
+                                        :src="img.url"
+                                        :alt="img.name || `${current.name} ${index + 1}`"
+                                        loading="lazy"
+                                    />
+                                </button>
+                            </div>
+                        </div>
+                        <div class="hint">点击图片可查看大图</div>
+                    </template>
                 </section>
             </template>
         </a-spin>
@@ -114,7 +165,7 @@
 </template>
 
 <script lang="ts" setup>
-import { computed, onMounted, ref } from "vue";
+import { computed, onMounted, ref, watch } from "vue";
 import { Modal, message } from "ant-design-vue";
 import { useRoute } from "vue-router";
 import router from "@/router";
@@ -142,15 +193,18 @@ const API_BASE = import.meta.env.VITE_APP_BASE_URL;
 const IMG_PREFIX = API_BASE + "heroImg";
 
 const route = useRoute();
+const listPath = computed(() => (String(route.path).startsWith("/moheAdmin") ? "/moheAdmin" : "/mohe"));
 const canManage = computed(
-    () => Boolean(route.meta.moheManage) && isAdmin() && route.path === "/moheAdmin"
+    () => Boolean(route.meta.moheManage) && isAdmin() && listPath.value === "/moheAdmin"
 );
+const routeHeroKey = computed(() => String(route.params.heroKey || "").trim());
 
 const loading = ref(true);
 const uploadingId = ref<number | null>(null);
 const deletingId = ref<number | null>(null);
 const heroes = ref<MoheItem[]>([]);
 const current = ref<MoheItem | null>(null);
+const previewAll = ref(false);
 const fileInputRef = ref<HTMLInputElement | null>(null);
 const pendingUpload = ref<MoheItem | null>(null);
 const pendingFile = ref<File | null>(null);
@@ -159,6 +213,11 @@ const uploadName = ref("");
 
 function avatarUrl(img: string) {
     return IMG_PREFIX + img;
+}
+
+function displayImageName(img: MoheImageItem, index: number) {
+    const base = img.name || `阵容${index + 1}`;
+    return index === 0 ? `${base}（首通）` : base;
 }
 
 function absImageUrl(url: string) {
@@ -205,9 +264,25 @@ function patchHero(item: MoheItem) {
             (a, b) => b.count - a.count || a.id - b.id
         );
     }
-    if (current.value?.id === item.id) {
-        current.value = item;
+    syncCurrentFromRoute();
+}
+
+function syncCurrentFromRoute() {
+    const key = routeHeroKey.value;
+    if (!key) {
+        current.value = null;
+        previewAll.value = false;
+        return;
     }
+    const hit = heroes.value.find((h) => h.heroKey === key);
+    if (!hit) {
+        current.value = null;
+        return;
+    }
+    if (current.value?.id !== hit.id) {
+        previewAll.value = false;
+    }
+    current.value = hit;
 }
 
 async function loadList() {
@@ -219,9 +294,10 @@ async function loadList() {
             return;
         }
         heroes.value = (res.data.data || []).map(normalizeItem);
-        if (current.value) {
-            const latest = heroes.value.find((h) => h.id === current.value?.id);
-            current.value = latest || null;
+        syncCurrentFromRoute();
+        if (routeHeroKey.value && !current.value) {
+            message.warning("未找到该英雄通关数据");
+            router.replace(listPath.value);
         }
     } catch {
         message.error("加载魔盒通关失败");
@@ -231,11 +307,13 @@ async function loadList() {
 }
 
 function openHero(item: MoheItem) {
-    current.value = item;
+    previewAll.value = false;
+    router.push(`${listPath.value}/${item.heroKey}`);
 }
 
 function backToList() {
-    current.value = null;
+    previewAll.value = false;
+    router.push(listPath.value);
 }
 
 function openImage(src: string) {
@@ -243,7 +321,7 @@ function openImage(src: string) {
 }
 
 function goBack() {
-    if (current.value) {
+    if (routeHeroKey.value) {
         backToList();
         return;
     }
@@ -283,6 +361,9 @@ function removeImage(img: MoheImageItem) {
                 }
                 const updated = normalizeItem(res.data.data);
                 patchHero(updated);
+                if (!updated.images.length) {
+                    previewAll.value = false;
+                }
                 message.success("删除成功");
             } catch {
                 // request interceptor already toasts
@@ -352,6 +433,10 @@ async function confirmUpload() {
         uploadingId.value = null;
     }
 }
+
+watch(routeHeroKey, () => {
+    syncCurrentFromRoute();
+});
 
 onMounted(() => {
     loadList();
@@ -490,6 +575,69 @@ onMounted(() => {
     align-items: center;
     gap: 12px;
     margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.detail-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.name-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.name-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.name-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid #e8ebf0;
+    border-radius: 8px;
+    background: #f8fafc;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.15s ease;
+
+    &:active {
+        background: #eef2f7;
+    }
+}
+
+.name-index {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    background: #e2e8f0;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 650;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.name-text {
+    min-width: 0;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #1f2937;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .img-list {
