@@ -9258,7 +9258,7 @@ export const data: CardData[] = [
         "name": "传记·猛兽哮谷",
         "zhenyin": 7,
         "quality": 2,
-        "cost": 5,
+        "cost": 4,
         "type": 3,
         "img": "/dongshenshitu/zhuanji_mengshouxiaogu.jpg",
         "grade": "[1]",
