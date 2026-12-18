@@ -50,6 +50,11 @@ const routeList: RouteRecordRaw[] = [
     component: () => import("@/views/zhongzu/cardOutlineList.vue")
   },
   {
+    path: "/cardLv26",
+    name: "cardLv26",
+    component: () => import("@/views/zhongzu/cardLv26.vue")
+  },
+  {
     path: "/shenqi",
     name: "shenqi",
     component: () => import("@/views/shenqi/index.vue")
@@ -215,6 +220,11 @@ const routeList: RouteRecordRaw[] = [
     path: "/gameAnalysis/playerDetail",
     name: "gameAnalysisPlayerDetail",
     component: () => import("@/views/shijiesai/gameAnalysis/index7.vue")
+  },
+  {
+    path: "/gameAnalysis/zhanliRank",
+    name: "gameAnalysisZhanliRank",
+    component: () => import("@/views/shijiesai/gameAnalysis/index9.vue")
   },
   {
     path: "/cardsList",

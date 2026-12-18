@@ -78,8 +78,8 @@ const nowZhanquList = buildZhanquOptions(gameType);
 const heroSelect = ref<{ label: string; value: number }[]>([]);
 const zhanqu = ref<number>();
 const changci = ref<number>();
-const aInfo = reactive<XuanshouInfoType>({ name: "", kedu: undefined, hero: [] });
-const bInfo = reactive<XuanshouInfoType>({ name: "", kedu: undefined, hero: [] });
+const aInfo = reactive<XuanshouInfoType>({ name: "", zhanli: undefined, hero: [] });
+const bInfo = reactive<XuanshouInfoType>({ name: "", zhanli: undefined, hero: [] });
 const shengfuList = ref<number[]>([]);
 
 const matchRows = computed(() =>
@@ -122,10 +122,10 @@ function getshijiesaiDetail() {
     changci.value = data.no % 100;
     aInfo.name = data.AInfo.name;
     aInfo.hero = data.AInfo.hero;
-    aInfo.kedu = data.AInfo.kedu;
+    aInfo.zhanli = data.AInfo.zhanli;
     bInfo.name = data.BInfo.name;
     bInfo.hero = data.BInfo.hero;
-    bInfo.kedu = data.BInfo.kedu;
+    bInfo.zhanli = data.BInfo.zhanli;
     shengfuList.value = data.shengfuList;
 }
 

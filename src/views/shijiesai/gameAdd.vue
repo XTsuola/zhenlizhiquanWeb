@@ -83,7 +83,8 @@ import { ref, reactive, computed, onMounted } from "vue";
 import { message } from "ant-design-vue";
 import { zhanquList, changciList, shengfuSelect } from "@/utils/func";
 import { getHeroList } from "@/api/hero";
-import { saveShijiesaiInfo, shijiesaiSelect, type SaveShijiesaiInfoType, type XuanshouInfoType } from "@/api/shijiesai";
+import { saveShijiesaiInfo, type SaveShijiesaiInfoType, type XuanshouInfoType } from "@/api/shijiesai";
+import { shijiesaiData } from "@/data/shijiesaiData/all";
 import router from "@/router";
 import DetailPlayer from "../model/detailPalyer.vue";
 
@@ -102,8 +103,8 @@ const saving = ref(false);
 const heroSelect = ref<{ label: string; value: number }[]>([]);
 const zhanqu = ref<number>();
 const changci = ref<number>();
-const aInfo = reactive<XuanshouInfoType>({ name: undefined, kedu: undefined, hero: [] });
-const bInfo = reactive<XuanshouInfoType>({ name: undefined, kedu: undefined, hero: [] });
+const aInfo = reactive<XuanshouInfoType>({ name: undefined, zhanli: undefined, hero: [] });
+const bInfo = reactive<XuanshouInfoType>({ name: undefined, zhanli: undefined, hero: [] });
 const shengfuList = ref<number[]>([]);
 const nowShengfu = ref<number>();
 const xuanshouList = ref<any[]>([]);
@@ -198,13 +199,11 @@ function goBack() {
     router.push("/gameList");
 }
 
-async function getSelect() {
-    const res = await shijiesaiSelect(parseInt(gameType as string));
-    if (res.status == 200) {
-        xuanshouList.value = res.data.data
-            .filter((e: any) => e.no % 100 >= 1 && e.no % 100 <= 4)
-            .map((e: any) => ({ id: e.id, no: e.no, AInfo: e.AInfo, BInfo: e.BInfo }));
-    }
+function getSelect() {
+    const gt = parseInt(gameType as string);
+    xuanshouList.value = shijiesaiData
+        .filter((e: any) => Math.floor(e.no / 10000) === gt && e.no % 100 >= 1 && e.no % 100 <= 4)
+        .map((e: any) => ({ id: e.id, no: e.no, AInfo: e.AInfo, BInfo: e.BInfo }));
 }
 
 function getZhanqu() {
@@ -222,20 +221,21 @@ function getInfo(type: number) {
             xuanshouSelect.value.push({
                 label: list[i].AInfo.name,
                 value: 2 * i,
-                kedu: list[i].AInfo.kedu,
+                zhanli: list[i].AInfo.zhanli,
                 hero: list[i].AInfo.hero
             });
             xuanshouSelect.value.push({
                 label: list[i].BInfo.name,
                 value: 2 * i + 1,
-                kedu: list[i].BInfo.kedu,
+                zhanli: list[i].BInfo.zhanli,
                 hero: list[i].BInfo.hero
             });
         }
     } else {
         disabledFlag.value = false;
     }
-    aInfo.name = aInfo.kedu = bInfo.name = bInfo.kedu = undefined;
+    aInfo.name = bInfo.name = undefined;
+    aInfo.zhanli = bInfo.zhanli = undefined;
     aInfo.hero = [];
     bInfo.hero = [];
 }
@@ -245,7 +245,7 @@ function getXuanshou(e: number, type: number) {
     if (!item) return;
     const target = type == 1 ? aInfo : bInfo;
     target.name = item.label;
-    target.kedu = item.kedu;
+    target.zhanli = item.zhanli;
     target.hero = item.hero;
 }
 

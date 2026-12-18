@@ -109,18 +109,6 @@ export const changciList = optionsFrom([
   ["冠军赛", 8]
 ]);
 
-export const keduList = optionsFrom([
-  ["顶氪", 9],
-  ["巨氪", 8],
-  ["大氪", 7],
-  ["中大氪", 6],
-  ["中氪", 5],
-  ["中低氪", 4],
-  ["低氪", 3],
-  ["微氪", 2],
-  ["零氪", 1]
-]);
-
 export const shengfuSelect = optionsFrom([
   ["战胜", 1],
   ["战败", 2],

@@ -122,6 +122,8 @@ const shouldHideGrade = computed(
         prop.hideGrade === true ||
         route.name === "cardOutline" ||
         route.path === "/cardOutline" ||
+        route.name === "cardLv26" ||
+        route.path === "/cardLv26" ||
         route.name === "zhongzu" ||
         route.path === "/zhongzu"
 );

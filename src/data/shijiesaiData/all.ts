@@ -1,8 +1,8 @@
 ﻿/**
 id：比赛ID
 no：比赛序号、后面4位数代表01战区01局、其中后面2位的01-04代表8强赛ABCD、05-06代表4强赛、07代表季军赛、08代表冠军赛最前面数字代表第几次大比赛，例如：70101代表第7次世界赛第1战区八强赛A
-AInfo：代表A/左边选手、其中name：选手名称、kedu：选手氪金度越高代表氪金度越高、hero：选手英雄池其中是英雄id
-BInfo：代表B/右边选手、其中name：选手名称、kedu：选手氪金度越高代表氪金度越高、hero：选手英雄池其中是英雄id
+AInfo：代表A/左边选手、其中name：选手名称、zhanli：战力、hero：选手英雄池其中是英雄id
+BInfo：代表B/右边选手、其中name：选手名称、zhanli：战力、hero：选手英雄池其中是英雄id
 shengfuList：对局胜负详情：1:左边胜利/右边失败、2:左边失败/右边胜利、0:无效·对局
  */
 export const shijiesaiData = [
@@ -11,7 +11,7 @@ export const shijiesaiData = [
         "no": 70101,
         "AInfo": {
             "name": "31-官洪江",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 2,
@@ -21,7 +21,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "27-罗昊",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 40,
@@ -43,7 +43,7 @@ export const shijiesaiData = [
         "no": 70102,
         "AInfo": {
             "name": "31萌新",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -53,7 +53,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "11桐人",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 2,
                 30,
@@ -75,7 +75,7 @@ export const shijiesaiData = [
         "no": 70103,
         "AInfo": {
             "name": "19孙",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 13,
@@ -85,7 +85,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "12蛮族信仰已灭",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 6,
                 13,
@@ -110,7 +110,7 @@ export const shijiesaiData = [
         "no": 70104,
         "AInfo": {
             "name": "3Luffy",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -120,7 +120,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "狗宁",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 33,
@@ -141,7 +141,7 @@ export const shijiesaiData = [
         "no": 70105,
         "AInfo": {
             "name": "27-罗浩",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 40,
@@ -151,7 +151,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "11-桐人",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 2,
                 30,
@@ -176,7 +176,7 @@ export const shijiesaiData = [
         "no": 70106,
         "AInfo": {
             "name": "12-蛮族信仰已灭",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 6,
                 13,
@@ -186,7 +186,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 33,
@@ -209,7 +209,7 @@ export const shijiesaiData = [
         "no": 70107,
         "AInfo": {
             "name": "27-罗浩",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 40,
@@ -219,7 +219,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "12-蛮族信仰已灭",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 6,
                 13,
@@ -244,7 +244,7 @@ export const shijiesaiData = [
         "no": 70108,
         "AInfo": {
             "name": "11-桐人",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 2,
                 30,
@@ -254,7 +254,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 33,
@@ -277,7 +277,7 @@ export const shijiesaiData = [
         "no": 70201,
         "AInfo": {
             "name": "34神经蛙",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 13,
                 22,
@@ -287,7 +287,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "43不如氪金",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 7,
                 5,
@@ -311,7 +311,7 @@ export const shijiesaiData = [
         "no": 70202,
         "AInfo": {
             "name": "43-力哥",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 29,
@@ -321,7 +321,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "58-略懂",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 37,
                 32,
@@ -342,7 +342,7 @@ export const shijiesaiData = [
         "no": 70203,
         "AInfo": {
             "name": "49冬神下水道",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 7,
@@ -352,7 +352,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41异界-淘金者",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 38,
                 4,
@@ -375,7 +375,7 @@ export const shijiesaiData = [
         "no": 70204,
         "AInfo": {
             "name": "50-游戏小助手5",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 3,
@@ -385,7 +385,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "62-。。。",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 22,
@@ -407,7 +407,7 @@ export const shijiesaiData = [
         "no": 70205,
         "AInfo": {
             "name": "43-*甲",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 7,
                 5,
@@ -417,7 +417,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "58-略懂",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 37,
                 32,
@@ -441,7 +441,7 @@ export const shijiesaiData = [
         "no": 70206,
         "AInfo": {
             "name": "41-fat",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 38,
                 4,
@@ -451,7 +451,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "50-游戏小助手5",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 3,
@@ -472,7 +472,7 @@ export const shijiesaiData = [
         "no": 70207,
         "AInfo": {
             "name": "58-略懂",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 37,
                 32,
@@ -482,7 +482,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "50-游戏小助手5",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 3,
@@ -506,7 +506,7 @@ export const shijiesaiData = [
         "no": 70208,
         "AInfo": {
             "name": "43-不如氪金",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 7,
                 5,
@@ -516,7 +516,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-fat",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 38,
                 4,
@@ -539,7 +539,7 @@ export const shijiesaiData = [
         "no": 70301,
         "AInfo": {
             "name": "69桌一塑业",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 5,
                 4,
@@ -549,7 +549,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "65向罗超",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 9,
                 36,
@@ -570,7 +570,7 @@ export const shijiesaiData = [
         "no": 70302,
         "AInfo": {
             "name": "83行云流水",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 35,
                 4,
@@ -580,7 +580,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75Luo",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 9,
@@ -603,7 +603,7 @@ export const shijiesaiData = [
         "no": 70303,
         "AInfo": {
             "name": "68污鸭",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 40,
                 30,
@@ -613,7 +613,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "91李果",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 22,
                 13,
@@ -636,7 +636,7 @@ export const shijiesaiData = [
         "no": 70304,
         "AInfo": {
             "name": "69伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 5,
@@ -646,7 +646,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "65徐梁",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 33,
@@ -669,7 +669,7 @@ export const shijiesaiData = [
         "no": 70305,
         "AInfo": {
             "name": "69 桌一塑业",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 5,
                 4,
@@ -679,7 +679,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75 Luo",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 9,
@@ -702,7 +702,7 @@ export const shijiesaiData = [
         "no": 70306,
         "AInfo": {
             "name": "91 李果",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 22,
                 13,
@@ -712,7 +712,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "69 伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 5,
@@ -737,7 +737,7 @@ export const shijiesaiData = [
         "no": 70307,
         "AInfo": {
             "name": "69 卓一塑业",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 5,
                 4,
@@ -747,7 +747,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "69 伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 5,
@@ -771,7 +771,7 @@ export const shijiesaiData = [
         "no": 70308,
         "AInfo": {
             "name": "75 Luo",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 9,
@@ -781,7 +781,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "91 李果",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 22,
                 13,
@@ -805,7 +805,7 @@ export const shijiesaiData = [
         "no": 70401,
         "AInfo": {
             "name": "119我裂开了",
-            "kedu": 2,
+            "zhanli": 2,
             "hero": [
                 22,
                 2,
@@ -815,7 +815,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110老黄瓜",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 34,
@@ -837,7 +837,7 @@ export const shijiesaiData = [
         "no": 70402,
         "AInfo": {
             "name": "119 逆光",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 6,
@@ -847,7 +847,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "108 圣西罗",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 12,
@@ -871,7 +871,7 @@ export const shijiesaiData = [
         "no": 70403,
         "AInfo": {
             "name": "117不过须臾",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 25,
@@ -881,7 +881,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110风间猫",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 34,
@@ -904,7 +904,7 @@ export const shijiesaiData = [
         "no": 70404,
         "AInfo": {
             "name": "105浅忆",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 12,
                 1,
@@ -914,7 +914,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "119 蛋袍暴君",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 3,
                 34,
@@ -935,7 +935,7 @@ export const shijiesaiData = [
         "no": 70405,
         "AInfo": {
             "name": "110服 九亿少女的梦",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 34,
@@ -945,7 +945,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "119服 逆光 逐",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 13,
                 6,
@@ -969,7 +969,7 @@ export const shijiesaiData = [
         "no": 70406,
         "AInfo": {
             "name": "110 风间猫",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 34,
@@ -979,7 +979,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "105 帝国之拳",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 12,
                 1,
@@ -1001,7 +1001,7 @@ export const shijiesaiData = [
         "no": 70407,
         "AInfo": {
             "name": "119 逆光",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 6,
@@ -1011,7 +1011,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "105 圣母之拳",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 12,
                 1,
@@ -1035,7 +1035,7 @@ export const shijiesaiData = [
         "no": 70408,
         "AInfo": {
             "name": "110 老黄瓜",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 34,
@@ -1045,7 +1045,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110风间猫",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 34,
@@ -1066,7 +1066,7 @@ export const shijiesaiData = [
         "no": 70501,
         "AInfo": {
             "name": "KB",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 34,
@@ -1076,7 +1076,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "段",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -1097,7 +1097,7 @@ export const shijiesaiData = [
         "no": 70502,
         "AInfo": {
             "name": "木轩",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 34,
                 9,
@@ -1107,7 +1107,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "开飞机的贝塔",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 38,
                 29,
@@ -1130,7 +1130,7 @@ export const shijiesaiData = [
         "no": 70503,
         "AInfo": {
             "name": "大核桃",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 37,
@@ -1140,7 +1140,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "No1.Mr",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 16,
                 24,
@@ -1164,7 +1164,7 @@ export const shijiesaiData = [
         "no": 70504,
         "AInfo": {
             "name": "WZ",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 9,
                 13,
@@ -1174,7 +1174,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "#",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 1,
@@ -1195,7 +1195,7 @@ export const shijiesaiData = [
         "no": 70505,
         "AInfo": {
             "name": "157-段",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -1205,7 +1205,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "150-开飞机的贝塔",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 38,
                 29,
@@ -1226,7 +1226,7 @@ export const shijiesaiData = [
         "no": 70506,
         "AInfo": {
             "name": "148-大核桃",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 37,
@@ -1236,7 +1236,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "129-旧城之下",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 9,
                 13,
@@ -1259,7 +1259,7 @@ export const shijiesaiData = [
         "no": 70507,
         "AInfo": {
             "name": "150-开飞机的贝塔",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 38,
                 29,
@@ -1269,7 +1269,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "148-大核桃",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 37,
@@ -1291,7 +1291,7 @@ export const shijiesaiData = [
         "no": 70508,
         "AInfo": {
             "name": "157-段",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -1301,7 +1301,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "129-旧城之下",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 9,
                 13,
@@ -1325,7 +1325,7 @@ export const shijiesaiData = [
         "no": 70601,
         "AInfo": {
             "name": "166 顾圆",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 13,
                 6,
@@ -1335,7 +1335,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "191 理解力",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 6,
                 13,
@@ -1356,7 +1356,7 @@ export const shijiesaiData = [
         "no": 70602,
         "AInfo": {
             "name": "165 郑桌华",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 9,
                 22,
@@ -1366,7 +1366,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "171 Lawren",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 5,
@@ -1387,7 +1387,7 @@ export const shijiesaiData = [
         "no": 70603,
         "AInfo": {
             "name": "184 吾魂因士",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 38,
                 29,
@@ -1397,7 +1397,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "170 阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -1418,7 +1418,7 @@ export const shijiesaiData = [
         "no": 70604,
         "AInfo": {
             "name": "166 阿白",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 36,
                 2,
@@ -1428,7 +1428,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "190 神秘人物",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 6,
                 13,
@@ -1450,7 +1450,7 @@ export const shijiesaiData = [
         "no": 70605,
         "AInfo": {
             "name": "166-顾圆（水貂兔",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 13,
                 6,
@@ -1460,7 +1460,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "171-Lawren",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 5,
@@ -1483,7 +1483,7 @@ export const shijiesaiData = [
         "no": 70606,
         "AInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -1493,7 +1493,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "166-阿白",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 36,
                 2,
@@ -1517,7 +1517,7 @@ export const shijiesaiData = [
         "no": 70607,
         "AInfo": {
             "name": "171-劳伦斯·Q",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 5,
@@ -1527,7 +1527,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "166-阿白",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 36,
                 2,
@@ -1550,7 +1550,7 @@ export const shijiesaiData = [
         "no": 70608,
         "AInfo": {
             "name": "166-顾圆（貂兔",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 13,
                 6,
@@ -1560,7 +1560,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -1583,7 +1583,7 @@ export const shijiesaiData = [
         "no": 70701,
         "AInfo": {
             "name": "泡泡跑的快",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 16,
                 11,
@@ -1593,7 +1593,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "袁俊",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 30,
@@ -1616,7 +1616,7 @@ export const shijiesaiData = [
         "no": 70702,
         "AInfo": {
             "name": "胡学超",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 39,
@@ -1626,7 +1626,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "杀破猪",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 2,
                 22,
@@ -1649,7 +1649,7 @@ export const shijiesaiData = [
         "no": 70703,
         "AInfo": {
             "name": "镇魂 CSI",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 11,
@@ -1659,7 +1659,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "电量不足",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 11,
@@ -1680,7 +1680,7 @@ export const shijiesaiData = [
         "no": 70704,
         "AInfo": {
             "name": "黑耀",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 22,
                 2,
@@ -1690,7 +1690,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "HY",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 16,
                 7,
@@ -1712,7 +1712,7 @@ export const shijiesaiData = [
         "no": 70705,
         "AInfo": {
             "name": "204-袁骏",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 22,
                 30,
@@ -1722,7 +1722,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "212-胡学超-*",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 29,
@@ -1745,7 +1745,7 @@ export const shijiesaiData = [
         "no": 70706,
         "AInfo": {
             "name": "206-电量不足",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 11,
@@ -1755,7 +1755,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "200-黑耀",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 22,
                 2,
@@ -1777,7 +1777,7 @@ export const shijiesaiData = [
         "no": 70707,
         "AInfo": {
             "name": "204 袁骏",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 30,
@@ -1787,7 +1787,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "200 黑耀",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 2,
@@ -1811,7 +1811,7 @@ export const shijiesaiData = [
         "no": 70708,
         "AInfo": {
             "name": "212 胡学超",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 29,
@@ -1821,7 +1821,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "206 电量不足",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 11,
@@ -1842,7 +1842,7 @@ export const shijiesaiData = [
         "no": 70801,
         "AInfo": {
             "name": "234 乱舞夜樱",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 11,
@@ -1852,7 +1852,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "255 X.A.Y",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 37,
                 3,
@@ -1873,7 +1873,7 @@ export const shijiesaiData = [
         "no": 70802,
         "AInfo": {
             "name": "232 不是我鸭",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 2,
@@ -1883,7 +1883,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "235 飚",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 34,
                 3,
@@ -1906,7 +1906,7 @@ export const shijiesaiData = [
         "no": 70803,
         "AInfo": {
             "name": "232 三火",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 22,
                 2,
@@ -1916,7 +1916,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234 律师",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -1937,7 +1937,7 @@ export const shijiesaiData = [
         "no": 70804,
         "AInfo": {
             "name": "232 33doin",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 15,
                 25,
@@ -1947,7 +1947,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "253 余月",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -1968,7 +1968,7 @@ export const shijiesaiData = [
         "no": 70805,
         "AInfo": {
             "name": "230 乱舞夜樱",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 11,
@@ -1978,7 +1978,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "不是我鸭",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 22,
                 2,
@@ -1999,7 +1999,7 @@ export const shijiesaiData = [
         "no": 70806,
         "AInfo": {
             "name": "234 律师",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -2009,7 +2009,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "253 余月",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -2030,7 +2030,7 @@ export const shijiesaiData = [
         "no": 70807,
         "AInfo": {
             "name": "232 不是我鸭",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 2,
@@ -2040,7 +2040,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "253 余月",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -2061,7 +2061,7 @@ export const shijiesaiData = [
         "no": 70808,
         "AInfo": {
             "name": "230 乱舞夜樱",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 11,
@@ -2071,7 +2071,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234 律师",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -2096,7 +2096,7 @@ export const shijiesaiData = [
         "no": 70901,
         "AInfo": {
             "name": "262 陈炜鹏",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 29,
@@ -2106,7 +2106,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281 太阳出来了",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 5,
@@ -2129,7 +2129,7 @@ export const shijiesaiData = [
         "no": 70902,
         "AInfo": {
             "name": "263 RE",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 2,
                 22,
@@ -2139,7 +2139,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "283 予晓",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -2161,7 +2161,7 @@ export const shijiesaiData = [
         "no": 70903,
         "AInfo": {
             "name": "257 北熙辰",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 22,
                 37,
@@ -2171,7 +2171,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265 阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 6,
@@ -2192,7 +2192,7 @@ export const shijiesaiData = [
         "no": 70904,
         "AInfo": {
             "name": "257 魔翼影刻",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 1,
                 12,
@@ -2202,7 +2202,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "神1487101394",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 1,
                 5,
@@ -2224,7 +2224,7 @@ export const shijiesaiData = [
         "no": 70905,
         "AInfo": {
             "name": "281 太阳出来了",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 5,
@@ -2234,7 +2234,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "263 RE.",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 2,
                 22,
@@ -2256,7 +2256,7 @@ export const shijiesaiData = [
         "no": 70906,
         "AInfo": {
             "name": "265 阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 6,
@@ -2266,7 +2266,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": " 281 神1487101394",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 1,
                 5,
@@ -2288,7 +2288,7 @@ export const shijiesaiData = [
         "no": 70907,
         "AInfo": {
             "name": "263 RE.",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 2,
                 22,
@@ -2298,7 +2298,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281 神1487101394",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 1,
                 5,
@@ -2321,7 +2321,7 @@ export const shijiesaiData = [
         "no": 70908,
         "AInfo": {
             "name": "281 太阳出来了",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 5,
@@ -2331,7 +2331,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265 阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 6,
@@ -2353,7 +2353,7 @@ export const shijiesaiData = [
         "no": 71001,
         "AInfo": {
             "name": "292 舒适圈",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 35,
@@ -2363,7 +2363,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318 hy",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 3,
                 34,
@@ -2385,7 +2385,7 @@ export const shijiesaiData = [
         "no": 71002,
         "AInfo": {
             "name": "311 大黑鱼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 39,
@@ -2395,7 +2395,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "303 徐yang",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 3,
                 34,
@@ -2416,7 +2416,7 @@ export const shijiesaiData = [
         "no": 71003,
         "AInfo": {
             "name": "310 晨晨",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -2426,7 +2426,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "298 H......",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -2449,7 +2449,7 @@ export const shijiesaiData = [
         "no": 71004,
         "AInfo": {
             "name": "296 听故事的人",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 37,
@@ -2459,7 +2459,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318 糯米糍糍",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 6,
@@ -2481,7 +2481,7 @@ export const shijiesaiData = [
         "no": 71005,
         "AInfo": {
             "name": "292 舒适圈",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 35,
@@ -2491,7 +2491,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "311 大黑鱼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 39,
@@ -2513,7 +2513,7 @@ export const shijiesaiData = [
         "no": 71006,
         "AInfo": {
             "name": "298 H...",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -2523,7 +2523,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318 糯米糍糍",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 6,
@@ -2547,7 +2547,7 @@ export const shijiesaiData = [
         "no": 71007,
         "AInfo": {
             "name": "311 大黑鱼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 39,
@@ -2557,7 +2557,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318 糯米糍糍",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 6,
@@ -2582,7 +2582,7 @@ export const shijiesaiData = [
         "no": 71008,
         "AInfo": {
             "name": "292 舒适圈",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 35,
@@ -2592,7 +2592,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "298 H......",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -2617,7 +2617,7 @@ export const shijiesaiData = [
         "no": 71101,
         "AInfo": {
             "name": "321 没心没肺不累",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 32,
                 22,
@@ -2627,7 +2627,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "346 巴基大神",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 28,
                 22,
@@ -2648,7 +2648,7 @@ export const shijiesaiData = [
         "no": 71102,
         "AInfo": {
             "name": "337 Luo",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 11,
                 5,
@@ -2658,7 +2658,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "350 蓝爵",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 2,
                 22,
@@ -2679,7 +2679,7 @@ export const shijiesaiData = [
         "no": 71103,
         "AInfo": {
             "name": "333 Tong",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 22,
                 2,
@@ -2689,7 +2689,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "336 药膳粥",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -2710,7 +2710,7 @@ export const shijiesaiData = [
         "no": 71104,
         "AInfo": {
             "name": "337 小趴菜",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 38,
                 4,
@@ -2720,7 +2720,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "349 游乐园",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 4,
@@ -2741,7 +2741,7 @@ export const shijiesaiData = [
         "no": 71105,
         "AInfo": {
             "name": "321 没心没肺不累",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 32,
                 22,
@@ -2751,7 +2751,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337 Luo",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 11,
                 5,
@@ -2774,7 +2774,7 @@ export const shijiesaiData = [
         "no": 71106,
         "AInfo": {
             "name": "336 药膳粥",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -2784,7 +2784,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337 小扒菜",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 38,
                 4,
@@ -2806,7 +2806,7 @@ export const shijiesaiData = [
         "no": 71107,
         "AInfo": {
             "name": "321-没心没肺不累",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 32,
                 22,
@@ -2816,7 +2816,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "336-药膳粥",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -2839,7 +2839,7 @@ export const shijiesaiData = [
         "no": 71108,
         "AInfo": {
             "name": "337-Luo",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 11,
                 5,
@@ -2849,7 +2849,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337-小扒菜",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 38,
                 4,
@@ -2870,7 +2870,7 @@ export const shijiesaiData = [
         "no": 71201,
         "AInfo": {
             "name": "354 Sky",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 5,
@@ -2880,7 +2880,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "363 猎魂",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -2901,7 +2901,7 @@ export const shijiesaiData = [
         "no": 71202,
         "AInfo": {
             "name": "354 自信",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -2911,7 +2911,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "353 善鹤",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 22,
                 2,
@@ -2935,7 +2935,7 @@ export const shijiesaiData = [
         "no": 71203,
         "AInfo": {
             "name": "353 善鹤",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 11,
                 3,
@@ -2945,7 +2945,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354 柴腾凯",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 11,
@@ -2968,7 +2968,7 @@ export const shijiesaiData = [
         "no": 71204,
         "AInfo": {
             "name": "354 无语到没话说",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -2978,7 +2978,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "363 带给人们幸福",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 2,
@@ -2999,7 +2999,7 @@ export const shijiesaiData = [
         "no": 71205,
         "AInfo": {
             "name": "354-Sky",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 5,
@@ -3009,7 +3009,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-洎信",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -3032,7 +3032,7 @@ export const shijiesaiData = [
         "no": 71206,
         "AInfo": {
             "name": "353 善霭",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 3,
@@ -3042,7 +3042,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354 无语到没话说",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -3066,7 +3066,7 @@ export const shijiesaiData = [
         "no": 71207,
         "AInfo": {
             "name": "354-洎信",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -3076,7 +3076,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "353-善霭",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 3,
@@ -3099,7 +3099,7 @@ export const shijiesaiData = [
         "no": 71208,
         "AInfo": {
             "name": "354 Sky",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 5,
@@ -3109,7 +3109,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-无语到没话说",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -3131,7 +3131,7 @@ export const shijiesaiData = [
         "no": 71301,
         "AInfo": {
             "name": "385 巴斯光年",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 41,
                 15,
@@ -3141,7 +3141,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "397 别灰我烙融",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 28,
                 11,
@@ -3164,7 +3164,7 @@ export const shijiesaiData = [
         "no": 71302,
         "AInfo": {
             "name": "393 漫漫长*会",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 33,
                 9,
@@ -3174,7 +3174,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "393一轮明月",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 29,
@@ -3195,7 +3195,7 @@ export const shijiesaiData = [
         "no": 71303,
         "AInfo": {
             "name": "406 何稀泥",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 22,
                 39,
@@ -3205,7 +3205,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "398 一只奶黄包",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 34,
                 29,
@@ -3229,7 +3229,7 @@ export const shijiesaiData = [
         "no": 71304,
         "AInfo": {
             "name": "385 微笑",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -3239,7 +3239,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "413 淮南冯诗诗",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -3263,7 +3263,7 @@ export const shijiesaiData = [
         "no": 71305,
         "AInfo": {
             "name": "397-独眼king",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 28,
                 11,
@@ -3273,7 +3273,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "393-一轮明月",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 29,
@@ -3296,7 +3296,7 @@ export const shijiesaiData = [
         "no": 71306,
         "AInfo": {
             "name": "406-何稀泥",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 22,
                 39,
@@ -3306,7 +3306,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "385-微笑",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -3331,7 +3331,7 @@ export const shijiesaiData = [
         "no": 71307,
         "AInfo": {
             "name": "393-一轮明月",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 22,
@@ -3341,7 +3341,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "406-何稀泥",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 22,
                 39,
@@ -3362,7 +3362,7 @@ export const shijiesaiData = [
         "no": 71308,
         "AInfo": {
             "name": "397-独眼king",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 28,
                 11,
@@ -3372,7 +3372,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "385-微笑",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -3395,7 +3395,7 @@ export const shijiesaiData = [
         "no": 71401,
         "AInfo": {
             "name": "418 恶势力",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 3,
@@ -3405,7 +3405,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "441 邱阳",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -3426,7 +3426,7 @@ export const shijiesaiData = [
         "no": 71402,
         "AInfo": {
             "name": "436 苏幕",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 18,
                 33,
@@ -3436,7 +3436,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "419 小杜",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 4,
                 35,
@@ -3460,7 +3460,7 @@ export const shijiesaiData = [
         "no": 71403,
         "AInfo": {
             "name": "417 神经蛙",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 4,
@@ -3470,7 +3470,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "417 何文",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 2,
@@ -3491,7 +3491,7 @@ export const shijiesaiData = [
         "no": 71404,
         "AInfo": {
             "name": "418 想要猫爬架",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 5,
@@ -3501,7 +3501,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "417 建峰",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 25,
                 3,
@@ -3522,7 +3522,7 @@ export const shijiesaiData = [
         "no": 71405,
         "AInfo": {
             "name": "418-恶势力",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 3,
@@ -3532,7 +3532,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "419-小杜",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 4,
                 35,
@@ -3553,7 +3553,7 @@ export const shijiesaiData = [
         "no": 71406,
         "AInfo": {
             "name": "417-神经蛙",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 4,
@@ -3563,7 +3563,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 5,
@@ -3584,7 +3584,7 @@ export const shijiesaiData = [
         "no": 71407,
         "AInfo": {
             "name": "418-恶势力",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 3,
@@ -3594,7 +3594,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "417-神经蛙",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 4,
@@ -3615,7 +3615,7 @@ export const shijiesaiData = [
         "no": 71408,
         "AInfo": {
             "name": "419-小杜",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 4,
                 35,
@@ -3625,7 +3625,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 5,
@@ -3646,7 +3646,7 @@ export const shijiesaiData = [
         "no": 71501,
         "AInfo": {
             "name": "449 最爱童萝烧",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 5,
@@ -3656,7 +3656,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "452 Chains",
-            "kedu": 2,
+            "zhanli": 2,
             "hero": [
                 29,
                 9,
@@ -3677,7 +3677,7 @@ export const shijiesaiData = [
         "no": 71502,
         "AInfo": {
             "name": "468 9527",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -3687,7 +3687,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458 入眼",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -3712,7 +3712,7 @@ export const shijiesaiData = [
         "no": 71503,
         "AInfo": {
             "name": "469 艾雅卧趣",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 40,
                 6,
@@ -3722,7 +3722,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458 佳佳大魔王",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -3743,7 +3743,7 @@ export const shijiesaiData = [
         "no": 71504,
         "AInfo": {
             "name": "449 974577",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 36,
                 9,
@@ -3753,7 +3753,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "猪突猛进",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 3,
                 34,
@@ -3774,7 +3774,7 @@ export const shijiesaiData = [
         "no": 71505,
         "AInfo": {
             "name": "449 最爱童萝烧",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 4,
                 5,
@@ -3784,7 +3784,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458 入眼",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -3805,7 +3805,7 @@ export const shijiesaiData = [
         "no": 71506,
         "AInfo": {
             "name": "458 佳佳大魔王",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -3815,7 +3815,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "449 974577",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 36,
                 9,
@@ -3836,7 +3836,7 @@ export const shijiesaiData = [
         "no": 71507,
         "AInfo": {
             "name": "449-最爱童萝烧",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 4,
                 5,
@@ -3846,7 +3846,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "449-974577",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 36,
                 9,
@@ -3867,7 +3867,7 @@ export const shijiesaiData = [
         "no": 71508,
         "AInfo": {
             "name": "458-入眼",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -3877,7 +3877,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458-佳佳大魔王",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -3898,7 +3898,7 @@ export const shijiesaiData = [
         "no": 80101,
         "AInfo": {
             "name": "31-杭州有人帮",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 34,
@@ -3908,7 +3908,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "11-桐人",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 30,
                 2,
@@ -3930,7 +3930,7 @@ export const shijiesaiData = [
         "no": 80102,
         "AInfo": {
             "name": "19-孙",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 13,
@@ -3940,7 +3940,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "27-热血战歌",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 40,
@@ -3965,7 +3965,7 @@ export const shijiesaiData = [
         "no": 80103,
         "AInfo": {
             "name": "22-塔罗会愚者",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 7,
                 22,
@@ -3975,7 +3975,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "12-菜菜小白猫",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 2,
                 12,
@@ -3996,7 +3996,7 @@ export const shijiesaiData = [
         "no": 80104,
         "AInfo": {
             "name": "3-Luffy",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 2,
                 22,
@@ -4006,7 +4006,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "12-QQ牛力",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 33,
                 4,
@@ -4031,7 +4031,7 @@ export const shijiesaiData = [
         "no": 80105,
         "AInfo": {
             "name": "11-桐人",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 30,
                 2,
@@ -4041,7 +4041,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "19-孙",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 13,
@@ -4062,7 +4062,7 @@ export const shijiesaiData = [
         "no": 80106,
         "AInfo": {
             "name": "12-菜菜小白猫",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 2,
                 12,
@@ -4072,7 +4072,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "12-QQ牛力",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 33,
                 4,
@@ -4095,7 +4095,7 @@ export const shijiesaiData = [
         "no": 80107,
         "AInfo": {
             "name": "19-孙",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 13,
@@ -4105,7 +4105,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "12-QQ牛力",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 33,
                 4,
@@ -4126,7 +4126,7 @@ export const shijiesaiData = [
         "no": 80108,
         "AInfo": {
             "name": "11-桐人",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 30,
                 2,
@@ -4136,7 +4136,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "12-菜菜小白猫",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 2,
                 12,
@@ -4160,7 +4160,7 @@ export const shijiesaiData = [
         "no": 80201,
         "AInfo": {
             "name": "34-神经蛙",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 13,
                 22,
@@ -4170,7 +4170,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "43-不如氪金",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 7,
                 5,
@@ -4192,7 +4192,7 @@ export const shijiesaiData = [
         "no": 80202,
         "AInfo": {
             "name": "49-冬神下水道",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 33,
                 4,
@@ -4202,7 +4202,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "43-BUG之拳",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 5,
@@ -4226,7 +4226,7 @@ export const shijiesaiData = [
         "no": 80203,
         "AInfo": {
             "name": "50-氪金真怨种",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 11,
                 3,
@@ -4236,7 +4236,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-fat",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 38,
@@ -4257,7 +4257,7 @@ export const shijiesaiData = [
         "no": 80204,
         "AInfo": {
             "name": "52-兵兵",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -4267,7 +4267,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "58-略懂",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 32,
                 4,
@@ -4290,7 +4290,7 @@ export const shijiesaiData = [
         "no": 80205,
         "AInfo": {
             "name": "43-不如氪金",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 7,
                 5,
@@ -4300,7 +4300,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "43-BUG之拳",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 5,
@@ -4322,7 +4322,7 @@ export const shijiesaiData = [
         "no": 80206,
         "AInfo": {
             "name": "41-fat",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 38,
@@ -4332,7 +4332,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "58-略懂",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 32,
                 4,
@@ -4354,7 +4354,7 @@ export const shijiesaiData = [
         "no": 80207,
         "AInfo": {
             "name": "43-不如氪金",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 7,
                 5,
@@ -4364,7 +4364,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "58-略懂",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 32,
                 4,
@@ -4389,7 +4389,7 @@ export const shijiesaiData = [
         "no": 80208,
         "AInfo": {
             "name": "43-BUG之拳",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 5,
@@ -4399,7 +4399,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-fat",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 38,
@@ -4420,7 +4420,7 @@ export const shijiesaiData = [
         "no": 80301,
         "AInfo": {
             "name": "69-卓一塑业",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 13,
                 4,
@@ -4430,7 +4430,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "96-嘿嘿嘿",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 9,
                 34,
@@ -4451,7 +4451,7 @@ export const shijiesaiData = [
         "no": 80302,
         "AInfo": {
             "name": "83-行云流水",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -4461,7 +4461,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75-Luo",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 13,
                 22,
@@ -4483,7 +4483,7 @@ export const shijiesaiData = [
         "no": 80303,
         "AInfo": {
             "name": "68-污鸭",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 22,
                 40,
@@ -4493,7 +4493,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75-倪",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 40,
                 3,
@@ -4515,7 +4515,7 @@ export const shijiesaiData = [
         "no": 80304,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 5,
                 4,
@@ -4525,7 +4525,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "95-熠熠生辉",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 2,
@@ -4548,7 +4548,7 @@ export const shijiesaiData = [
         "no": 80305,
         "AInfo": {
             "name": "69-卓一塑业",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 13,
                 4,
@@ -4558,7 +4558,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "83-行云流水",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -4582,7 +4582,7 @@ export const shijiesaiData = [
         "no": 80306,
         "AInfo": {
             "name": "68-污鸭",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 22,
                 40,
@@ -4592,7 +4592,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "69-伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 5,
                 4,
@@ -4614,7 +4614,7 @@ export const shijiesaiData = [
         "no": 80307,
         "AInfo": {
             "name": "83-行云流水",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -4624,7 +4624,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "68-污鸭",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 22,
                 40,
@@ -4647,7 +4647,7 @@ export const shijiesaiData = [
         "no": 80308,
         "AInfo": {
             "name": "69-卓一塑业",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 13,
                 4,
@@ -4657,7 +4657,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "69-伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 5,
                 4,
@@ -4681,7 +4681,7 @@ export const shijiesaiData = [
         "no": 80401,
         "AInfo": {
             "name": "117-不过须臾",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 25,
@@ -4691,7 +4691,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110-Z.W",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 2,
@@ -4714,7 +4714,7 @@ export const shijiesaiData = [
         "no": 80402,
         "AInfo": {
             "name": "119-逆光 逐",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 6,
@@ -4724,7 +4724,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "119-我裂开了",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 22,
                 2,
@@ -4747,7 +4747,7 @@ export const shijiesaiData = [
         "no": 80403,
         "AInfo": {
             "name": "108-San Si",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 36,
@@ -4757,7 +4757,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "118-吾命不由天",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 17,
                 11,
@@ -4782,7 +4782,7 @@ export const shijiesaiData = [
         "no": 80404,
         "AInfo": {
             "name": "99-肉山大魔王",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 34,
@@ -4792,7 +4792,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110-九亿少女的梦",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 22,
@@ -4813,7 +4813,7 @@ export const shijiesaiData = [
         "no": 80405,
         "AInfo": {
             "name": "117-不过须臾",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 25,
@@ -4823,7 +4823,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "119-逆光 逐",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 6,
@@ -4847,7 +4847,7 @@ export const shijiesaiData = [
         "no": 80406,
         "AInfo": {
             "name": "118-吾命不由天",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 17,
                 11,
@@ -4857,7 +4857,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110-九亿少女的梦",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 22,
@@ -4878,7 +4878,7 @@ export const shijiesaiData = [
         "no": 80407,
         "AInfo": {
             "name": "119-逆光 逐",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 6,
@@ -4888,7 +4888,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "118-吾命不由天",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 17,
                 11,
@@ -4909,7 +4909,7 @@ export const shijiesaiData = [
         "no": 80408,
         "AInfo": {
             "name": "117-不过须臾",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 25,
@@ -4919,7 +4919,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110-九亿少女的梦",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 22,
@@ -4944,7 +4944,7 @@ export const shijiesaiData = [
         "no": 80501,
         "AInfo": {
             "name": "129-橙子",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 13,
                 9,
@@ -4954,7 +4954,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "137-鹰の一手",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 17,
@@ -4976,7 +4976,7 @@ export const shijiesaiData = [
         "no": 80502,
         "AInfo": {
             "name": "149-灰企鹅呆瓜",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 38,
@@ -4986,7 +4986,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "151-星空",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 38,
                 29,
@@ -5007,7 +5007,7 @@ export const shijiesaiData = [
         "no": 80503,
         "AInfo": {
             "name": "148-大核桃",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 37,
@@ -5017,7 +5017,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "145-杜佳捷",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 38,
                 29,
@@ -5039,7 +5039,7 @@ export const shijiesaiData = [
         "no": 80504,
         "AInfo": {
             "name": "146-KB",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 34,
@@ -5049,7 +5049,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "157-段",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 5,
@@ -5071,7 +5071,7 @@ export const shijiesaiData = [
         "no": 80505,
         "AInfo": {
             "name": "129-橙子",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 13,
                 9,
@@ -5081,7 +5081,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "151-星空",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 38,
                 29,
@@ -5103,7 +5103,7 @@ export const shijiesaiData = [
         "no": 80506,
         "AInfo": {
             "name": "148-大核桃",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 37,
@@ -5113,7 +5113,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "157-段",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 5,
@@ -5135,7 +5135,7 @@ export const shijiesaiData = [
         "no": 80507,
         "AInfo": {
             "name": "151-星空",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 38,
                 29,
@@ -5145,7 +5145,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "148-大核桃",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 37,
@@ -5168,7 +5168,7 @@ export const shijiesaiData = [
         "no": 80508,
         "AInfo": {
             "name": "129-橙子",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 13,
                 9,
@@ -5178,7 +5178,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "157-段",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 5,
@@ -5199,7 +5199,7 @@ export const shijiesaiData = [
         "no": 80601,
         "AInfo": {
             "name": "166-顾圆（水貂兔",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 6,
@@ -5209,7 +5209,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "190-神秘人物",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 6,
                 13,
@@ -5233,7 +5233,7 @@ export const shijiesaiData = [
         "no": 80602,
         "AInfo": {
             "name": "177-烟头烫外星人",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 28,
@@ -5243,7 +5243,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "171-Lawren",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 19,
@@ -5267,7 +5267,7 @@ export const shijiesaiData = [
         "no": 80603,
         "AInfo": {
             "name": "184-吾魂因土",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 38,
                 29,
@@ -5277,7 +5277,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -5298,7 +5298,7 @@ export const shijiesaiData = [
         "no": 80604,
         "AInfo": {
             "name": "166-阿白",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 36,
                 10,
@@ -5308,7 +5308,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "191-理解力",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 6,
                 13,
@@ -5329,7 +5329,7 @@ export const shijiesaiData = [
         "no": 80605,
         "AInfo": {
             "name": "190-神秘人物",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 6,
                 13,
@@ -5339,7 +5339,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "177-烟头烫外星人",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 28,
@@ -5364,7 +5364,7 @@ export const shijiesaiData = [
         "no": 80606,
         "AInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -5374,7 +5374,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "166-阿白",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 36,
                 10,
@@ -5399,7 +5399,7 @@ export const shijiesaiData = [
         "no": 80607,
         "AInfo": {
             "name": "190-神秘人物",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 6,
                 13,
@@ -5409,7 +5409,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "166-阿白",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 36,
                 10,
@@ -5433,7 +5433,7 @@ export const shijiesaiData = [
         "no": 80608,
         "AInfo": {
             "name": "177-烟头烫外星人",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 28,
@@ -5443,7 +5443,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -5468,7 +5468,7 @@ export const shijiesaiData = [
         "no": 80701,
         "AInfo": {
             "name": "200-黑曜",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 2,
                 22,
@@ -5478,7 +5478,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "204-袁骏",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 22,
                 30,
@@ -5499,7 +5499,7 @@ export const shijiesaiData = [
         "no": 80702,
         "AInfo": {
             "name": "204-天地小猪",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 30,
                 22,
@@ -5509,7 +5509,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "206-电量不足",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 11,
@@ -5530,7 +5530,7 @@ export const shijiesaiData = [
         "no": 80703,
         "AInfo": {
             "name": "193-泡泡跑得快",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 16,
                 11,
@@ -5540,7 +5540,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "200-镇魂 CSI",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 11,
@@ -5563,7 +5563,7 @@ export const shijiesaiData = [
         "no": 80704,
         "AInfo": {
             "name": "194-Dang",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 2,
                 22,
@@ -5573,7 +5573,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "200-perry.",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 30,
                 40,
@@ -5596,7 +5596,7 @@ export const shijiesaiData = [
         "no": 80705,
         "AInfo": {
             "name": "204-袁骏",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 22,
                 30,
@@ -5606,7 +5606,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "206-电量不足",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 11,
@@ -5627,7 +5627,7 @@ export const shijiesaiData = [
         "no": 80706,
         "AInfo": {
             "name": "200-镇魂 CSI",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 11,
@@ -5637,7 +5637,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "194-Dang",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 2,
                 22,
@@ -5660,7 +5660,7 @@ export const shijiesaiData = [
         "no": 80707,
         "AInfo": {
             "name": "204-袁骏",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 22,
                 30,
@@ -5670,7 +5670,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "194-Dang",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 2,
                 22,
@@ -5695,7 +5695,7 @@ export const shijiesaiData = [
         "no": 80708,
         "AInfo": {
             "name": "206-电量不足",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 11,
@@ -5705,7 +5705,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "200-镇魂 CSI",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 11,
@@ -5729,7 +5729,7 @@ export const shijiesaiData = [
         "no": 80801,
         "AInfo": {
             "name": "230-乱舞夜樱",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 5,
@@ -5739,7 +5739,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "235-陈勇",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 34,
                 3,
@@ -5760,7 +5760,7 @@ export const shijiesaiData = [
         "no": 80802,
         "AInfo": {
             "name": "232-不是我鸭",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 22,
                 2,
@@ -5770,7 +5770,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "238-TKCiVi",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 37,
                 32,
@@ -5791,7 +5791,7 @@ export const shijiesaiData = [
         "no": 80803,
         "AInfo": {
             "name": "232-三火",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 22,
                 2,
@@ -5801,7 +5801,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234-律师",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 4,
@@ -5823,7 +5823,7 @@ export const shijiesaiData = [
         "no": 80804,
         "AInfo": {
             "name": "246-浮生若梦",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 22,
                 2,
@@ -5833,7 +5833,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "253-余月",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -5854,7 +5854,7 @@ export const shijiesaiData = [
         "no": 80805,
         "AInfo": {
             "name": "230-乱舞夜樱",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 5,
@@ -5864,7 +5864,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "238-TKCiVi",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 37,
                 32,
@@ -5885,7 +5885,7 @@ export const shijiesaiData = [
         "no": 80806,
         "AInfo": {
             "name": "234-律师",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 4,
@@ -5895,7 +5895,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "253-余月",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -5916,7 +5916,7 @@ export const shijiesaiData = [
         "no": 80807,
         "AInfo": {
             "name": "230-乱舞夜樱",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 5,
@@ -5926,7 +5926,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "253-余月",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -5947,7 +5947,7 @@ export const shijiesaiData = [
         "no": 80808,
         "AInfo": {
             "name": "238-TKCiVi",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 37,
                 32,
@@ -5957,7 +5957,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234-律师",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 4,
@@ -5978,7 +5978,7 @@ export const shijiesaiData = [
         "no": 80901,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 29,
                 3,
@@ -5988,7 +5988,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-太阳出来去爬",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 1,
                 41,
@@ -6011,7 +6011,7 @@ export const shijiesaiData = [
         "no": 80902,
         "AInfo": {
             "name": "257-北熙辰、",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 22,
                 30,
@@ -6021,7 +6021,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 37,
@@ -6042,7 +6042,7 @@ export const shijiesaiData = [
         "no": 80903,
         "AInfo": {
             "name": "263-RF",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -6052,7 +6052,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-凤凰涅槃",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 7,
                 19,
@@ -6077,7 +6077,7 @@ export const shijiesaiData = [
         "no": 80904,
         "AInfo": {
             "name": "266-柴腾凯",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 37,
                 6,
@@ -6087,7 +6087,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-神14871...",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 1,
                 5,
@@ -6109,7 +6109,7 @@ export const shijiesaiData = [
         "no": 80905,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 29,
                 3,
@@ -6119,7 +6119,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 37,
@@ -6142,7 +6142,7 @@ export const shijiesaiData = [
         "no": 80906,
         "AInfo": {
             "name": "263-RF",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -6152,7 +6152,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-神14871...",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 1,
                 5,
@@ -6174,7 +6174,7 @@ export const shijiesaiData = [
         "no": 80907,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 29,
                 3,
@@ -6184,7 +6184,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "263-RF",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -6205,7 +6205,7 @@ export const shijiesaiData = [
         "no": 80908,
         "AInfo": {
             "name": "265-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 37,
@@ -6215,7 +6215,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-神14871...",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 1,
                 5,
@@ -6236,7 +6236,7 @@ export const shijiesaiData = [
         "no": 81001,
         "AInfo": {
             "name": "292-舒适圈",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 33,
@@ -6246,7 +6246,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-魂殇",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -6267,7 +6267,7 @@ export const shijiesaiData = [
         "no": 81002,
         "AInfo": {
             "name": "311-大黑鱼",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 2,
                 39,
@@ -6277,7 +6277,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "298-H......",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 2,
                 22,
@@ -6300,7 +6300,7 @@ export const shijiesaiData = [
         "no": 81003,
         "AInfo": {
             "name": "318-咒法巨犟格罗",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 7,
                 4,
@@ -6310,7 +6310,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "303-徐yang",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 34,
@@ -6335,7 +6335,7 @@ export const shijiesaiData = [
         "no": 81004,
         "AInfo": {
             "name": "296-13 GOR",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 35,
@@ -6345,7 +6345,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-糯米糍滋",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 13,
                 6,
@@ -6367,7 +6367,7 @@ export const shijiesaiData = [
         "no": 81005,
         "AInfo": {
             "name": "292-舒适圈",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 33,
@@ -6377,7 +6377,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "311-大黑鱼",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 2,
                 39,
@@ -6402,7 +6402,7 @@ export const shijiesaiData = [
         "no": 81006,
         "AInfo": {
             "name": "303-徐yang",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 34,
@@ -6412,7 +6412,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-糯米糍滋",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 13,
                 6,
@@ -6433,7 +6433,7 @@ export const shijiesaiData = [
         "no": 81007,
         "AInfo": {
             "name": "292-舒适圈",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 33,
@@ -6443,7 +6443,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "303-徐yang",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 34,
@@ -6464,7 +6464,7 @@ export const shijiesaiData = [
         "no": 81008,
         "AInfo": {
             "name": "311-大黑鱼",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 2,
                 39,
@@ -6474,7 +6474,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-糯米糍滋",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 13,
                 6,
@@ -6495,7 +6495,7 @@ export const shijiesaiData = [
         "no": 81101,
         "AInfo": {
             "name": "340-暗影",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 30,
@@ -6505,7 +6505,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "335-代理记账Ma",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 3,
                 34,
@@ -6526,7 +6526,7 @@ export const shijiesaiData = [
         "no": 81102,
         "AInfo": {
             "name": "337-入眼",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 4,
@@ -6536,7 +6536,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "349-游乐园",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -6559,7 +6559,7 @@ export const shijiesaiData = [
         "no": 81103,
         "AInfo": {
             "name": "340-海夜浪涛涛",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 1,
                 13,
@@ -6569,7 +6569,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "336-药膳粥",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 3,
@@ -6590,7 +6590,7 @@ export const shijiesaiData = [
         "no": 81104,
         "AInfo": {
             "name": "337-入眼",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 38,
                 4,
@@ -6600,7 +6600,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "346-巴基大神",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 28,
                 39,
@@ -6622,7 +6622,7 @@ export const shijiesaiData = [
         "no": 81105,
         "AInfo": {
             "name": "340-暗影",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 30,
@@ -6632,7 +6632,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337-入眼",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 4,
@@ -6655,7 +6655,7 @@ export const shijiesaiData = [
         "no": 81106,
         "AInfo": {
             "name": "336-药膳粥",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 3,
@@ -6665,7 +6665,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337-入眼",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 38,
                 4,
@@ -6689,7 +6689,7 @@ export const shijiesaiData = [
         "no": 81107,
         "AInfo": {
             "name": "340-暗影",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 30,
@@ -6699,7 +6699,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337-入眼",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 38,
                 4,
@@ -6721,7 +6721,7 @@ export const shijiesaiData = [
         "no": 81108,
         "AInfo": {
             "name": "337-入眼",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 4,
@@ -6731,7 +6731,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "336-药膳粥",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 3,
@@ -6752,7 +6752,7 @@ export const shijiesaiData = [
         "no": 81201,
         "AInfo": {
             "name": "354-Sky",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 11,
                 5,
@@ -6762,7 +6762,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "353-善和",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 2,
                 22,
@@ -6783,7 +6783,7 @@ export const shijiesaiData = [
         "no": 81202,
         "AInfo": {
             "name": "354-柴腾凯",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 1,
@@ -6793,7 +6793,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "353-善霭",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 29,
@@ -6817,7 +6817,7 @@ export const shijiesaiData = [
         "no": 81203,
         "AInfo": {
             "name": "354-洎信",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 2,
                 22,
@@ -6827,7 +6827,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-矢",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 37,
                 22,
@@ -6848,7 +6848,7 @@ export const shijiesaiData = [
         "no": 81204,
         "AInfo": {
             "name": "369-一见如故",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 3,
                 34,
@@ -6858,7 +6858,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "363-昵称不重要",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 7,
                 33,
@@ -6882,7 +6882,7 @@ export const shijiesaiData = [
         "no": 81205,
         "AInfo": {
             "name": "354-Sky",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 11,
                 5,
@@ -6892,7 +6892,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "353-善霭",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 29,
@@ -6914,7 +6914,7 @@ export const shijiesaiData = [
         "no": 81206,
         "AInfo": {
             "name": "354-洎信",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 2,
                 22,
@@ -6924,7 +6924,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "369-一见如故",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 3,
                 34,
@@ -6945,7 +6945,7 @@ export const shijiesaiData = [
         "no": 81207,
         "AInfo": {
             "name": "354-Sky",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 11,
                 5,
@@ -6955,7 +6955,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "369-一见如故",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 3,
                 34,
@@ -6976,7 +6976,7 @@ export const shijiesaiData = [
         "no": 81208,
         "AInfo": {
             "name": "353-善霭",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 29,
@@ -6986,7 +6986,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-洎信",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 2,
                 22,
@@ -7010,7 +7010,7 @@ export const shijiesaiData = [
         "no": 81301,
         "AInfo": {
             "name": "393-喵_LOVE...",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 5,
@@ -7020,7 +7020,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "397-独眼king",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 28,
                 4,
@@ -7041,7 +7041,7 @@ export const shijiesaiData = [
         "no": 81302,
         "AInfo": {
             "name": "406-何稀泥",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 39,
                 22,
@@ -7051,7 +7051,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 40,
@@ -7072,7 +7072,7 @@ export const shijiesaiData = [
         "no": 81303,
         "AInfo": {
             "name": "407-龙",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -7082,7 +7082,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "385-从前",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 39,
                 22,
@@ -7106,7 +7106,7 @@ export const shijiesaiData = [
         "no": 81304,
         "AInfo": {
             "name": "385-WO笑笑",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 5,
@@ -7116,7 +7116,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "395-变秃方能变强",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 11,
                 5,
@@ -7140,7 +7140,7 @@ export const shijiesaiData = [
         "no": 81305,
         "AInfo": {
             "name": "397-独眼king",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 28,
                 4,
@@ -7150,7 +7150,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 40,
@@ -7172,7 +7172,7 @@ export const shijiesaiData = [
         "no": 81306,
         "AInfo": {
             "name": "407-龙",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -7182,7 +7182,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "385-WO笑笑",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 5,
@@ -7203,7 +7203,7 @@ export const shijiesaiData = [
         "no": 81307,
         "AInfo": {
             "name": "397-独眼king",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 28,
                 4,
@@ -7213,7 +7213,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "407-龙",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -7234,7 +7234,7 @@ export const shijiesaiData = [
         "no": 81308,
         "AInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 40,
@@ -7244,7 +7244,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "385-WO笑笑",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 5,
@@ -7265,7 +7265,7 @@ export const shijiesaiData = [
         "no": 81401,
         "AInfo": {
             "name": "418-恶势力",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 3,
@@ -7275,7 +7275,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "417-建峰",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 3,
                 36,
@@ -7296,7 +7296,7 @@ export const shijiesaiData = [
         "no": 81402,
         "AInfo": {
             "name": "439-林某某",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 5,
@@ -7306,7 +7306,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "黎悦韬",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 11,
@@ -7331,7 +7331,7 @@ export const shijiesaiData = [
         "no": 81403,
         "AInfo": {
             "name": "434-徐乐",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 37,
                 2,
@@ -7341,7 +7341,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "441-父爱如山",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 11,
                 17,
@@ -7365,7 +7365,7 @@ export const shijiesaiData = [
         "no": 81404,
         "AInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -7375,7 +7375,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "419-小杜",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 35,
@@ -7397,7 +7397,7 @@ export const shijiesaiData = [
         "no": 81405,
         "AInfo": {
             "name": "418-恶势力",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 3,
@@ -7407,7 +7407,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "417-黎悦韬",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 11,
@@ -7428,7 +7428,7 @@ export const shijiesaiData = [
         "no": 81406,
         "AInfo": {
             "name": "434-徐乐",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 37,
                 2,
@@ -7438,7 +7438,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -7460,7 +7460,7 @@ export const shijiesaiData = [
         "no": 81407,
         "AInfo": {
             "name": "417-黎悦韬",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 11,
@@ -7470,7 +7470,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "434-徐乐",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 37,
                 2,
@@ -7491,7 +7491,7 @@ export const shijiesaiData = [
         "no": 81408,
         "AInfo": {
             "name": "418-恶势力",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 3,
@@ -7501,7 +7501,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -7522,7 +7522,7 @@ export const shijiesaiData = [
         "no": 81501,
         "AInfo": {
             "name": "453-生",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 4,
                 29,
@@ -7532,7 +7532,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "452-Chains",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 9,
                 34,
@@ -7555,7 +7555,7 @@ export const shijiesaiData = [
         "no": 81502,
         "AInfo": {
             "name": "468-9527",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -7565,7 +7565,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "450-入眼",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 36,
                 9,
@@ -7586,7 +7586,7 @@ export const shijiesaiData = [
         "no": 81503,
         "AInfo": {
             "name": "467-小助手",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 30,
                 40,
@@ -7596,7 +7596,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458-入眼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 6,
@@ -7617,7 +7617,7 @@ export const shijiesaiData = [
         "no": 81504,
         "AInfo": {
             "name": "449-星星之神",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 4,
                 5,
@@ -7627,7 +7627,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "469-艾雅卧趣",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 6,
                 40,
@@ -7650,7 +7650,7 @@ export const shijiesaiData = [
         "no": 81505,
         "AInfo": {
             "name": "453-生",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 4,
                 29,
@@ -7660,7 +7660,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "468-9527",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -7683,7 +7683,7 @@ export const shijiesaiData = [
         "no": 81506,
         "AInfo": {
             "name": "458-入眼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 6,
@@ -7693,7 +7693,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "449-星星之神",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 4,
                 5,
@@ -7716,7 +7716,7 @@ export const shijiesaiData = [
         "no": 81507,
         "AInfo": {
             "name": "453-生",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 4,
                 29,
@@ -7726,7 +7726,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "449-星星之神",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 4,
                 5,
@@ -7749,7 +7749,7 @@ export const shijiesaiData = [
         "no": 81508,
         "AInfo": {
             "name": "468-9527",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -7759,7 +7759,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458-入眼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 6,
@@ -7781,7 +7781,7 @@ export const shijiesaiData = [
         "no": 90101,
         "AInfo": {
             "name": "31-张麻子",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 30,
                 2,
@@ -7791,7 +7791,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "27-热血战歌",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 34,
@@ -7813,7 +7813,7 @@ export const shijiesaiData = [
         "no": 90102,
         "AInfo": {
             "name": "19-超级赛亚人",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 5,
@@ -7823,7 +7823,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "11-桐人",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 30,
                 2,
@@ -7844,7 +7844,7 @@ export const shijiesaiData = [
         "no": 90103,
         "AInfo": {
             "name": "31-杭州有人帮",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 3,
                 34,
@@ -7854,7 +7854,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "12-果冻",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 11,
                 16,
@@ -7878,7 +7878,7 @@ export const shijiesaiData = [
         "no": 90104,
         "AInfo": {
             "name": "3-Luffy",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 2,
                 9,
@@ -7888,7 +7888,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -7910,7 +7910,7 @@ export const shijiesaiData = [
         "no": 90105,
         "AInfo": {
             "name": "27-热血战歌",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 34,
@@ -7920,7 +7920,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "11-桐人",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 30,
                 2,
@@ -7945,7 +7945,7 @@ export const shijiesaiData = [
         "no": 90106,
         "AInfo": {
             "name": "12-果冻",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 11,
                 16,
@@ -7955,7 +7955,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -7977,7 +7977,7 @@ export const shijiesaiData = [
         "no": 90107,
         "AInfo": {
             "name": "11-桐人",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 30,
                 2,
@@ -7987,7 +7987,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "12-果冻",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 11,
                 16,
@@ -8008,7 +8008,7 @@ export const shijiesaiData = [
         "no": 90108,
         "AInfo": {
             "name": "27-热血战歌",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 34,
@@ -8018,7 +8018,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -8042,7 +8042,7 @@ export const shijiesaiData = [
         "no": 90201,
         "AInfo": {
             "name": "49-ZCY",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 7,
                 33,
@@ -8052,7 +8052,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "43-不如氪金",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 7,
                 4,
@@ -8074,7 +8074,7 @@ export const shijiesaiData = [
         "no": 90202,
         "AInfo": {
             "name": "50-氪金真冤种",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 11,
                 3,
@@ -8084,7 +8084,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "43-联名我嘴强",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 4,
@@ -8109,7 +8109,7 @@ export const shijiesaiData = [
         "no": 90203,
         "AInfo": {
             "name": "52-兵兵",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 2,
                 22,
@@ -8119,7 +8119,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-fat",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 38,
                 4,
@@ -8140,7 +8140,7 @@ export const shijiesaiData = [
         "no": 90204,
         "AInfo": {
             "name": "43-力哥",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 3,
                 29,
@@ -8150,7 +8150,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "64-=",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 38,
                 29,
@@ -8171,7 +8171,7 @@ export const shijiesaiData = [
         "no": 90205,
         "AInfo": {
             "name": "49-ZCY",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 7,
                 33,
@@ -8181,7 +8181,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "50-氪金真冤种",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 11,
                 3,
@@ -8202,7 +8202,7 @@ export const shijiesaiData = [
         "no": 90206,
         "AInfo": {
             "name": "41-fat",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 38,
                 4,
@@ -8212,7 +8212,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "64-=",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 38,
                 29,
@@ -8237,7 +8237,7 @@ export const shijiesaiData = [
         "no": 90207,
         "AInfo": {
             "name": "49-ZCY",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 7,
                 33,
@@ -8247,7 +8247,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "64-=",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 38,
                 29,
@@ -8270,7 +8270,7 @@ export const shijiesaiData = [
         "no": 90208,
         "AInfo": {
             "name": "50-氪金真冤种",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 11,
                 3,
@@ -8280,7 +8280,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-fat",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 38,
                 4,
@@ -8304,7 +8304,7 @@ export const shijiesaiData = [
         "no": 90301,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 4,
@@ -8314,7 +8314,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "81-风",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 22,
                 37,
@@ -8336,7 +8336,7 @@ export const shijiesaiData = [
         "no": 90302,
         "AInfo": {
             "name": "69-卓一塑业",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 5,
@@ -8346,7 +8346,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75-倪",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 3,
                 40,
@@ -8369,7 +8369,7 @@ export const shijiesaiData = [
         "no": 90303,
         "AInfo": {
             "name": "91-李果",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 13,
                 37,
@@ -8379,7 +8379,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75-Luo",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 22,
                 13,
@@ -8403,7 +8403,7 @@ export const shijiesaiData = [
         "no": 90304,
         "AInfo": {
             "name": "68-污鸭",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 40,
                 30,
@@ -8413,7 +8413,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "95-熠熠生辉",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 22,
                 2,
@@ -8436,7 +8436,7 @@ export const shijiesaiData = [
         "no": 90305,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 4,
@@ -8446,7 +8446,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "69-卓一塑业",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 5,
@@ -8469,7 +8469,7 @@ export const shijiesaiData = [
         "no": 90306,
         "AInfo": {
             "name": "91-李果",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 13,
                 37,
@@ -8479,7 +8479,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "68-污鸭",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 40,
                 30,
@@ -8502,7 +8502,7 @@ export const shijiesaiData = [
         "no": 90307,
         "AInfo": {
             "name": "69-卓一塑业",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 4,
                 5,
@@ -8512,7 +8512,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "68-污鸭",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 40,
                 30,
@@ -8535,7 +8535,7 @@ export const shijiesaiData = [
         "no": 90308,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 4,
@@ -8545,7 +8545,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "91-李果",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 13,
                 37,
@@ -8568,7 +8568,7 @@ export const shijiesaiData = [
         "no": 90401,
         "AInfo": {
             "name": "117-不过须臾",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 20,
@@ -8578,7 +8578,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "119-白袍暴君",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 36,
                 38,
@@ -8601,7 +8601,7 @@ export const shijiesaiData = [
         "no": 90402,
         "AInfo": {
             "name": "119-破风",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 6,
                 13,
@@ -8611,7 +8611,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "118-风尘",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 17,
                 11,
@@ -8635,7 +8635,7 @@ export const shijiesaiData = [
         "no": 90403,
         "AInfo": {
             "name": "100-净添乱的汪汪",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 9,
                 2,
@@ -8645,7 +8645,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110-九亿少女的梦",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 2,
@@ -8666,7 +8666,7 @@ export const shijiesaiData = [
         "no": 90404,
         "AInfo": {
             "name": "119-逆光 逐",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 13,
                 6,
@@ -8676,7 +8676,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "105-圣母之拳",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 12,
                 20,
@@ -8698,7 +8698,7 @@ export const shijiesaiData = [
         "no": 90405,
         "AInfo": {
             "name": "117-不过须臾",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 20,
@@ -8708,7 +8708,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "118-风尘",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 17,
                 11,
@@ -8729,7 +8729,7 @@ export const shijiesaiData = [
         "no": 90406,
         "AInfo": {
             "name": "110-九亿少女的梦",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 2,
@@ -8739,7 +8739,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "119-逆光 逐",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 13,
                 6,
@@ -8763,7 +8763,7 @@ export const shijiesaiData = [
         "no": 90407,
         "AInfo": {
             "name": "118-风尘",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 17,
                 11,
@@ -8773,7 +8773,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110-九亿少女的梦",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 2,
@@ -8797,7 +8797,7 @@ export const shijiesaiData = [
         "no": 90408,
         "AInfo": {
             "name": "117-不过须臾",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 20,
@@ -8807,7 +8807,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "119-逆光 逐",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 13,
                 6,
@@ -8830,7 +8830,7 @@ export const shijiesaiData = [
         "no": 90501,
         "AInfo": {
             "name": "129-旧城之下",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 9,
@@ -8840,7 +8840,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "157-#",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 5,
                 13,
@@ -8862,7 +8862,7 @@ export const shijiesaiData = [
         "no": 90502,
         "AInfo": {
             "name": "149-灰企鹅呆瓜",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 38,
@@ -8872,7 +8872,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "159-Jason",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 4,
@@ -8896,7 +8896,7 @@ export const shijiesaiData = [
         "no": 90503,
         "AInfo": {
             "name": "145-SZH",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 6,
                 13,
@@ -8906,7 +8906,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "148-请叫我阿奎",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 38,
                 29,
@@ -8929,7 +8929,7 @@ export const shijiesaiData = [
         "no": 90504,
         "AInfo": {
             "name": "148-大核桃",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 22,
                 37,
@@ -8939,7 +8939,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "157-段",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 35,
@@ -8961,7 +8961,7 @@ export const shijiesaiData = [
         "no": 90505,
         "AInfo": {
             "name": "129-旧城之下",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 9,
@@ -8971,7 +8971,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "149-灰企鹅呆瓜",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 38,
@@ -8992,7 +8992,7 @@ export const shijiesaiData = [
         "no": 90506,
         "AInfo": {
             "name": "148-请叫我阿奎",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 38,
                 29,
@@ -9002,7 +9002,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "157-段",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 35,
@@ -9023,7 +9023,7 @@ export const shijiesaiData = [
         "no": 90507,
         "AInfo": {
             "name": "149-灰企鹅呆瓜",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 38,
@@ -9033,7 +9033,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "148-请叫我阿奎",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 38,
                 29,
@@ -9056,7 +9056,7 @@ export const shijiesaiData = [
         "no": 90508,
         "AInfo": {
             "name": "129-旧城之下",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 22,
                 9,
@@ -9066,7 +9066,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "157-段",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 35,
@@ -9089,7 +9089,7 @@ export const shijiesaiData = [
         "no": 90601,
         "AInfo": {
             "name": "166-阿白",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 36,
                 10,
@@ -9099,7 +9099,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "191-理解力",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 6,
                 13,
@@ -9120,7 +9120,7 @@ export const shijiesaiData = [
         "no": 90602,
         "AInfo": {
             "name": "166-mr",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 6,
                 22,
@@ -9130,7 +9130,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "165-龟龟强啊",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 9,
                 36,
@@ -9151,7 +9151,7 @@ export const shijiesaiData = [
         "no": 90603,
         "AInfo": {
             "name": "184-吾魂因土",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 38,
                 29,
@@ -9161,7 +9161,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 35,
@@ -9182,7 +9182,7 @@ export const shijiesaiData = [
         "no": 90604,
         "AInfo": {
             "name": "166-顾圆（水貂兔",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 13,
                 6,
@@ -9192,7 +9192,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "190-神秘人物",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 6,
                 13,
@@ -9216,7 +9216,7 @@ export const shijiesaiData = [
         "no": 90605,
         "AInfo": {
             "name": "166-阿白",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 36,
                 10,
@@ -9226,7 +9226,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "166-mr",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 6,
                 22,
@@ -9249,7 +9249,7 @@ export const shijiesaiData = [
         "no": 90606,
         "AInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 35,
@@ -9259,7 +9259,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "190-神秘人物",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 6,
                 13,
@@ -9280,7 +9280,7 @@ export const shijiesaiData = [
         "no": 90607,
         "AInfo": {
             "name": "166-mr",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 6,
                 22,
@@ -9290,7 +9290,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 35,
@@ -9312,7 +9312,7 @@ export const shijiesaiData = [
         "no": 90608,
         "AInfo": {
             "name": "166-阿白",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 36,
                 10,
@@ -9322,7 +9322,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "190-神秘人物",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 6,
                 13,
@@ -9343,7 +9343,7 @@ export const shijiesaiData = [
         "no": 90701,
         "AInfo": {
             "name": "200-黑曜",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 2,
                 22,
@@ -9353,7 +9353,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "204-袁骏",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 30,
@@ -9377,7 +9377,7 @@ export const shijiesaiData = [
         "no": 90702,
         "AInfo": {
             "name": "194-Dang",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 30,
                 2,
@@ -9387,7 +9387,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "208-杀破猪",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 30,
@@ -9412,7 +9412,7 @@ export const shijiesaiData = [
         "no": 90703,
         "AInfo": {
             "name": "193-渡",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 16,
                 11,
@@ -9422,7 +9422,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "206-电量不足",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 11,
@@ -9443,7 +9443,7 @@ export const shijiesaiData = [
         "no": 90704,
         "AInfo": {
             "name": "200-镇魂 CSI",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 25,
                 3,
@@ -9453,7 +9453,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "193-泡泡跑得快",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 16,
                 11,
@@ -9474,7 +9474,7 @@ export const shijiesaiData = [
         "no": 90705,
         "AInfo": {
             "name": "204-袁骏",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 30,
@@ -9484,7 +9484,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "208-杀破猪",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 30,
@@ -9505,7 +9505,7 @@ export const shijiesaiData = [
         "no": 90706,
         "AInfo": {
             "name": "206-电量不足",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 11,
@@ -9515,7 +9515,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "200-镇魂 CSI",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 25,
                 3,
@@ -9539,7 +9539,7 @@ export const shijiesaiData = [
         "no": 90707,
         "AInfo": {
             "name": "204-袁骏",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 30,
@@ -9549,7 +9549,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "200-镇魂 CSI",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 25,
                 3,
@@ -9570,7 +9570,7 @@ export const shijiesaiData = [
         "no": 90708,
         "AInfo": {
             "name": "208-杀破猪",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 30,
@@ -9580,7 +9580,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "206-电量不足",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 11,
@@ -9603,7 +9603,7 @@ export const shijiesaiData = [
         "no": 90801,
         "AInfo": {
             "name": "230-Tong（乱舞夜樱）",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 5,
@@ -9613,7 +9613,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "235-飔飈飧",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 34,
                 3,
@@ -9635,7 +9635,7 @@ export const shijiesaiData = [
         "no": 90802,
         "AInfo": {
             "name": "242-Prul",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 4,
                 35,
@@ -9645,7 +9645,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "238-TKCiVi（夜风）",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 37,
                 32,
@@ -9666,7 +9666,7 @@ export const shijiesaiData = [
         "no": 90803,
         "AInfo": {
             "name": "232-不是我鸭",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 22,
                 2,
@@ -9676,7 +9676,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234-湖北中和信合",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -9697,7 +9697,7 @@ export const shijiesaiData = [
         "no": 90804,
         "AInfo": {
             "name": "232-三火",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 22,
                 2,
@@ -9707,7 +9707,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "253-余月",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -9731,7 +9731,7 @@ export const shijiesaiData = [
         "no": 90805,
         "AInfo": {
             "name": "230-Tong（乱舞夜樱）",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 5,
@@ -9741,7 +9741,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "238-TKCiVi（夜风）",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 37,
                 32,
@@ -9762,7 +9762,7 @@ export const shijiesaiData = [
         "no": 90806,
         "AInfo": {
             "name": "234-湖北中和信合",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -9772,7 +9772,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "253-余月",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -9793,7 +9793,7 @@ export const shijiesaiData = [
         "no": 90807,
         "AInfo": {
             "name": "238-TKCiVi（夜风）",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 37,
                 32,
@@ -9803,7 +9803,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "253-余月",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -9824,7 +9824,7 @@ export const shijiesaiData = [
         "no": 90808,
         "AInfo": {
             "name": "230-Tong（乱舞夜樱）",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 5,
@@ -9834,7 +9834,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234-湖北中和信合",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 7,
@@ -9859,7 +9859,7 @@ export const shijiesaiData = [
         "no": 90901,
         "AInfo": {
             "name": "263-Re.",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 2,
                 22,
@@ -9869,7 +9869,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-神14871...",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 1,
                 5,
@@ -9892,7 +9892,7 @@ export const shijiesaiData = [
         "no": 90902,
         "AInfo": {
             "name": "278-佳龙降临",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 40,
                 22,
@@ -9902,7 +9902,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-阿源",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 37,
@@ -9923,7 +9923,7 @@ export const shijiesaiData = [
         "no": 90903,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 29,
                 3,
@@ -9933,7 +9933,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-凤凰涅槃",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 7,
@@ -9956,7 +9956,7 @@ export const shijiesaiData = [
         "no": 90904,
         "AInfo": {
             "name": "277-夜の微凉",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 22,
                 2,
@@ -9966,7 +9966,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-太阳出来去爬",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 3,
@@ -9988,7 +9988,7 @@ export const shijiesaiData = [
         "no": 90905,
         "AInfo": {
             "name": "281-神14871...",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 1,
                 5,
@@ -9998,7 +9998,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-阿源",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 37,
@@ -10019,7 +10019,7 @@ export const shijiesaiData = [
         "no": 90906,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 29,
                 3,
@@ -10029,7 +10029,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-太阳出来去爬",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 3,
@@ -10050,7 +10050,7 @@ export const shijiesaiData = [
         "no": 90907,
         "AInfo": {
             "name": "281-神14871...",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 1,
                 5,
@@ -10060,7 +10060,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-太阳出来去爬",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 3,
@@ -10081,7 +10081,7 @@ export const shijiesaiData = [
         "no": 90908,
         "AInfo": {
             "name": "265-阿源",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 37,
@@ -10091,7 +10091,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 29,
                 3,
@@ -10112,7 +10112,7 @@ export const shijiesaiData = [
         "no": 91001,
         "AInfo": {
             "name": "292-舒适圈",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 33,
@@ -10122,7 +10122,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-糯米糍滋",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 6,
                 13,
@@ -10147,7 +10147,7 @@ export const shijiesaiData = [
         "no": 91002,
         "AInfo": {
             "name": "311-大黑鱼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 39,
@@ -10157,7 +10157,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "303-徐yang",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 3,
                 40,
@@ -10174,7 +10174,7 @@ export const shijiesaiData = [
         "no": 91003,
         "AInfo": {
             "name": "319-十九",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 41,
                 5,
@@ -10184,7 +10184,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "320-马甲",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 37,
                 2,
@@ -10209,7 +10209,7 @@ export const shijiesaiData = [
         "no": 91004,
         "AInfo": {
             "name": "296-听故事的人",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 32,
                 37,
@@ -10219,7 +10219,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-咒法巨犟格罗",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 4,
                 7,
@@ -10244,7 +10244,7 @@ export const shijiesaiData = [
         "no": 91005,
         "AInfo": {
             "name": "292-舒适圈",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 33,
@@ -10254,7 +10254,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "311-大黑鱼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 39,
@@ -10277,7 +10277,7 @@ export const shijiesaiData = [
         "no": 91006,
         "AInfo": {
             "name": "320-马甲",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 37,
                 2,
@@ -10287,7 +10287,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-咒法巨犟格罗",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 4,
                 7,
@@ -10311,7 +10311,7 @@ export const shijiesaiData = [
         "no": 91007,
         "AInfo": {
             "name": "311-大黑鱼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 39,
@@ -10321,7 +10321,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-咒法巨犟格罗",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 4,
                 7,
@@ -10346,7 +10346,7 @@ export const shijiesaiData = [
         "no": 91008,
         "AInfo": {
             "name": "292-舒适圈",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 33,
@@ -10356,7 +10356,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "320-马甲",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 37,
                 2,
@@ -10379,7 +10379,7 @@ export const shijiesaiData = [
         "no": 91101,
         "AInfo": {
             "name": "337-小趴菜",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 38,
                 4,
@@ -10389,7 +10389,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "346-巴基大神",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 28,
                 39,
@@ -10411,7 +10411,7 @@ export const shijiesaiData = [
         "no": 91102,
         "AInfo": {
             "name": "337-Luo",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 5,
@@ -10421,7 +10421,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "333-心殇",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 2,
                 22,
@@ -10442,7 +10442,7 @@ export const shijiesaiData = [
         "no": 91103,
         "AInfo": {
             "name": "340-海夜浪涛涛",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 1,
                 13,
@@ -10452,7 +10452,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "336-药膳粥",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 3,
@@ -10473,7 +10473,7 @@ export const shijiesaiData = [
         "no": 91104,
         "AInfo": {
             "name": "330-小凯",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 34,
@@ -10483,7 +10483,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "349-游乐园",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 5,
@@ -10506,7 +10506,7 @@ export const shijiesaiData = [
         "no": 91105,
         "AInfo": {
             "name": "337-小趴菜",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 38,
                 4,
@@ -10516,7 +10516,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337-Luo",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 5,
@@ -10538,7 +10538,7 @@ export const shijiesaiData = [
         "no": 91106,
         "AInfo": {
             "name": "336-药膳粥",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 3,
@@ -10548,7 +10548,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "330-小凯",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 34,
@@ -10569,7 +10569,7 @@ export const shijiesaiData = [
         "no": 91107,
         "AInfo": {
             "name": "337-小趴菜",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 38,
                 4,
@@ -10579,7 +10579,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "336-药膳粥",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 3,
@@ -10603,7 +10603,7 @@ export const shijiesaiData = [
         "no": 91108,
         "AInfo": {
             "name": "337-Luo",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 5,
@@ -10613,7 +10613,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "330-小凯",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 34,
@@ -10634,7 +10634,7 @@ export const shijiesaiData = [
         "no": 91201,
         "AInfo": {
             "name": "354-无话说到没话说",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 41,
@@ -10644,7 +10644,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "353-善靍",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -10666,7 +10666,7 @@ export const shijiesaiData = [
         "no": 91202,
         "AInfo": {
             "name": "354-洎信",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 2,
@@ -10676,7 +10676,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-矢",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 37,
                 22,
@@ -10700,7 +10700,7 @@ export const shijiesaiData = [
         "no": 91203,
         "AInfo": {
             "name": "353-善霭",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 11,
@@ -10710,7 +10710,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-柴腾凯",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 1,
@@ -10732,7 +10732,7 @@ export const shijiesaiData = [
         "no": 91204,
         "AInfo": {
             "name": "354-sky",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -10742,7 +10742,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "363-带给人们幸福",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 22,
                 5,
@@ -10763,7 +10763,7 @@ export const shijiesaiData = [
         "no": 91205,
         "AInfo": {
             "name": "354-无话说到没话说",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 41,
@@ -10773,7 +10773,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-洎信",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 2,
@@ -10794,7 +10794,7 @@ export const shijiesaiData = [
         "no": 91206,
         "AInfo": {
             "name": "353-善霭",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 11,
@@ -10804,7 +10804,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-sky",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -10828,7 +10828,7 @@ export const shijiesaiData = [
         "no": 91207,
         "AInfo": {
             "name": "354-洎信",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 2,
@@ -10838,7 +10838,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-sky",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -10859,7 +10859,7 @@ export const shijiesaiData = [
         "no": 91208,
         "AInfo": {
             "name": "354-无话说到没话说",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 41,
@@ -10869,7 +10869,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "353-善靍",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -10893,7 +10893,7 @@ export const shijiesaiData = [
         "no": 91301,
         "AInfo": {
             "name": "385-WO笑笑",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 4,
@@ -10903,7 +10903,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 29,
@@ -10927,7 +10927,7 @@ export const shijiesaiData = [
         "no": 91302,
         "AInfo": {
             "name": "385-Grain",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 30,
                 22,
@@ -10937,7 +10937,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "393-一轮明月",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 29,
                 40,
@@ -10960,7 +10960,7 @@ export const shijiesaiData = [
         "no": 91303,
         "AInfo": {
             "name": "407-舞彩的世界",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 6,
                 40,
@@ -10970,7 +10970,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "397-独眼king",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 28,
                 11,
@@ -10993,7 +10993,7 @@ export const shijiesaiData = [
         "no": 91304,
         "AInfo": {
             "name": "385-微笑",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 38,
@@ -11003,7 +11003,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "413-再氪亿点点",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 36,
                 9,
@@ -11026,7 +11026,7 @@ export const shijiesaiData = [
         "no": 91305,
         "AInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 29,
@@ -11036,7 +11036,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "393-一轮明月",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 29,
                 41,
@@ -11061,7 +11061,7 @@ export const shijiesaiData = [
         "no": 91306,
         "AInfo": {
             "name": "397-独眼king",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 28,
                 11,
@@ -11071,7 +11071,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "385-微笑",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 38,
@@ -11092,7 +11092,7 @@ export const shijiesaiData = [
         "no": 91307,
         "AInfo": {
             "name": "393-一轮明月",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 29,
                 41,
@@ -11102,7 +11102,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "385-微笑",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 38,
@@ -11125,7 +11125,7 @@ export const shijiesaiData = [
         "no": 91308,
         "AInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 29,
@@ -11135,7 +11135,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "397-独眼king",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 28,
                 11,
@@ -11156,7 +11156,7 @@ export const shijiesaiData = [
         "no": 91401,
         "AInfo": {
             "name": "418-洛",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 7,
                 3,
@@ -11166,7 +11166,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "441-虾仁",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 30,
                 22,
@@ -11187,7 +11187,7 @@ export const shijiesaiData = [
         "no": 91402,
         "AInfo": {
             "name": "434-徐乐",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 37,
                 2,
@@ -11197,7 +11197,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "417-建峰",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 3,
                 25,
@@ -11214,7 +11214,7 @@ export const shijiesaiData = [
         "no": 91403,
         "AInfo": {
             "name": "417-岁寒",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -11224,7 +11224,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "436-苏幕",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 26,
                 39,
@@ -11246,7 +11246,7 @@ export const shijiesaiData = [
         "no": 91404,
         "AInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -11256,7 +11256,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "441-邱阳",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -11277,7 +11277,7 @@ export const shijiesaiData = [
         "no": 91405,
         "AInfo": {
             "name": "418-洛",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 7,
                 3,
@@ -11287,7 +11287,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "417-建峰",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 3,
                 25,
@@ -11308,7 +11308,7 @@ export const shijiesaiData = [
         "no": 91406,
         "AInfo": {
             "name": "417-岁寒",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -11318,7 +11318,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -11339,7 +11339,7 @@ export const shijiesaiData = [
         "no": 91407,
         "AInfo": {
             "name": "417-建峰",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 3,
                 25,
@@ -11349,7 +11349,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "417-岁寒",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -11372,7 +11372,7 @@ export const shijiesaiData = [
         "no": 91408,
         "AInfo": {
             "name": "418-洛",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 7,
                 3,
@@ -11382,7 +11382,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -11403,7 +11403,7 @@ export const shijiesaiData = [
         "no": 91501,
         "AInfo": {
             "name": "467-小助手",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 30,
                 40,
@@ -11413,7 +11413,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "450-猛猪突进",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 3,
                 34,
@@ -11437,7 +11437,7 @@ export const shijiesaiData = [
         "no": 91502,
         "AInfo": {
             "name": "468-9527",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -11447,7 +11447,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458-异界淘金者",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 32,
                 11,
@@ -11468,7 +11468,7 @@ export const shijiesaiData = [
         "no": 91503,
         "AInfo": {
             "name": "449-肥太狼",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 14,
                 29,
@@ -11478,7 +11478,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458-入眼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 6,
@@ -11499,7 +11499,7 @@ export const shijiesaiData = [
         "no": 91504,
         "AInfo": {
             "name": "449-星星之神",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -11509,7 +11509,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "475-随便",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 35,
                 4,
@@ -11530,7 +11530,7 @@ export const shijiesaiData = [
         "no": 91505,
         "AInfo": {
             "name": "450-猛猪突进",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 3,
                 34,
@@ -11540,7 +11540,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "468-9527",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -11561,7 +11561,7 @@ export const shijiesaiData = [
         "no": 91506,
         "AInfo": {
             "name": "458-入眼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 6,
@@ -11571,7 +11571,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "449-星星之神",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -11592,7 +11592,7 @@ export const shijiesaiData = [
         "no": 91507,
         "AInfo": {
             "name": "450-猛猪突进",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 3,
                 34,
@@ -11602,7 +11602,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "449-星星之神",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -11623,7 +11623,7 @@ export const shijiesaiData = [
         "no": 91508,
         "AInfo": {
             "name": "468-9527",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -11633,7 +11633,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458-入眼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 6,
@@ -11657,7 +11657,7 @@ export const shijiesaiData = [
         "no": 100101,
         "AInfo": {
             "name": "43-不如氪金",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 7,
                 5,
@@ -11667,7 +11667,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "64-。。。。。。",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 38,
                 22,
@@ -11691,7 +11691,7 @@ export const shijiesaiData = [
         "no": 100102,
         "AInfo": {
             "name": "11-桐人",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 30,
                 2,
@@ -11701,7 +11701,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "49-ZCY",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 33,
                 7,
@@ -11724,7 +11724,7 @@ export const shijiesaiData = [
         "no": 100103,
         "AInfo": {
             "name": "19-孙",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 41,
                 13,
@@ -11734,7 +11734,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-fat",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 38,
                 4,
@@ -11757,7 +11757,7 @@ export const shijiesaiData = [
         "no": 100104,
         "AInfo": {
             "name": "31-官洪江",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 22,
                 30,
@@ -11767,7 +11767,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 4,
@@ -11789,7 +11789,7 @@ export const shijiesaiData = [
         "no": 100105,
         "AInfo": {
             "name": "43-不如氪金",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 7,
                 5,
@@ -11799,7 +11799,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "49-ZCY",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 33,
                 7,
@@ -11820,7 +11820,7 @@ export const shijiesaiData = [
         "no": 100106,
         "AInfo": {
             "name": "19-孙",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 41,
                 13,
@@ -11830,7 +11830,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 4,
@@ -11851,7 +11851,7 @@ export const shijiesaiData = [
         "no": 100107,
         "AInfo": {
             "name": "43-不如氪金",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 7,
                 5,
@@ -11861,7 +11861,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "19-孙",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 41,
                 13,
@@ -11882,7 +11882,7 @@ export const shijiesaiData = [
         "no": 100108,
         "AInfo": {
             "name": "49-ZCY",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 33,
                 7,
@@ -11892,7 +11892,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 4,
@@ -11915,7 +11915,7 @@ export const shijiesaiData = [
         "no": 100201,
         "AInfo": {
             "name": "69-卓一塑业",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 4,
@@ -11925,7 +11925,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "127-零六",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 9,
                 36,
@@ -11949,7 +11949,7 @@ export const shijiesaiData = [
         "no": 100202,
         "AInfo": {
             "name": "75-Luo",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 22,
                 13,
@@ -11959,7 +11959,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "119-逆光 逐",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 13,
                 6,
@@ -11983,7 +11983,7 @@ export const shijiesaiData = [
         "no": 100203,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 4,
@@ -11993,7 +11993,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110-九亿少女的梦",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 34,
@@ -12016,7 +12016,7 @@ export const shijiesaiData = [
         "no": 100204,
         "AInfo": {
             "name": "83-行云流水",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 33,
                 4,
@@ -12026,7 +12026,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "117-不过须臾",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 20,
@@ -12049,7 +12049,7 @@ export const shijiesaiData = [
         "no": 100205,
         "AInfo": {
             "name": "69-卓一塑业",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 4,
@@ -12059,7 +12059,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "119-逆光 逐",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 13,
                 6,
@@ -12081,7 +12081,7 @@ export const shijiesaiData = [
         "no": 100206,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 4,
@@ -12091,7 +12091,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "117-不过须臾",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 20,
@@ -12113,7 +12113,7 @@ export const shijiesaiData = [
         "no": 100207,
         "AInfo": {
             "name": "119-逆光 逐",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 13,
                 6,
@@ -12123,7 +12123,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "117-不过须臾",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 20,
@@ -12145,7 +12145,7 @@ export const shijiesaiData = [
         "no": 100208,
         "AInfo": {
             "name": "69-卓一塑业",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 4,
@@ -12155,7 +12155,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "69-伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 7,
                 4,
@@ -12180,7 +12180,7 @@ export const shijiesaiData = [
         "no": 100301,
         "AInfo": {
             "name": "129-旧城之下",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 36,
                 9,
@@ -12190,7 +12190,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "191-理解力",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 13,
                 6,
@@ -12211,7 +12211,7 @@ export const shijiesaiData = [
         "no": 100302,
         "AInfo": {
             "name": "166-阿白",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 36,
                 2,
@@ -12221,7 +12221,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "190-神秘人物",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 13,
                 6,
@@ -12242,7 +12242,7 @@ export const shijiesaiData = [
         "no": 100303,
         "AInfo": {
             "name": "151-星空",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 38,
                 29,
@@ -12252,7 +12252,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 35,
@@ -12274,7 +12274,7 @@ export const shijiesaiData = [
         "no": 100304,
         "AInfo": {
             "name": "157-段",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 4,
@@ -12284,7 +12284,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "166-顾圆（水貂兔",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 13,
                 6,
@@ -12306,7 +12306,7 @@ export const shijiesaiData = [
         "no": 100305,
         "AInfo": {
             "name": "129-旧城之下",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 36,
                 9,
@@ -12316,7 +12316,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "166-阿白",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 36,
                 2,
@@ -12341,7 +12341,7 @@ export const shijiesaiData = [
         "no": 100306,
         "AInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 35,
@@ -12351,7 +12351,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "157-段",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 4,
@@ -12375,7 +12375,7 @@ export const shijiesaiData = [
         "no": 100307,
         "AInfo": {
             "name": "129-旧城之下",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 36,
                 9,
@@ -12385,7 +12385,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "157-段",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 4,
@@ -12406,7 +12406,7 @@ export const shijiesaiData = [
         "no": 100308,
         "AInfo": {
             "name": "166-阿白",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 36,
                 2,
@@ -12416,7 +12416,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 35,
@@ -12437,7 +12437,7 @@ export const shijiesaiData = [
         "no": 100401,
         "AInfo": {
             "name": "200-镇魂 CSI",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 34,
@@ -12447,7 +12447,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "208-杀破猪",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 30,
                 2,
@@ -12472,7 +12472,7 @@ export const shijiesaiData = [
         "no": 100402,
         "AInfo": {
             "name": "206-电量不足",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 11,
@@ -12482,7 +12482,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "194-On鸠",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 34,
                 9,
@@ -12503,7 +12503,7 @@ export const shijiesaiData = [
         "no": 100403,
         "AInfo": {
             "name": "200-黑耀",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 2,
@@ -12513,7 +12513,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234-湖北中和信合",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 4,
@@ -12534,7 +12534,7 @@ export const shijiesaiData = [
         "no": 100404,
         "AInfo": {
             "name": "194-Dang",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 2,
                 22,
@@ -12544,7 +12544,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "230-乱舞夜樱",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 25,
                 5,
@@ -12565,7 +12565,7 @@ export const shijiesaiData = [
         "no": 100405,
         "AInfo": {
             "name": "200-镇魂 CSI",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 34,
@@ -12575,7 +12575,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "206-电量不足",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 11,
@@ -12600,7 +12600,7 @@ export const shijiesaiData = [
         "no": 100406,
         "AInfo": {
             "name": "234-湖北中和信合",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 4,
@@ -12610,7 +12610,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "230-乱舞夜樱",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 25,
                 5,
@@ -12631,7 +12631,7 @@ export const shijiesaiData = [
         "no": 100407,
         "AInfo": {
             "name": "206-电量不足",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 11,
@@ -12641,7 +12641,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "230-乱舞夜樱",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 25,
                 5,
@@ -12664,7 +12664,7 @@ export const shijiesaiData = [
         "no": 100408,
         "AInfo": {
             "name": "200-镇魂 CSI",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 34,
@@ -12674,7 +12674,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234-湖北中和信合",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 4,
@@ -12699,7 +12699,7 @@ export const shijiesaiData = [
         "no": 100501,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 34,
@@ -12709,7 +12709,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-咒法巨犟格罗",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 7,
                 4,
@@ -12734,7 +12734,7 @@ export const shijiesaiData = [
         "no": 100502,
         "AInfo": {
             "name": "320-马甲",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 37,
                 2,
@@ -12744,7 +12744,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "311-大黑鱼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 39,
@@ -12767,7 +12767,7 @@ export const shijiesaiData = [
         "no": 100503,
         "AInfo": {
             "name": "277-橘子来了",
-            "kedu": 3,
+            "zhanli": 3,
             "hero": [
                 8,
                 2,
@@ -12777,7 +12777,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "298-SXF",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 13,
                 22,
@@ -12798,7 +12798,7 @@ export const shijiesaiData = [
         "no": 100504,
         "AInfo": {
             "name": "281-太阳出来去爬",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 3,
@@ -12808,7 +12808,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "292-舒适圈",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 35,
                 4,
@@ -12829,7 +12829,7 @@ export const shijiesaiData = [
         "no": 100505,
         "AInfo": {
             "name": "318-咒法巨犟格罗",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 7,
                 4,
@@ -12839,7 +12839,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "311-大黑鱼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 39,
@@ -12864,7 +12864,7 @@ export const shijiesaiData = [
         "no": 100506,
         "AInfo": {
             "name": "298-SXF",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 13,
                 22,
@@ -12874,7 +12874,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "292-舒适圈",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 35,
                 4,
@@ -12896,7 +12896,7 @@ export const shijiesaiData = [
         "no": 100507,
         "AInfo": {
             "name": "318-咒法巨犟格罗",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 7,
                 4,
@@ -12906,7 +12906,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "298-SXF",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 13,
                 22,
@@ -12929,7 +12929,7 @@ export const shijiesaiData = [
         "no": 100508,
         "AInfo": {
             "name": "311-大黑鱼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 22,
                 39,
@@ -12939,7 +12939,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "292-舒适圈",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 35,
                 4,
@@ -12960,7 +12960,7 @@ export const shijiesaiData = [
         "no": 100601,
         "AInfo": {
             "name": "363-带给人们幸福",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 22,
@@ -12970,7 +12970,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-洎信",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 37,
                 6,
@@ -12993,7 +12993,7 @@ export const shijiesaiData = [
         "no": 100602,
         "AInfo": {
             "name": "354-无语到没话说",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 4,
@@ -13003,7 +13003,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "340-暗影",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 30,
                 40,
@@ -13025,7 +13025,7 @@ export const shijiesaiData = [
         "no": 100603,
         "AInfo": {
             "name": "337-入眼",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 5,
@@ -13035,7 +13035,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "353-善霭",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 11,
                 4,
@@ -13057,7 +13057,7 @@ export const shijiesaiData = [
         "no": 100604,
         "AInfo": {
             "name": "337-入眼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 38,
                 4,
@@ -13067,7 +13067,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-sky",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -13089,7 +13089,7 @@ export const shijiesaiData = [
         "no": 100605,
         "AInfo": {
             "name": "354-洎信",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 37,
                 6,
@@ -13099,7 +13099,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-无语到没话说",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 4,
@@ -13123,7 +13123,7 @@ export const shijiesaiData = [
         "no": 100606,
         "AInfo": {
             "name": "337-入眼",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 5,
@@ -13133,7 +13133,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-sky",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -13158,7 +13158,7 @@ export const shijiesaiData = [
         "no": 100607,
         "AInfo": {
             "name": "354-洎信",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 37,
                 6,
@@ -13168,7 +13168,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-sky",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -13189,7 +13189,7 @@ export const shijiesaiData = [
         "no": 100608,
         "AInfo": {
             "name": "354-无语到没话说",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 4,
@@ -13199,7 +13199,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337-入眼",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 5,
@@ -13220,7 +13220,7 @@ export const shijiesaiData = [
         "no": 100701,
         "AInfo": {
             "name": "395-Wesley",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 41,
@@ -13230,7 +13230,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "397-独眼king",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 28,
                 4,
@@ -13251,7 +13251,7 @@ export const shijiesaiData = [
         "no": 100702,
         "AInfo": {
             "name": "393-一轮明月",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 29,
                 40,
@@ -13261,7 +13261,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "413-再氪亿点点",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 34,
                 9,
@@ -13284,7 +13284,7 @@ export const shijiesaiData = [
         "no": 100703,
         "AInfo": {
             "name": "385-微笑",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 41,
                 5,
@@ -13294,7 +13294,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -13319,7 +13319,7 @@ export const shijiesaiData = [
         "no": 100704,
         "AInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 37,
                 32,
@@ -13329,7 +13329,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "418-恶势力",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 3,
@@ -13352,7 +13352,7 @@ export const shijiesaiData = [
         "no": 100705,
         "AInfo": {
             "name": "397-独眼king",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 28,
                 4,
@@ -13362,7 +13362,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "393-一轮明月",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 29,
                 40,
@@ -13386,7 +13386,7 @@ export const shijiesaiData = [
         "no": 100706,
         "AInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -13396,7 +13396,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 37,
                 32,
@@ -13417,7 +13417,7 @@ export const shijiesaiData = [
         "no": 100707,
         "AInfo": {
             "name": "397-独眼king",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 28,
                 4,
@@ -13427,7 +13427,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -13448,7 +13448,7 @@ export const shijiesaiData = [
         "no": 100708,
         "AInfo": {
             "name": "393-一轮明月",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 29,
                 40,
@@ -13458,7 +13458,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 37,
                 32,
@@ -13481,7 +13481,7 @@ export const shijiesaiData = [
         "no": 100801,
         "AInfo": {
             "name": "450-猛猪突进",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 3,
                 36,
@@ -13491,7 +13491,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-王某某",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 11,
@@ -13513,7 +13513,7 @@ export const shijiesaiData = [
         "no": 100802,
         "AInfo": {
             "name": "458-入眼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 6,
@@ -13523,7 +13523,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "475-随便",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 36,
                 4,
@@ -13544,7 +13544,7 @@ export const shijiesaiData = [
         "no": 100803,
         "AInfo": {
             "name": "468-9527",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -13554,7 +13554,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "449-974577",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 9,
                 29,
@@ -13576,7 +13576,7 @@ export const shijiesaiData = [
         "no": 100804,
         "AInfo": {
             "name": "467-小助手",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 30,
                 40,
@@ -13586,7 +13586,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-有事语音",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 35,
@@ -13610,7 +13610,7 @@ export const shijiesaiData = [
         "no": 100805,
         "AInfo": {
             "name": "481-王某某",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 11,
@@ -13620,7 +13620,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458-入眼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 6,
@@ -13644,7 +13644,7 @@ export const shijiesaiData = [
         "no": 100806,
         "AInfo": {
             "name": "468-9527",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -13654,7 +13654,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-有事语音",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 35,
@@ -13676,7 +13676,7 @@ export const shijiesaiData = [
         "no": 100807,
         "AInfo": {
             "name": "458-入眼",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 6,
@@ -13686,7 +13686,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-有事语音",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 11,
                 35,
@@ -13708,7 +13708,7 @@ export const shijiesaiData = [
         "no": 100808,
         "AInfo": {
             "name": "481-王某某",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 11,
@@ -13718,7 +13718,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "468-9527",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -13740,7 +13740,7 @@ export const shijiesaiData = [
         "no": 110101,
         "AInfo": {
             "name": "15-牧有寒",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 8,
                 5,
@@ -13750,7 +13750,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-异界-受害者",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 22,
@@ -13771,7 +13771,7 @@ export const shijiesaiData = [
         "no": 110102,
         "AInfo": {
             "name": "21-无名",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 4,
@@ -13781,7 +13781,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "27-罗昊",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 40,
@@ -13804,7 +13804,7 @@ export const shijiesaiData = [
         "no": 110103,
         "AInfo": {
             "name": "27-热血战歌",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 36,
@@ -13814,7 +13814,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "22-塔罗会愚者",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 27,
@@ -13836,7 +13836,7 @@ export const shijiesaiData = [
         "no": 110104,
         "AInfo": {
             "name": "11-Stephe",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -13846,7 +13846,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 4,
@@ -13867,7 +13867,7 @@ export const shijiesaiData = [
         "no": 110105,
         "AInfo": {
             "name": "26-异界-受害者",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 22,
@@ -13877,7 +13877,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "21-无名",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 4,
@@ -13899,7 +13899,7 @@ export const shijiesaiData = [
         "no": 110106,
         "AInfo": {
             "name": "27-热血战歌",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 36,
@@ -13909,7 +13909,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 4,
@@ -13934,7 +13934,7 @@ export const shijiesaiData = [
         "no": 110107,
         "AInfo": {
             "name": "26-异界-受害者",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 22,
@@ -13944,7 +13944,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 4,
@@ -13966,7 +13966,7 @@ export const shijiesaiData = [
         "no": 110108,
         "AInfo": {
             "name": "21-无名",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 4,
@@ -13976,7 +13976,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "27-热血战歌",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 36,
@@ -14000,7 +14000,7 @@ export const shijiesaiData = [
         "no": 110201,
         "AInfo": {
             "name": "40-獬豸",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 2,
@@ -14010,7 +14010,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "64-。。。。。。",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 22,
@@ -14034,7 +14034,7 @@ export const shijiesaiData = [
         "no": 110202,
         "AInfo": {
             "name": "50-氪金真冤种",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 29,
                 11,
@@ -14044,7 +14044,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "43-闹笑话的绅士",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 4,
@@ -14069,7 +14069,7 @@ export const shijiesaiData = [
         "no": 110203,
         "AInfo": {
             "name": "56-颜",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 32,
@@ -14079,7 +14079,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-异界-淘金者",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 4,
@@ -14100,7 +14100,7 @@ export const shijiesaiData = [
         "no": 110204,
         "AInfo": {
             "name": "49-ZCY",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 33,
                 7,
@@ -14110,7 +14110,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "46-教授",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -14131,7 +14131,7 @@ export const shijiesaiData = [
         "no": 110205,
         "AInfo": {
             "name": "64-。。。。。。",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 22,
@@ -14141,7 +14141,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "50-氪金真冤种",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 29,
                 11,
@@ -14164,7 +14164,7 @@ export const shijiesaiData = [
         "no": 110206,
         "AInfo": {
             "name": "49-ZCY",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 33,
                 7,
@@ -14174,7 +14174,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-异界-淘金者",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 4,
@@ -14195,7 +14195,7 @@ export const shijiesaiData = [
         "no": 110207,
         "AInfo": {
             "name": "64-。。。。。。",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 22,
@@ -14205,7 +14205,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-异界-淘金者",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 4,
@@ -14230,7 +14230,7 @@ export const shijiesaiData = [
         "no": 110208,
         "AInfo": {
             "name": "50-氪金真冤种",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 29,
                 11,
@@ -14240,7 +14240,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "49-ZCY",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 33,
                 7,
@@ -14265,7 +14265,7 @@ export const shijiesaiData = [
         "no": 110301,
         "AInfo": {
             "name": "95-Atte",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -14275,7 +14275,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "91-李果",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 3,
@@ -14296,7 +14296,7 @@ export const shijiesaiData = [
         "no": 110302,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -14306,7 +14306,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "70-小陈",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 7,
@@ -14327,7 +14327,7 @@ export const shijiesaiData = [
         "no": 110303,
         "AInfo": {
             "name": "83-行云流水",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 4,
@@ -14337,7 +14337,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75-Luo",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 13,
@@ -14359,7 +14359,7 @@ export const shijiesaiData = [
         "no": 110304,
         "AInfo": {
             "name": "69-卓一塑业",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -14369,7 +14369,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "95-熠熠生辉",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -14394,7 +14394,7 @@ export const shijiesaiData = [
         "no": 110305,
         "AInfo": {
             "name": "91-李果",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 3,
@@ -14404,7 +14404,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "69-伴宫星自",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -14428,7 +14428,7 @@ export const shijiesaiData = [
         "no": 110306,
         "AInfo": {
             "name": "83-行云流水",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 4,
@@ -14438,7 +14438,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "69-卓一塑业",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -14462,7 +14462,7 @@ export const shijiesaiData = [
         "no": 110307,
         "AInfo": {
             "name": "91-李果",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 3,
@@ -14472,7 +14472,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "83-行云流水",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 4,
@@ -14494,7 +14494,7 @@ export const shijiesaiData = [
         "no": 110308,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -14504,7 +14504,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "69-卓一塑业",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -14529,7 +14529,7 @@ export const shijiesaiData = [
         "no": 110401,
         "AInfo": {
             "name": "101-tristy",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -14539,7 +14539,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "119-铁蛋",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -14563,7 +14563,7 @@ export const shijiesaiData = [
         "no": 110402,
         "AInfo": {
             "name": "117-不过须臾",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 25,
@@ -14573,7 +14573,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "118-風尘依旧",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 27,
                 11,
@@ -14595,7 +14595,7 @@ export const shijiesaiData = [
         "no": 110403,
         "AInfo": {
             "name": "100-净添乱的汪汪",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 36,
@@ -14605,7 +14605,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110-Z.W",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -14626,7 +14626,7 @@ export const shijiesaiData = [
         "no": 110404,
         "AInfo": {
             "name": "99-河中山",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 3,
@@ -14636,7 +14636,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "127-零六",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 36,
@@ -14658,7 +14658,7 @@ export const shijiesaiData = [
         "no": 110405,
         "AInfo": {
             "name": "101-tristy",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -14668,7 +14668,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "117-不过须臾",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 25,
@@ -14690,7 +14690,7 @@ export const shijiesaiData = [
         "no": 110406,
         "AInfo": {
             "name": "110-Z.W",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -14700,7 +14700,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "99-河中山",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 3,
@@ -14721,7 +14721,7 @@ export const shijiesaiData = [
         "no": 110407,
         "AInfo": {
             "name": "101-tristy",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -14731,7 +14731,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110-Z.W",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -14756,7 +14756,7 @@ export const shijiesaiData = [
         "no": 110408,
         "AInfo": {
             "name": "117-不过须臾",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 25,
@@ -14766,7 +14766,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "99-河中山",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 3,
@@ -14791,7 +14791,7 @@ export const shijiesaiData = [
         "no": 110501,
         "AInfo": {
             "name": "129-旧城之下",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 25,
@@ -14801,7 +14801,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "159-Jason",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -14824,7 +14824,7 @@ export const shijiesaiData = [
         "no": 110502,
         "AInfo": {
             "name": "145-杜佳捷",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 2,
@@ -14834,7 +14834,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "144-zwy",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 38,
@@ -14857,7 +14857,7 @@ export const shijiesaiData = [
         "no": 110503,
         "AInfo": {
             "name": "149-灰企鹅呆瓜",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 38,
@@ -14867,7 +14867,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "151-suola",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 3,
@@ -14889,7 +14889,7 @@ export const shijiesaiData = [
         "no": 110504,
         "AInfo": {
             "name": "133-神经蛙",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 29,
                 38,
@@ -14899,7 +14899,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "131-孔琦",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 22,
@@ -14924,7 +14924,7 @@ export const shijiesaiData = [
         "no": 110505,
         "AInfo": {
             "name": "129-旧城之下",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 25,
@@ -14934,7 +14934,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "144-zwy",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 38,
@@ -14955,7 +14955,7 @@ export const shijiesaiData = [
         "no": 110506,
         "AInfo": {
             "name": "149-灰企鹅呆瓜",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 38,
@@ -14965,7 +14965,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "133-神经蛙",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 29,
                 38,
@@ -14987,7 +14987,7 @@ export const shijiesaiData = [
         "no": 110507,
         "AInfo": {
             "name": "144-zwy",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 38,
@@ -14997,7 +14997,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "133-神经蛙",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 29,
                 38,
@@ -15018,7 +15018,7 @@ export const shijiesaiData = [
         "no": 110508,
         "AInfo": {
             "name": "129-旧城之下",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 25,
@@ -15028,7 +15028,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "149-灰企鹅呆瓜",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 38,
@@ -15052,7 +15052,7 @@ export const shijiesaiData = [
         "no": 110601,
         "AInfo": {
             "name": "166-顾圆（水貂兔",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 13,
                 6,
@@ -15062,7 +15062,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "167-qq",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 4,
@@ -15083,7 +15083,7 @@ export const shijiesaiData = [
         "no": 110602,
         "AInfo": {
             "name": "177-烟头烫外星人",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 5,
@@ -15093,7 +15093,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "176-柳暗花明",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 34,
@@ -15115,7 +15115,7 @@ export const shijiesaiData = [
         "no": 110603,
         "AInfo": {
             "name": "161-青辰",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 22,
@@ -15125,7 +15125,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "170-阿源",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -15147,7 +15147,7 @@ export const shijiesaiData = [
         "no": 110604,
         "AInfo": {
             "name": "166-阿白",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 36,
                 9,
@@ -15157,7 +15157,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "190-神秘人物",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -15182,7 +15182,7 @@ export const shijiesaiData = [
         "no": 110605,
         "AInfo": {
             "name": "166-顾圆（水貂兔",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 13,
                 6,
@@ -15192,7 +15192,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "177-烟头烫外星人",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 5,
@@ -15213,7 +15213,7 @@ export const shijiesaiData = [
         "no": 110606,
         "AInfo": {
             "name": "170-阿源",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -15223,7 +15223,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "166-阿白",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 36,
                 9,
@@ -15244,7 +15244,7 @@ export const shijiesaiData = [
         "no": 110607,
         "AInfo": {
             "name": "166-顾圆（水貂兔",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 13,
                 6,
@@ -15254,7 +15254,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "166-阿白",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 36,
                 9,
@@ -15275,7 +15275,7 @@ export const shijiesaiData = [
         "no": 110608,
         "AInfo": {
             "name": "177-烟头烫外星人",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 5,
@@ -15285,7 +15285,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "170-阿源",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -15306,7 +15306,7 @@ export const shijiesaiData = [
         "no": 110701,
         "AInfo": {
             "name": "200-镇魂CSI",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 7,
@@ -15316,7 +15316,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "204-袁骏",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 22,
@@ -15340,7 +15340,7 @@ export const shijiesaiData = [
         "no": 110702,
         "AInfo": {
             "name": "193-泡泡跑得快",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 16,
@@ -15350,7 +15350,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "208-杀破猪",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 2,
@@ -15374,7 +15374,7 @@ export const shijiesaiData = [
         "no": 110703,
         "AInfo": {
             "name": "194-Dang",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -15384,7 +15384,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "206-电量不足",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 11,
@@ -15405,7 +15405,7 @@ export const shijiesaiData = [
         "no": 110704,
         "AInfo": {
             "name": "200-黑曜",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 22,
@@ -15415,7 +15415,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "201-断罪之燚",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -15437,7 +15437,7 @@ export const shijiesaiData = [
         "no": 110705,
         "AInfo": {
             "name": "200-镇魂CSI",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 7,
@@ -15447,7 +15447,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "208-杀破猪",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 2,
@@ -15471,7 +15471,7 @@ export const shijiesaiData = [
         "no": 110706,
         "AInfo": {
             "name": "206-电量不足",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 11,
@@ -15481,7 +15481,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "200-黑曜",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 22,
@@ -15502,7 +15502,7 @@ export const shijiesaiData = [
         "no": 110707,
         "AInfo": {
             "name": "200-镇魂CSI",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 7,
@@ -15512,7 +15512,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "200-黑曜",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 22,
@@ -15533,7 +15533,7 @@ export const shijiesaiData = [
         "no": 110708,
         "AInfo": {
             "name": "208-杀破猪",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 2,
@@ -15543,7 +15543,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "206-电量不足",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 11,
@@ -15565,7 +15565,7 @@ export const shijiesaiData = [
         "no": 110801,
         "AInfo": {
             "name": "230-乱舞夜樱",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 3,
@@ -15575,7 +15575,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "255-X.A.Y",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 3,
@@ -15596,7 +15596,7 @@ export const shijiesaiData = [
         "no": 110802,
         "AInfo": {
             "name": "242-Prul",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -15606,7 +15606,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "238-夜风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 32,
@@ -15627,7 +15627,7 @@ export const shijiesaiData = [
         "no": 110803,
         "AInfo": {
             "name": "246-旋风大狗子",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -15637,7 +15637,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234-湖北中和信合",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 4,
@@ -15658,7 +15658,7 @@ export const shijiesaiData = [
         "no": 110804,
         "AInfo": {
             "name": "232-三火",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 30,
@@ -15668,7 +15668,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "253-余月",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -15689,7 +15689,7 @@ export const shijiesaiData = [
         "no": 110805,
         "AInfo": {
             "name": "230-乱舞夜樱",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 3,
@@ -15699,7 +15699,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "238-夜风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 32,
@@ -15720,7 +15720,7 @@ export const shijiesaiData = [
         "no": 110806,
         "AInfo": {
             "name": "234-湖北中和信合",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 4,
@@ -15730,7 +15730,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "232-三火",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 30,
@@ -15751,7 +15751,7 @@ export const shijiesaiData = [
         "no": 110807,
         "AInfo": {
             "name": "238-夜风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 32,
@@ -15761,7 +15761,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "232-三火",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 30,
@@ -15782,7 +15782,7 @@ export const shijiesaiData = [
         "no": 110808,
         "AInfo": {
             "name": "230-乱舞夜樱",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 3,
@@ -15792,7 +15792,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234-湖北中和信合",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 4,
@@ -15817,7 +15817,7 @@ export const shijiesaiData = [
         "no": 110901,
         "AInfo": {
             "name": "263-Re.",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 22,
@@ -15827,7 +15827,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-阿源",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 32,
@@ -15848,7 +15848,7 @@ export const shijiesaiData = [
         "no": 110902,
         "AInfo": {
             "name": "277-橘子来了",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 8,
                 2,
@@ -15858,7 +15858,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-勤",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 37,
@@ -15881,7 +15881,7 @@ export const shijiesaiData = [
         "no": 110903,
         "AInfo": {
             "name": "264-石头",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -15891,7 +15891,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-凤凰涅槃",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 21,
@@ -15913,7 +15913,7 @@ export const shijiesaiData = [
         "no": 110904,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -15923,7 +15923,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-太阳出来去爬",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -15946,7 +15946,7 @@ export const shijiesaiData = [
         "no": 110905,
         "AInfo": {
             "name": "265-阿源",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 32,
@@ -15956,7 +15956,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "277-橘子来了",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 8,
                 2,
@@ -15977,7 +15977,7 @@ export const shijiesaiData = [
         "no": 110906,
         "AInfo": {
             "name": "265-凤凰涅槃",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 21,
@@ -15987,7 +15987,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-太阳出来去爬",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -16010,7 +16010,7 @@ export const shijiesaiData = [
         "no": 110907,
         "AInfo": {
             "name": "277-橘子来了",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 8,
                 2,
@@ -16020,7 +16020,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-凤凰涅槃",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 21,
@@ -16042,7 +16042,7 @@ export const shijiesaiData = [
         "no": 110908,
         "AInfo": {
             "name": "265-阿源",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 32,
@@ -16052,7 +16052,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-太阳出来去爬",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -16073,7 +16073,7 @@ export const shijiesaiData = [
         "no": 111001,
         "AInfo": {
             "name": "292-舒适圈",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 33,
@@ -16083,7 +16083,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "298-Contin",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 29,
                 38,
@@ -16104,7 +16104,7 @@ export const shijiesaiData = [
         "no": 111002,
         "AInfo": {
             "name": "320-马甲",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 2,
@@ -16114,7 +16114,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-异界淘金者",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -16136,7 +16136,7 @@ export const shijiesaiData = [
         "no": 111003,
         "AInfo": {
             "name": "319-十九",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 11,
@@ -16146,7 +16146,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-咒法巨犟格罗",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -16170,7 +16170,7 @@ export const shijiesaiData = [
         "no": 111004,
         "AInfo": {
             "name": "296-听故事的人",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 3,
@@ -16180,7 +16180,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-糯米糍滋",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 5,
@@ -16204,7 +16204,7 @@ export const shijiesaiData = [
         "no": 111005,
         "AInfo": {
             "name": "292-舒适圈",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 33,
@@ -16214,7 +16214,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "320-马甲",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 2,
@@ -16236,7 +16236,7 @@ export const shijiesaiData = [
         "no": 111006,
         "AInfo": {
             "name": "319-十九",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 11,
@@ -16246,7 +16246,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-糯米糍滋",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 5,
@@ -16267,7 +16267,7 @@ export const shijiesaiData = [
         "no": 111007,
         "AInfo": {
             "name": "320-马甲",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 2,
@@ -16277,7 +16277,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "319-十九",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 11,
@@ -16299,7 +16299,7 @@ export const shijiesaiData = [
         "no": 111008,
         "AInfo": {
             "name": "292-舒适圈",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 33,
@@ -16309,7 +16309,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-糯米糍滋",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 5,
@@ -16330,7 +16330,7 @@ export const shijiesaiData = [
         "no": 111101,
         "AInfo": {
             "name": "336-药膳粥",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 5,
@@ -16340,7 +16340,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "340-三四",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 1,
                 41,
@@ -16361,7 +16361,7 @@ export const shijiesaiData = [
         "no": 111102,
         "AInfo": {
             "name": "337-入眼1",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -16371,7 +16371,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "333-Tong",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -16394,7 +16394,7 @@ export const shijiesaiData = [
         "no": 111103,
         "AInfo": {
             "name": "337-入眼2",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 38,
@@ -16404,7 +16404,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "330-小凯",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -16427,7 +16427,7 @@ export const shijiesaiData = [
         "no": 111104,
         "AInfo": {
             "name": "333-摸鱼",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 13,
                 6,
@@ -16437,7 +16437,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "335-代理记账Ma",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 34,
@@ -16460,7 +16460,7 @@ export const shijiesaiData = [
         "no": 111105,
         "AInfo": {
             "name": "336-药膳粥",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 5,
@@ -16470,7 +16470,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337-入眼1",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -16491,7 +16491,7 @@ export const shijiesaiData = [
         "no": 111106,
         "AInfo": {
             "name": "337-入眼2",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 38,
@@ -16501,7 +16501,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "333-摸鱼",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 13,
                 6,
@@ -16524,7 +16524,7 @@ export const shijiesaiData = [
         "no": 111107,
         "AInfo": {
             "name": "336-药膳粥",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 5,
@@ -16534,7 +16534,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "333-摸鱼",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 13,
                 6,
@@ -16555,7 +16555,7 @@ export const shijiesaiData = [
         "no": 111108,
         "AInfo": {
             "name": "337-入眼1",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -16565,7 +16565,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337-入眼2",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 38,
@@ -16590,7 +16590,7 @@ export const shijiesaiData = [
         "no": 111201,
         "AInfo": {
             "name": "354-无语到没话说",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 5,
@@ -16600,7 +16600,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "361-LSJ",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 22,
@@ -16622,7 +16622,7 @@ export const shijiesaiData = [
         "no": 111202,
         "AInfo": {
             "name": "353-善霭",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 3,
@@ -16632,7 +16632,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "361-Sam.Zh",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 30,
@@ -16653,7 +16653,7 @@ export const shijiesaiData = [
         "no": 111203,
         "AInfo": {
             "name": "354-洎信",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 32,
@@ -16663,7 +16663,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "363-带给人们幸福",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 22,
@@ -16687,7 +16687,7 @@ export const shijiesaiData = [
         "no": 111204,
         "AInfo": {
             "name": "354-Sky",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -16697,7 +16697,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-柴腾凯",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 1,
@@ -16719,7 +16719,7 @@ export const shijiesaiData = [
         "no": 111205,
         "AInfo": {
             "name": "354-无语到没话说",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 5,
@@ -16729,7 +16729,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "353-善霭",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 3,
@@ -16752,7 +16752,7 @@ export const shijiesaiData = [
         "no": 111206,
         "AInfo": {
             "name": "354-洎信",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 32,
@@ -16762,7 +16762,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-Sky",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -16783,7 +16783,7 @@ export const shijiesaiData = [
         "no": 111207,
         "AInfo": {
             "name": "353-善霭",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 3,
@@ -16793,7 +16793,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-洎信",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 32,
@@ -16815,7 +16815,7 @@ export const shijiesaiData = [
         "no": 111208,
         "AInfo": {
             "name": "354-无语到没话说",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 5,
@@ -16825,7 +16825,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-Sky",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -16847,7 +16847,7 @@ export const shijiesaiData = [
         "no": 111301,
         "AInfo": {
             "name": "385-微笑",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -16857,7 +16857,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "385-WO笑笑",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 5,
@@ -16880,7 +16880,7 @@ export const shijiesaiData = [
         "no": 111302,
         "AInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 32,
@@ -16890,7 +16890,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "397-独眼king",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 28,
                 39,
@@ -16911,7 +16911,7 @@ export const shijiesaiData = [
         "no": 111303,
         "AInfo": {
             "name": "413-淮南冯诗诗",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 5,
@@ -16921,7 +16921,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "393-一轮明月",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 4,
@@ -16943,7 +16943,7 @@ export const shijiesaiData = [
         "no": 111304,
         "AInfo": {
             "name": "393-漫漫长路人会迷路",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 33,
                 42,
@@ -16953,7 +16953,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "395-豹米花",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 11,
@@ -16976,7 +16976,7 @@ export const shijiesaiData = [
         "no": 111305,
         "AInfo": {
             "name": "385-WO笑笑",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 5,
@@ -16986,7 +16986,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 32,
@@ -17008,7 +17008,7 @@ export const shijiesaiData = [
         "no": 111306,
         "AInfo": {
             "name": "393-一轮明月",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 4,
@@ -17018,7 +17018,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "395-豹米花",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 11,
@@ -17041,7 +17041,7 @@ export const shijiesaiData = [
         "no": 111307,
         "AInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 32,
@@ -17051,7 +17051,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "395-豹米花",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 11,
@@ -17073,7 +17073,7 @@ export const shijiesaiData = [
         "no": 111308,
         "AInfo": {
             "name": "385-WO笑笑",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 5,
@@ -17083,7 +17083,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "393-一轮明月",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 4,
@@ -17107,7 +17107,7 @@ export const shijiesaiData = [
         "no": 111401,
         "AInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -17117,7 +17117,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "441-邱阳",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -17138,7 +17138,7 @@ export const shijiesaiData = [
         "no": 111402,
         "AInfo": {
             "name": "417-岁寒",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 13,
@@ -17148,7 +17148,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "441-虾仁",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 39,
                 2,
@@ -17172,7 +17172,7 @@ export const shijiesaiData = [
         "no": 111403,
         "AInfo": {
             "name": "417-建峰",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -17182,7 +17182,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "436-Malone",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 15,
@@ -17203,7 +17203,7 @@ export const shijiesaiData = [
         "no": 111404,
         "AInfo": {
             "name": "418-恶势力",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -17213,7 +17213,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "441-岁岁平安",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 42,
@@ -17234,7 +17234,7 @@ export const shijiesaiData = [
         "no": 111405,
         "AInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -17244,7 +17244,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "417-岁寒",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 13,
@@ -17265,7 +17265,7 @@ export const shijiesaiData = [
         "no": 111406,
         "AInfo": {
             "name": "417-建峰",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -17275,7 +17275,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "418-恶势力",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -17296,7 +17296,7 @@ export const shijiesaiData = [
         "no": 111407,
         "AInfo": {
             "name": "417-岁寒",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 13,
@@ -17306,7 +17306,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "418-恶势力",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -17327,7 +17327,7 @@ export const shijiesaiData = [
         "no": 111408,
         "AInfo": {
             "name": "418-想要猫爬架",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -17337,7 +17337,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "417-建峰",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -17358,7 +17358,7 @@ export const shijiesaiData = [
         "no": 111501,
         "AInfo": {
             "name": "453-生",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 29,
@@ -17368,7 +17368,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "475-随便",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 35,
                 4,
@@ -17389,7 +17389,7 @@ export const shijiesaiData = [
         "no": 111502,
         "AInfo": {
             "name": "468-9527",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -17399,7 +17399,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "478-青山",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 40,
@@ -17420,7 +17420,7 @@ export const shijiesaiData = [
         "no": 111503,
         "AInfo": {
             "name": "467-寂风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -17430,7 +17430,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458-换个发牌员吧",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 32,
                 11,
@@ -17451,7 +17451,7 @@ export const shijiesaiData = [
         "no": 111504,
         "AInfo": {
             "name": "449-974577",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 36,
@@ -17461,7 +17461,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "473-雨落轻",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 34,
@@ -17483,7 +17483,7 @@ export const shijiesaiData = [
         "no": 111505,
         "AInfo": {
             "name": "453-生",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 29,
@@ -17493,7 +17493,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "468-9527",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -17516,7 +17516,7 @@ export const shijiesaiData = [
         "no": 111506,
         "AInfo": {
             "name": "467-寂风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -17526,7 +17526,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "449-974577",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 36,
@@ -17548,7 +17548,7 @@ export const shijiesaiData = [
         "no": 111507,
         "AInfo": {
             "name": "453-生",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 29,
@@ -17558,7 +17558,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "467-寂风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -17582,7 +17582,7 @@ export const shijiesaiData = [
         "no": 111508,
         "AInfo": {
             "name": "468-9527",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -17592,7 +17592,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "449-974577",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 36,
@@ -17613,7 +17613,7 @@ export const shijiesaiData = [
         "no": 111601,
         "AInfo": {
             "name": "481-张三",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 22,
@@ -17623,7 +17623,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "489-o。O",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 30,
@@ -17644,7 +17644,7 @@ export const shijiesaiData = [
         "no": 111602,
         "AInfo": {
             "name": "481-月下独酌",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 18,
                 26,
@@ -17654,7 +17654,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-星辰",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 3,
@@ -17679,7 +17679,7 @@ export const shijiesaiData = [
         "no": 111603,
         "AInfo": {
             "name": "481-有事语音",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 41,
@@ -17689,7 +17689,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "489-岁月易逝",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 13,
                 1,
@@ -17714,7 +17714,7 @@ export const shijiesaiData = [
         "no": 111604,
         "AInfo": {
             "name": "481-王某某",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 11,
@@ -17724,7 +17724,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-一切都是梦",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -17745,7 +17745,7 @@ export const shijiesaiData = [
         "no": 111605,
         "AInfo": {
             "name": "481-张三",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 22,
@@ -17755,7 +17755,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-星辰",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 3,
@@ -17779,7 +17779,7 @@ export const shijiesaiData = [
         "no": 111606,
         "AInfo": {
             "name": "481-有事语音",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 41,
@@ -17789,7 +17789,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-王某某",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 11,
@@ -17813,7 +17813,7 @@ export const shijiesaiData = [
         "no": 111607,
         "AInfo": {
             "name": "481-张三",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 22,
@@ -17823,7 +17823,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-有事语音",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 41,
@@ -17844,7 +17844,7 @@ export const shijiesaiData = [
         "no": 111608,
         "AInfo": {
             "name": "481-星辰",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 3,
@@ -17854,7 +17854,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-王某某",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 11,
@@ -17878,7 +17878,7 @@ export const shijiesaiData = [
         "no": 120101,
         "AInfo": {
             "name": "49-ZCY",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 7,
                 4,
@@ -17888,7 +17888,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "22-塔罗会愚者",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 30,
                 7,
@@ -17911,7 +17911,7 @@ export const shijiesaiData = [
         "no": 120102,
         "AInfo": {
             "name": "12-叶某人",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 35,
@@ -17921,7 +17921,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "50-Mr",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 3,
@@ -17946,7 +17946,7 @@ export const shijiesaiData = [
         "no": 120103,
         "AInfo": {
             "name": "27-热血战歌",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 34,
@@ -17956,7 +17956,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "43-闹笑话的绅士",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 35,
@@ -17980,7 +17980,7 @@ export const shijiesaiData = [
         "no": 120104,
         "AInfo": {
             "name": "26-狗宁",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 33,
                 4,
@@ -17990,7 +17990,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-fat",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 4,
@@ -18014,7 +18014,7 @@ export const shijiesaiData = [
         "no": 120105,
         "AInfo": {
             "name": "49-ZCY",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 7,
                 4,
@@ -18024,7 +18024,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "50-Mr",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 3,
@@ -18048,7 +18048,7 @@ export const shijiesaiData = [
         "no": 120106,
         "AInfo": {
             "name": "27-热血战歌",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 34,
@@ -18058,7 +18058,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-fat",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 4,
@@ -18082,7 +18082,7 @@ export const shijiesaiData = [
         "no": 120107,
         "AInfo": {
             "name": "50-Mr",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 3,
@@ -18092,7 +18092,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "27-热血战歌",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 3,
                 34,
@@ -18113,7 +18113,7 @@ export const shijiesaiData = [
         "no": 120108,
         "AInfo": {
             "name": "49-ZCY",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 7,
                 4,
@@ -18123,7 +18123,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-fat",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 4,
@@ -18147,7 +18147,7 @@ export const shijiesaiData = [
         "no": 120201,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 5,
                 4,
@@ -18157,7 +18157,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75-倪",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 40,
@@ -18178,7 +18178,7 @@ export const shijiesaiData = [
         "no": 120202,
         "AInfo": {
             "name": "75-Luo",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 30,
@@ -18188,7 +18188,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "119-逆光 逐",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 6,
                 13,
@@ -18212,7 +18212,7 @@ export const shijiesaiData = [
         "no": 120203,
         "AInfo": {
             "name": "69-卓一塑业",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 5,
@@ -18222,7 +18222,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "99-河中山",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 34,
                 3,
@@ -18245,7 +18245,7 @@ export const shijiesaiData = [
         "no": 120204,
         "AInfo": {
             "name": "117-不过须臾",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 25,
                 3,
@@ -18255,7 +18255,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "101-大土",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 40,
@@ -18278,7 +18278,7 @@ export const shijiesaiData = [
         "no": 120205,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 5,
                 4,
@@ -18288,7 +18288,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75-Luo",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 30,
@@ -18310,7 +18310,7 @@ export const shijiesaiData = [
         "no": 120206,
         "AInfo": {
             "name": "99-河中山",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 34,
                 3,
@@ -18320,7 +18320,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "117-不过须臾",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 25,
                 3,
@@ -18345,7 +18345,7 @@ export const shijiesaiData = [
         "no": 120207,
         "AInfo": {
             "name": "75-Luo",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 13,
                 30,
@@ -18355,7 +18355,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "117-不过须臾",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 25,
                 3,
@@ -18378,7 +18378,7 @@ export const shijiesaiData = [
         "no": 120208,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 5,
                 4,
@@ -18388,7 +18388,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "99-河中山",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 34,
                 3,
@@ -18411,7 +18411,7 @@ export const shijiesaiData = [
         "no": 120301,
         "AInfo": {
             "name": "129-旧城之下",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 25,
                 13,
@@ -18421,7 +18421,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "149-企鹅",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 38,
@@ -18442,7 +18442,7 @@ export const shijiesaiData = [
         "no": 120302,
         "AInfo": {
             "name": "144-zwy",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 15,
@@ -18452,7 +18452,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "157-#",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 41,
@@ -18474,7 +18474,7 @@ export const shijiesaiData = [
         "no": 120303,
         "AInfo": {
             "name": "148-大核桃",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 37,
                 32,
@@ -18484,7 +18484,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 5,
@@ -18509,7 +18509,7 @@ export const shijiesaiData = [
         "no": 120304,
         "AInfo": {
             "name": "159-Jason",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -18519,7 +18519,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "166-阿白",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 36,
                 9,
@@ -18544,7 +18544,7 @@ export const shijiesaiData = [
         "no": 120305,
         "AInfo": {
             "name": "149-企鹅",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 38,
@@ -18554,7 +18554,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "144-zwy",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 15,
@@ -18579,7 +18579,7 @@ export const shijiesaiData = [
         "no": 120306,
         "AInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 5,
@@ -18589,7 +18589,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "159-Jason",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -18612,7 +18612,7 @@ export const shijiesaiData = [
         "no": 120307,
         "AInfo": {
             "name": "144-zwy",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 15,
@@ -18622,7 +18622,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "159-Jason",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -18645,7 +18645,7 @@ export const shijiesaiData = [
         "no": 120308,
         "AInfo": {
             "name": "149-企鹅",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 38,
@@ -18655,7 +18655,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "170-阿源",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 4,
                 5,
@@ -18677,7 +18677,7 @@ export const shijiesaiData = [
         "no": 120401,
         "AInfo": {
             "name": "200-镇魂CSI",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 29,
                 3,
@@ -18687,7 +18687,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "206-电量不足",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 25,
                 5,
@@ -18711,7 +18711,7 @@ export const shijiesaiData = [
         "no": 120402,
         "AInfo": {
             "name": "208-杀破猪",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 30,
                 2,
@@ -18721,7 +18721,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "193-泡泡跑得快",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 11,
                 16,
@@ -18745,7 +18745,7 @@ export const shijiesaiData = [
         "no": 120403,
         "AInfo": {
             "name": "200-黑曜",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -18755,7 +18755,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234-湖北中和信合",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 5,
                 4,
@@ -18776,7 +18776,7 @@ export const shijiesaiData = [
         "no": 120404,
         "AInfo": {
             "name": "221-阿玛尼",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 7,
                 16,
@@ -18786,7 +18786,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "194-On鸩",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 29,
                 9,
@@ -18809,7 +18809,7 @@ export const shijiesaiData = [
         "no": 120405,
         "AInfo": {
             "name": "206-电量不足",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 25,
                 5,
@@ -18819,7 +18819,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "208-杀破猪",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 30,
                 2,
@@ -18841,7 +18841,7 @@ export const shijiesaiData = [
         "no": 120406,
         "AInfo": {
             "name": "234-湖北中和信合",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 5,
                 4,
@@ -18851,7 +18851,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "194-On鸩",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 29,
                 9,
@@ -18873,7 +18873,7 @@ export const shijiesaiData = [
         "no": 120407,
         "AInfo": {
             "name": "208-杀破猪",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 30,
                 2,
@@ -18883,7 +18883,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "194-On鸩",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 29,
                 9,
@@ -18904,7 +18904,7 @@ export const shijiesaiData = [
         "no": 120408,
         "AInfo": {
             "name": "206-电量不足",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 25,
                 5,
@@ -18914,7 +18914,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234-湖北中和信合",
-            "kedu": 9,
+            "zhanli": 9,
             "hero": [
                 5,
                 4,
@@ -18936,7 +18936,7 @@ export const shijiesaiData = [
         "no": 120501,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 34,
@@ -18946,7 +18946,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-舔马腚",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 6,
                 5,
@@ -18969,7 +18969,7 @@ export const shijiesaiData = [
         "no": 120502,
         "AInfo": {
             "name": "296-听故事的人",
-            "kedu": 4,
+            "zhanli": 4,
             "hero": [
                 2,
                 3,
@@ -18979,7 +18979,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-太阳出来了",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 41,
                 5,
@@ -19001,7 +19001,7 @@ export const shijiesaiData = [
         "no": 120503,
         "AInfo": {
             "name": "277-橘子来了",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 2,
                 22,
@@ -19011,7 +19011,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "320-马甲",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 37,
                 30,
@@ -19035,7 +19035,7 @@ export const shijiesaiData = [
         "no": 120504,
         "AInfo": {
             "name": "281-惊蛰",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 1,
                 5,
@@ -19045,7 +19045,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "292-舒适圈",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 7,
@@ -19066,7 +19066,7 @@ export const shijiesaiData = [
         "no": 120505,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 34,
@@ -19076,7 +19076,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-太阳出来了",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 41,
                 5,
@@ -19100,7 +19100,7 @@ export const shijiesaiData = [
         "no": 120506,
         "AInfo": {
             "name": "320-马甲",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 37,
                 30,
@@ -19110,7 +19110,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "292-舒适圈",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 7,
@@ -19135,7 +19135,7 @@ export const shijiesaiData = [
         "no": 120507,
         "AInfo": {
             "name": "281-太阳出来了",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 41,
                 5,
@@ -19145,7 +19145,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "292-舒适圈",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 7,
@@ -19167,7 +19167,7 @@ export const shijiesaiData = [
         "no": 120508,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 3,
                 34,
@@ -19177,7 +19177,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "320-马甲",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 37,
                 30,
@@ -19201,7 +19201,7 @@ export const shijiesaiData = [
         "no": 120601,
         "AInfo": {
             "name": "369-一见如故...",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 34,
@@ -19211,7 +19211,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-sky",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -19233,7 +19233,7 @@ export const shijiesaiData = [
         "no": 120602,
         "AInfo": {
             "name": "354-无语到没话说",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -19243,7 +19243,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "340-暗影",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 2,
                 22,
@@ -19264,7 +19264,7 @@ export const shijiesaiData = [
         "no": 120603,
         "AInfo": {
             "name": "337-入眼",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -19274,7 +19274,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-洎信",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 6,
                 37,
@@ -19299,7 +19299,7 @@ export const shijiesaiData = [
         "no": 120604,
         "AInfo": {
             "name": "337-入眼",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 38,
                 29,
@@ -19309,7 +19309,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-柴腾凯",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 1,
@@ -19332,7 +19332,7 @@ export const shijiesaiData = [
         "no": 120605,
         "AInfo": {
             "name": "354-sky",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -19342,7 +19342,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-无语到没话说",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -19367,7 +19367,7 @@ export const shijiesaiData = [
         "no": 120606,
         "AInfo": {
             "name": "337-入眼",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -19377,7 +19377,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337-入眼",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 38,
                 29,
@@ -19400,7 +19400,7 @@ export const shijiesaiData = [
         "no": 120607,
         "AInfo": {
             "name": "354-无语到没话说",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 5,
                 41,
@@ -19410,7 +19410,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337-入眼",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 38,
                 29,
@@ -19434,7 +19434,7 @@ export const shijiesaiData = [
         "no": 120608,
         "AInfo": {
             "name": "354-sky",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -19444,7 +19444,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337-入眼",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 41,
@@ -19468,7 +19468,7 @@ export const shijiesaiData = [
         "no": 120701,
         "AInfo": {
             "name": "395-豹米花",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 11,
@@ -19478,7 +19478,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "397-独眼King",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 28,
@@ -19503,7 +19503,7 @@ export const shijiesaiData = [
         "no": 120702,
         "AInfo": {
             "name": "393-一轮明月",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 34,
@@ -19513,7 +19513,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "439-湗潇",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 11,
@@ -19534,7 +19534,7 @@ export const shijiesaiData = [
         "no": 120703,
         "AInfo": {
             "name": "385-WO笑笑",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 7,
@@ -19544,7 +19544,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "385-巴斯光年",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 5,
                 15,
@@ -19565,7 +19565,7 @@ export const shijiesaiData = [
         "no": 120704,
         "AInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 37,
@@ -19575,7 +19575,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "417-建峰",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 34,
@@ -19596,7 +19596,7 @@ export const shijiesaiData = [
         "no": 120705,
         "AInfo": {
             "name": "397-独眼King",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 28,
@@ -19606,7 +19606,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "393-一轮明月",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 34,
@@ -19628,7 +19628,7 @@ export const shijiesaiData = [
         "no": 120706,
         "AInfo": {
             "name": "385-WO笑笑",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 7,
@@ -19638,7 +19638,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 37,
@@ -19663,7 +19663,7 @@ export const shijiesaiData = [
         "no": 120707,
         "AInfo": {
             "name": "397-独眼King",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 28,
@@ -19673,7 +19673,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "385-WO笑笑",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 4,
                 7,
@@ -19695,7 +19695,7 @@ export const shijiesaiData = [
         "no": 120708,
         "AInfo": {
             "name": "393-一轮明月",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 34,
@@ -19705,7 +19705,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 8,
+            "zhanli": 8,
             "hero": [
                 3,
                 37,
@@ -19727,7 +19727,7 @@ export const shijiesaiData = [
         "no": 120801,
         "AInfo": {
             "name": "481-星辰",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 4,
@@ -19737,7 +19737,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "505-无情",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 1,
                 5,
@@ -19760,7 +19760,7 @@ export const shijiesaiData = [
         "no": 120802,
         "AInfo": {
             "name": "481-王某某",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 11,
@@ -19770,7 +19770,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "475-随便",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 33,
                 4,
@@ -19792,7 +19792,7 @@ export const shijiesaiData = [
         "no": 120803,
         "AInfo": {
             "name": "468-9527",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 4,
@@ -19802,7 +19802,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "467-小助手",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 30,
                 34,
@@ -19824,7 +19824,7 @@ export const shijiesaiData = [
         "no": 120804,
         "AInfo": {
             "name": "467-寂风",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 5,
@@ -19834,7 +19834,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "453-生",
-            "kedu": 5,
+            "zhanli": 5,
             "hero": [
                 4,
                 29,
@@ -19855,7 +19855,7 @@ export const shijiesaiData = [
         "no": 120805,
         "AInfo": {
             "name": "481-星辰",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 4,
@@ -19865,7 +19865,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-王某某",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 11,
@@ -19886,7 +19886,7 @@ export const shijiesaiData = [
         "no": 120806,
         "AInfo": {
             "name": "468-9527",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 4,
@@ -19896,7 +19896,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "467-寂风",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 5,
@@ -19918,7 +19918,7 @@ export const shijiesaiData = [
         "no": 120807,
         "AInfo": {
             "name": "481-星辰",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 3,
                 4,
@@ -19928,7 +19928,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "467-寂风",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 4,
                 5,
@@ -19949,7 +19949,7 @@ export const shijiesaiData = [
         "no": 120808,
         "AInfo": {
             "name": "481-王某某",
-            "kedu": 6,
+            "zhanli": 6,
             "hero": [
                 5,
                 11,
@@ -19959,7 +19959,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "468-9527",
-            "kedu": 7,
+            "zhanli": 7,
             "hero": [
                 5,
                 4,
@@ -19980,7 +19980,7 @@ export const shijiesaiData = [
         "no": 130101,
         "AInfo": {
             "name": "21-无名",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 4,
@@ -19990,7 +19990,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "27-热血战歌",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 36,
@@ -20011,7 +20011,7 @@ export const shijiesaiData = [
         "no": 130102,
         "AInfo": {
             "name": "22-塔罗会愚者",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 27,
@@ -20021,7 +20021,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "28-恶魔猎手",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 1,
                 19,
@@ -20043,7 +20043,7 @@ export const shijiesaiData = [
         "no": 130103,
         "AInfo": {
             "name": "19-孙",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 13,
                 5,
@@ -20053,7 +20053,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "12-叶某人",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -20076,7 +20076,7 @@ export const shijiesaiData = [
         "no": 130104,
         "AInfo": {
             "name": "31-冰翼",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -20086,7 +20086,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -20108,7 +20108,7 @@ export const shijiesaiData = [
         "no": 130105,
         "AInfo": {
             "name": "27-热血战歌",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 36,
@@ -20118,7 +20118,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "22-塔罗会愚者",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 27,
@@ -20142,7 +20142,7 @@ export const shijiesaiData = [
         "no": 130106,
         "AInfo": {
             "name": "12-叶某人",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -20152,7 +20152,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -20173,7 +20173,7 @@ export const shijiesaiData = [
         "no": 130107,
         "AInfo": {
             "name": "22-塔罗会愚者",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 7,
                 27,
@@ -20183,7 +20183,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "12-叶某人",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -20207,7 +20207,7 @@ export const shijiesaiData = [
         "no": 130108,
         "AInfo": {
             "name": "27-热血战歌",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 36,
@@ -20217,7 +20217,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "26-狗宁",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -20241,7 +20241,7 @@ export const shijiesaiData = [
         "no": 130201,
         "AInfo": {
             "name": "56-颜",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 3,
@@ -20251,7 +20251,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "43-不如氪金",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -20272,7 +20272,7 @@ export const shijiesaiData = [
         "no": 130202,
         "AInfo": {
             "name": "49-ZCY",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -20282,7 +20282,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "41-异界淘金者",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -20306,7 +20306,7 @@ export const shijiesaiData = [
         "no": 130203,
         "AInfo": {
             "name": "50-Mr",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 11,
@@ -20316,7 +20316,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "43-闹笑话的绅士",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 3,
@@ -20333,7 +20333,7 @@ export const shijiesaiData = [
         "no": 130204,
         "AInfo": {
             "name": "48-果汁",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 36,
                 34,
@@ -20343,7 +20343,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "64-=",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 22,
@@ -20365,7 +20365,7 @@ export const shijiesaiData = [
         "no": 130205,
         "AInfo": {
             "name": "43-不如氪金",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -20375,7 +20375,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "49-ZCY",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -20400,7 +20400,7 @@ export const shijiesaiData = [
         "no": 130206,
         "AInfo": {
             "name": "43-闹笑话的绅士",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 3,
@@ -20410,7 +20410,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "64-=",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 22,
@@ -20431,7 +20431,7 @@ export const shijiesaiData = [
         "no": 130207,
         "AInfo": {
             "name": "49-ZCY",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -20441,7 +20441,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "64-=",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 22,
@@ -20465,7 +20465,7 @@ export const shijiesaiData = [
         "no": 130208,
         "AInfo": {
             "name": "43-不如氪金",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -20475,7 +20475,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "43-闹笑话的绅士",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 3,
@@ -20498,7 +20498,7 @@ export const shijiesaiData = [
         "no": 130301,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -20508,7 +20508,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "95-Atte",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 13,
                 6,
@@ -20529,7 +20529,7 @@ export const shijiesaiData = [
         "no": 130302,
         "AInfo": {
             "name": "81-风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -20539,7 +20539,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "91-李果",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -20560,7 +20560,7 @@ export const shijiesaiData = [
         "no": 130303,
         "AInfo": {
             "name": "69-卓一塑业",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 41,
@@ -20570,7 +20570,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75-Luo",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 13,
                 30,
@@ -20593,7 +20593,7 @@ export const shijiesaiData = [
         "no": 130304,
         "AInfo": {
             "name": "68-秀颜阿金",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 40,
                 30,
@@ -20603,7 +20603,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75-倪",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 40,
@@ -20625,7 +20625,7 @@ export const shijiesaiData = [
         "no": 130305,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -20635,7 +20635,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "91-李果",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -20657,7 +20657,7 @@ export const shijiesaiData = [
         "no": 130306,
         "AInfo": {
             "name": "69-卓一塑业",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 41,
@@ -20667,7 +20667,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75-倪",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 40,
@@ -20688,7 +20688,7 @@ export const shijiesaiData = [
         "no": 130307,
         "AInfo": {
             "name": "91-李果",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -20698,7 +20698,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "75-倪",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 40,
@@ -20719,7 +20719,7 @@ export const shijiesaiData = [
         "no": 130308,
         "AInfo": {
             "name": "69-伴宫星自",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -20729,7 +20729,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "69-卓一塑业",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 41,
@@ -20752,7 +20752,7 @@ export const shijiesaiData = [
         "no": 130401,
         "AInfo": {
             "name": "99-河中山",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 3,
@@ -20762,7 +20762,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "127-南橘",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 34,
@@ -20783,7 +20783,7 @@ export const shijiesaiData = [
         "no": 130402,
         "AInfo": {
             "name": "101-谢光雄",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 34,
@@ -20793,7 +20793,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "101-大土",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -20814,7 +20814,7 @@ export const shijiesaiData = [
         "no": 130403,
         "AInfo": {
             "name": "117-不过须臾",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 20,
@@ -20824,7 +20824,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "110-Z.W",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 25,
                 15,
@@ -20845,7 +20845,7 @@ export const shijiesaiData = [
         "no": 130404,
         "AInfo": {
             "name": "118-風尘依旧",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 17,
@@ -20855,7 +20855,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "124-蒋帆",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 5,
@@ -20877,7 +20877,7 @@ export const shijiesaiData = [
         "no": 130405,
         "AInfo": {
             "name": "99-河中山",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 3,
@@ -20887,7 +20887,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "101-大土",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -20908,7 +20908,7 @@ export const shijiesaiData = [
         "no": 130406,
         "AInfo": {
             "name": "117-不过须臾",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 20,
@@ -20918,7 +20918,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "118-風尘依旧",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 17,
@@ -20941,7 +20941,7 @@ export const shijiesaiData = [
         "no": 130407,
         "AInfo": {
             "name": "101-大土",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -20951,7 +20951,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "118-風尘依旧",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 17,
@@ -20975,7 +20975,7 @@ export const shijiesaiData = [
         "no": 130408,
         "AInfo": {
             "name": "99-河中山",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 3,
@@ -20985,7 +20985,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "117-不过须臾",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 20,
@@ -21009,7 +21009,7 @@ export const shijiesaiData = [
         "no": 130501,
         "AInfo": {
             "name": "129-旧城之下",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 25,
                 13,
@@ -21019,7 +21019,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "157-#",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -21044,7 +21044,7 @@ export const shijiesaiData = [
         "no": 130502,
         "AInfo": {
             "name": "149-灰企鹅呆瓜",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 38,
@@ -21054,7 +21054,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "146-KB",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 3,
@@ -21075,7 +21075,7 @@ export const shijiesaiData = [
         "no": 130503,
         "AInfo": {
             "name": "148-请叫我阿奎",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 34,
@@ -21085,7 +21085,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "144-九霄环佩",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -21106,7 +21106,7 @@ export const shijiesaiData = [
         "no": 130504,
         "AInfo": {
             "name": "148-大核桃",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 3,
@@ -21116,7 +21116,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "159-Jason",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -21137,7 +21137,7 @@ export const shijiesaiData = [
         "no": 130505,
         "AInfo": {
             "name": "157-#",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -21147,7 +21147,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "146-KB",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 3,
@@ -21170,7 +21170,7 @@ export const shijiesaiData = [
         "no": 130506,
         "AInfo": {
             "name": "144-九霄环佩",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -21180,7 +21180,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "148-大核桃",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 3,
@@ -21202,7 +21202,7 @@ export const shijiesaiData = [
         "no": 130507,
         "AInfo": {
             "name": "157-#",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -21212,7 +21212,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "148-大核桃",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 3,
@@ -21237,7 +21237,7 @@ export const shijiesaiData = [
         "no": 130508,
         "AInfo": {
             "name": "146-KB",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 3,
@@ -21247,7 +21247,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "144-九霄环佩",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 7,
@@ -21270,7 +21270,7 @@ export const shijiesaiData = [
         "no": 130601,
         "AInfo": {
             "name": "166-阿白",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 36,
                 9,
@@ -21280,7 +21280,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "190-神秘人物",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -21304,7 +21304,7 @@ export const shijiesaiData = [
         "no": 130602,
         "AInfo": {
             "name": "165-龟龟强啊",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 36,
@@ -21314,7 +21314,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "167-QQ",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 17,
@@ -21335,7 +21335,7 @@ export const shijiesaiData = [
         "no": 130603,
         "AInfo": {
             "name": "184-吾魂因土",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 29,
@@ -21345,7 +21345,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "177-轩",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 9,
@@ -21366,7 +21366,7 @@ export const shijiesaiData = [
         "no": 130604,
         "AInfo": {
             "name": "166-顾圆",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -21376,7 +21376,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "167-无与伦比的白",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 36,
                 9,
@@ -21397,7 +21397,7 @@ export const shijiesaiData = [
         "no": 130605,
         "AInfo": {
             "name": "166-阿白",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 36,
                 9,
@@ -21407,7 +21407,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "167-QQ",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 17,
@@ -21428,7 +21428,7 @@ export const shijiesaiData = [
         "no": 130606,
         "AInfo": {
             "name": "184-吾魂因土",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 29,
@@ -21438,7 +21438,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "167-无与伦比的白",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 36,
                 9,
@@ -21459,7 +21459,7 @@ export const shijiesaiData = [
         "no": 130607,
         "AInfo": {
             "name": "166-阿白",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 36,
                 9,
@@ -21469,7 +21469,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "184-吾魂因土",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 29,
@@ -21490,7 +21490,7 @@ export const shijiesaiData = [
         "no": 130608,
         "AInfo": {
             "name": "167-QQ",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 17,
@@ -21500,7 +21500,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "167-无与伦比的白",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 36,
                 9,
@@ -21521,7 +21521,7 @@ export const shijiesaiData = [
         "no": 130701,
         "AInfo": {
             "name": "203-开摆",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 39,
                 22,
@@ -21531,7 +21531,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "201-断罪之燚",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -21554,7 +21554,7 @@ export const shijiesaiData = [
         "no": 130702,
         "AInfo": {
             "name": "194-Dang",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 15,
@@ -21564,7 +21564,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "206-电量不足",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 3,
@@ -21589,7 +21589,7 @@ export const shijiesaiData = [
         "no": 130703,
         "AInfo": {
             "name": "193-泡泡跑得快",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 16,
                 11,
@@ -21599,7 +21599,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "208-杀破猪",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 2,
@@ -21621,7 +21621,7 @@ export const shijiesaiData = [
         "no": 130704,
         "AInfo": {
             "name": "200-黑曜",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 32,
                 37,
@@ -21631,7 +21631,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "202-Cai",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 12,
                 20,
@@ -21653,7 +21653,7 @@ export const shijiesaiData = [
         "no": 130705,
         "AInfo": {
             "name": "201-断罪之燚",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -21663,7 +21663,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "206-电量不足",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 3,
@@ -21684,7 +21684,7 @@ export const shijiesaiData = [
         "no": 130706,
         "AInfo": {
             "name": "208-杀破猪",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 2,
@@ -21694,7 +21694,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "200-黑曜",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 32,
                 37,
@@ -21715,7 +21715,7 @@ export const shijiesaiData = [
         "no": 130707,
         "AInfo": {
             "name": "201-断罪之燚",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -21725,7 +21725,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "200-黑曜",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 32,
                 37,
@@ -21749,7 +21749,7 @@ export const shijiesaiData = [
         "no": 130708,
         "AInfo": {
             "name": "206-电量不足",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 3,
@@ -21759,7 +21759,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "208-杀破猪",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 2,
@@ -21782,7 +21782,7 @@ export const shijiesaiData = [
         "no": 130801,
         "AInfo": {
             "name": "232-三火",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -21792,7 +21792,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "256-遥遥领先",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -21816,7 +21816,7 @@ export const shijiesaiData = [
         "no": 130802,
         "AInfo": {
             "name": "242-Prul",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -21826,7 +21826,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "235-飔飈飧",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 3,
@@ -21850,7 +21850,7 @@ export const shijiesaiData = [
         "no": 130803,
         "AInfo": {
             "name": "248-混酱猪肠粉",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 9,
@@ -21860,7 +21860,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234-律师",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -21881,7 +21881,7 @@ export const shijiesaiData = [
         "no": 130804,
         "AInfo": {
             "name": "238-夜风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 2,
@@ -21891,7 +21891,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "256-致郁画",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -21912,7 +21912,7 @@ export const shijiesaiData = [
         "no": 130805,
         "AInfo": {
             "name": "232-三火",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -21922,7 +21922,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "242-Prul",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -21943,7 +21943,7 @@ export const shijiesaiData = [
         "no": 130806,
         "AInfo": {
             "name": "234-律师",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -21953,7 +21953,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "238-夜风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 2,
@@ -21974,7 +21974,7 @@ export const shijiesaiData = [
         "no": 130807,
         "AInfo": {
             "name": "242-Prul",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -21984,7 +21984,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "238-夜风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 37,
                 2,
@@ -22005,7 +22005,7 @@ export const shijiesaiData = [
         "no": 130808,
         "AInfo": {
             "name": "232-三火",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -22015,7 +22015,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "234-律师",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -22036,7 +22036,7 @@ export const shijiesaiData = [
         "no": 130901,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -22046,7 +22046,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-惊蛰",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 1,
                 5,
@@ -22067,7 +22067,7 @@ export const shijiesaiData = [
         "no": 130902,
         "AInfo": {
             "name": "266-柴腾凯",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 2,
@@ -22077,7 +22077,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-勤",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -22102,7 +22102,7 @@ export const shijiesaiData = [
         "no": 130903,
         "AInfo": {
             "name": "264-石头",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -22112,7 +22112,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-凤凰涅槃",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 21,
                 7,
@@ -22137,7 +22137,7 @@ export const shijiesaiData = [
         "no": 130904,
         "AInfo": {
             "name": "286-*非",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 22,
@@ -22147,7 +22147,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-太阳出来了",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 1,
                 41,
@@ -22168,7 +22168,7 @@ export const shijiesaiData = [
         "no": 130905,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -22178,7 +22178,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "265-勤",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -22201,7 +22201,7 @@ export const shijiesaiData = [
         "no": 130906,
         "AInfo": {
             "name": "264-石头",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -22211,7 +22211,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-太阳出来了",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 1,
                 41,
@@ -22232,7 +22232,7 @@ export const shijiesaiData = [
         "no": 130907,
         "AInfo": {
             "name": "265-勤",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -22242,7 +22242,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "264-石头",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 2,
@@ -22265,7 +22265,7 @@ export const shijiesaiData = [
         "no": 130908,
         "AInfo": {
             "name": "262-陈炜鹏",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -22275,7 +22275,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "281-太阳出来了",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 1,
                 41,
@@ -22297,7 +22297,7 @@ export const shijiesaiData = [
         "no": 131001,
         "AInfo": {
             "name": "292-舒适圈",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 33,
@@ -22307,7 +22307,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "298-Contin",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 29,
                 38,
@@ -22328,7 +22328,7 @@ export const shijiesaiData = [
         "no": 131002,
         "AInfo": {
             "name": "319-十九",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 5,
@@ -22338,7 +22338,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "303-徐yang",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -22360,7 +22360,7 @@ export const shijiesaiData = [
         "no": 131003,
         "AInfo": {
             "name": "311-大黑鱼",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 37,
@@ -22370,7 +22370,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "298-守誓",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -22393,7 +22393,7 @@ export const shijiesaiData = [
         "no": 131004,
         "AInfo": {
             "name": "296-听故事的人",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 3,
@@ -22403,7 +22403,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "318-19舔马腚",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 5,
@@ -22425,7 +22425,7 @@ export const shijiesaiData = [
         "no": 131005,
         "AInfo": {
             "name": "292-舒适圈",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 33,
@@ -22435,7 +22435,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "319-十九",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 5,
@@ -22456,7 +22456,7 @@ export const shijiesaiData = [
         "no": 131006,
         "AInfo": {
             "name": "298-守誓",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -22466,7 +22466,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "296-听故事的人",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 3,
@@ -22489,7 +22489,7 @@ export const shijiesaiData = [
         "no": 131007,
         "AInfo": {
             "name": "319-十九",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 11,
                 5,
@@ -22499,7 +22499,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "296-听故事的人",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 3,
@@ -22522,7 +22522,7 @@ export const shijiesaiData = [
         "no": 131008,
         "AInfo": {
             "name": "292-舒适圈",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 33,
@@ -22532,7 +22532,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "298-守誓",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 13,
@@ -22554,7 +22554,7 @@ export const shijiesaiData = [
         "no": 131101,
         "AInfo": {
             "name": "340-暗影",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 22,
@@ -22564,7 +22564,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "333-Tong",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 22,
@@ -22587,7 +22587,7 @@ export const shijiesaiData = [
         "no": 131102,
         "AInfo": {
             "name": "337-入眼",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -22597,7 +22597,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "333-摸鱼",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 13,
                 6,
@@ -22618,7 +22618,7 @@ export const shijiesaiData = [
         "no": 131103,
         "AInfo": {
             "name": "337-入眼",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 38,
                 29,
@@ -22628,7 +22628,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "330-小凯",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 40,
@@ -22653,7 +22653,7 @@ export const shijiesaiData = [
         "no": 131104,
         "AInfo": {
             "name": "321-奇异果",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 22,
@@ -22663,7 +22663,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "340-三四",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 1,
                 13,
@@ -22685,7 +22685,7 @@ export const shijiesaiData = [
         "no": 131105,
         "AInfo": {
             "name": "333-Tong",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 22,
@@ -22695,7 +22695,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "337-入眼",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -22718,7 +22718,7 @@ export const shijiesaiData = [
         "no": 131106,
         "AInfo": {
             "name": "330-小凯",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 40,
@@ -22728,7 +22728,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "340-三四",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 1,
                 13,
@@ -22750,7 +22750,7 @@ export const shijiesaiData = [
         "no": 131107,
         "AInfo": {
             "name": "333-Tong",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 2,
                 22,
@@ -22760,7 +22760,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "340-三四",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 1,
                 13,
@@ -22783,7 +22783,7 @@ export const shijiesaiData = [
         "no": 131108,
         "AInfo": {
             "name": "337-入眼",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -22793,7 +22793,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "330-小凯",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 40,
@@ -22815,7 +22815,7 @@ export const shijiesaiData = [
         "no": 131201,
         "AInfo": {
             "name": "354-柴腾凯",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 1,
@@ -22825,7 +22825,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "377-19",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 40,
                 3,
@@ -22846,7 +22846,7 @@ export const shijiesaiData = [
         "no": 131202,
         "AInfo": {
             "name": "369-云山",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -22856,7 +22856,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-无语到没话说",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 4,
@@ -22877,7 +22877,7 @@ export const shijiesaiData = [
         "no": 131203,
         "AInfo": {
             "name": "354-洎信",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 37,
@@ -22887,7 +22887,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "363-带给人们幸福",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -22909,7 +22909,7 @@ export const shijiesaiData = [
         "no": 131204,
         "AInfo": {
             "name": "354-Sky",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -22919,7 +22919,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "377-19",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -22940,7 +22940,7 @@ export const shijiesaiData = [
         "no": 131205,
         "AInfo": {
             "name": "354-柴腾凯",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 1,
@@ -22950,7 +22950,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-无语到没话说",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 4,
@@ -22975,7 +22975,7 @@ export const shijiesaiData = [
         "no": 131206,
         "AInfo": {
             "name": "363-带给人们幸福",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -22985,7 +22985,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-Sky",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -23006,7 +23006,7 @@ export const shijiesaiData = [
         "no": 131207,
         "AInfo": {
             "name": "354-柴腾凯",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 1,
@@ -23016,7 +23016,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "363-带给人们幸福",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -23040,7 +23040,7 @@ export const shijiesaiData = [
         "no": 131208,
         "AInfo": {
             "name": "354-无语到没话说",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 4,
@@ -23050,7 +23050,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "354-Sky",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -23075,7 +23075,7 @@ export const shijiesaiData = [
         "no": 131301,
         "AInfo": {
             "name": "385-巴斯光年",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -23085,7 +23085,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "393-一轮明月",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 34,
@@ -23106,7 +23106,7 @@ export const shijiesaiData = [
         "no": 131302,
         "AInfo": {
             "name": "395-豹米花",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 11,
@@ -23116,7 +23116,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "397-救祓少女",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 11,
@@ -23137,7 +23137,7 @@ export const shijiesaiData = [
         "no": 131303,
         "AInfo": {
             "name": "400-西满亲蛋",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 14,
                 31,
@@ -23147,7 +23147,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 37,
@@ -23169,7 +23169,7 @@ export const shijiesaiData = [
         "no": 131304,
         "AInfo": {
             "name": "401-明记海鲜餐厅",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 40,
                 30,
@@ -23179,7 +23179,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "413-猕魂桃",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -23200,7 +23200,7 @@ export const shijiesaiData = [
         "no": 131305,
         "AInfo": {
             "name": "393-一轮明月",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 34,
@@ -23210,7 +23210,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "395-豹米花",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 11,
@@ -23231,7 +23231,7 @@ export const shijiesaiData = [
         "no": 131306,
         "AInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 37,
@@ -23241,7 +23241,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "413-猕魂桃",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -23262,7 +23262,7 @@ export const shijiesaiData = [
         "no": 131307,
         "AInfo": {
             "name": "395-豹米花",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 11,
@@ -23272,7 +23272,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "398-一只奶黄包",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 37,
@@ -23293,7 +23293,7 @@ export const shijiesaiData = [
         "no": 131308,
         "AInfo": {
             "name": "393-一轮明月",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 34,
@@ -23303,7 +23303,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "413-猕魂桃",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -23327,7 +23327,7 @@ export const shijiesaiData = [
         "no": 131401,
         "AInfo": {
             "name": "417-建峰",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 34,
@@ -23337,7 +23337,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "441-邱阳",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 5,
@@ -23360,7 +23360,7 @@ export const shijiesaiData = [
         "no": 131402,
         "AInfo": {
             "name": "433-海与日落",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 22,
@@ -23370,7 +23370,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "441-岁岁平安",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 22,
                 42,
@@ -23394,7 +23394,7 @@ export const shijiesaiData = [
         "no": 131403,
         "AInfo": {
             "name": "433-听风就是雨",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 15,
                 41,
@@ -23404,7 +23404,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "421-寒烟暮雨",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 40,
                 3,
@@ -23425,7 +23425,7 @@ export const shijiesaiData = [
         "no": 131404,
         "AInfo": {
             "name": "436-苏幕",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 18,
                 31,
@@ -23435,7 +23435,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "439-林某某",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -23459,7 +23459,7 @@ export const shijiesaiData = [
         "no": 131405,
         "AInfo": {
             "name": "441-邱阳",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 5,
@@ -23469,7 +23469,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "433-海与日落",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 22,
@@ -23490,7 +23490,7 @@ export const shijiesaiData = [
         "no": 131406,
         "AInfo": {
             "name": "433-听风就是雨",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 15,
                 41,
@@ -23500,7 +23500,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "439-林某某",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -23524,7 +23524,7 @@ export const shijiesaiData = [
         "no": 131407,
         "AInfo": {
             "name": "433-海与日落",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 6,
                 22,
@@ -23534,7 +23534,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "433-听风就是雨",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 15,
                 41,
@@ -23555,7 +23555,7 @@ export const shijiesaiData = [
         "no": 131408,
         "AInfo": {
             "name": "441-邱阳",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 41,
                 5,
@@ -23565,7 +23565,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "439-林某某",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -23588,7 +23588,7 @@ export const shijiesaiData = [
         "no": 131501,
         "AInfo": {
             "name": "449-974577",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 29,
@@ -23598,7 +23598,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "475-随便",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 33,
                 4,
@@ -23622,7 +23622,7 @@ export const shijiesaiData = [
         "no": 131502,
         "AInfo": {
             "name": "468-9527",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 38,
@@ -23632,7 +23632,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458-依旧非人类",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 11,
@@ -23654,7 +23654,7 @@ export const shijiesaiData = [
         "no": 131503,
         "AInfo": {
             "name": "467-小助手",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 30,
                 40,
@@ -23664,7 +23664,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458-换个发牌员吧",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 33,
@@ -23685,7 +23685,7 @@ export const shijiesaiData = [
         "no": 131504,
         "AInfo": {
             "name": "467-寂风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -23695,7 +23695,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "450-半夜遛恐龙",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 35,
@@ -23718,7 +23718,7 @@ export const shijiesaiData = [
         "no": 131505,
         "AInfo": {
             "name": "449-974577",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 29,
@@ -23728,7 +23728,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "468-9527",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 38,
@@ -23750,7 +23750,7 @@ export const shijiesaiData = [
         "no": 131506,
         "AInfo": {
             "name": "458-换个发牌员吧",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 33,
@@ -23760,7 +23760,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "467-寂风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -23781,7 +23781,7 @@ export const shijiesaiData = [
         "no": 131507,
         "AInfo": {
             "name": "449-974577",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 9,
                 29,
@@ -23791,7 +23791,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "467-寂风",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -23812,7 +23812,7 @@ export const shijiesaiData = [
         "no": 131508,
         "AInfo": {
             "name": "458-换个发牌员吧",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 33,
@@ -23822,7 +23822,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "458-换个发牌员吧",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 34,
                 33,
@@ -23847,7 +23847,7 @@ export const shijiesaiData = [
         "no": 131601,
         "AInfo": {
             "name": "481-张三",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 13,
                 6,
@@ -23857,7 +23857,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "489-总被女人骗",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -23878,7 +23878,7 @@ export const shijiesaiData = [
         "no": 131602,
         "AInfo": {
             "name": "481-星辰",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 4,
@@ -23888,7 +23888,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-月下独酌",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 18,
                 37,
@@ -23912,7 +23912,7 @@ export const shijiesaiData = [
         "no": 131603,
         "AInfo": {
             "name": "497-以父之名",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 5,
@@ -23922,7 +23922,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-有事语音",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 41,
@@ -23943,7 +23943,7 @@ export const shijiesaiData = [
         "no": 131604,
         "AInfo": {
             "name": "481-王某某",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -23953,7 +23953,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "505-无情",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 1,
                 15,
@@ -23974,7 +23974,7 @@ export const shijiesaiData = [
         "no": 131605,
         "AInfo": {
             "name": "489-总被女人骗",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -23984,7 +23984,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-星辰",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 4,
@@ -24007,7 +24007,7 @@ export const shijiesaiData = [
         "no": 131606,
         "AInfo": {
             "name": "481-有事语音",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 41,
@@ -24017,7 +24017,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-王某某",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -24038,7 +24038,7 @@ export const shijiesaiData = [
         "no": 131607,
         "AInfo": {
             "name": "481-星辰",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 3,
                 4,
@@ -24048,7 +24048,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-有事语音",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 4,
                 41,
@@ -24073,7 +24073,7 @@ export const shijiesaiData = [
         "no": 131608,
         "AInfo": {
             "name": "489-总被女人骗",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 41,
@@ -24083,7 +24083,7 @@ export const shijiesaiData = [
         },
         "BInfo": {
             "name": "481-王某某",
-            "kedu": 0,
+            "zhanli": 0,
             "hero": [
                 5,
                 4,
@@ -24101,6 +24101,1569 @@ export const shijiesaiData = [
             4,
             2,
             2
+        ]
+    },
+    {
+        "id": 745,
+        "no": 140101,
+        "AInfo": {
+            "name": "49-ZCY",
+            "zhanli": 138550000,
+            "hero": [
+                4,
+                33,
+                7,
+                35
+            ]
+        },
+        "BInfo": {
+            "name": "64-=",
+            "zhanli": 110830000,
+            "hero": [
+                38,
+                8,
+                29,
+                40
+            ]
+        },
+        "shengfuList": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1
+        ]
+    },
+    {
+        "id": 746,
+        "no": 140102,
+        "AInfo": {
+            "name": "12-叶某人",
+            "zhanli": 91440000,
+            "hero": [
+                4,
+                33,
+                38,
+                35
+            ]
+        },
+        "BInfo": {
+            "name": "50-Mr",
+            "zhanli": 113520000,
+            "hero": [
+                3,
+                11,
+                17,
+                4
+            ]
+        },
+        "shengfuList": [
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+        ]
+    },
+    {
+        "id": 747,
+        "no": 140103,
+        "AInfo": {
+            "name": "31-杭州有人帮",
+            "zhanli": 88210000,
+            "hero": [
+                3,
+                34,
+                36,
+                12
+            ]
+        },
+        "BInfo": {
+            "name": "43-闹笑话的绅士",
+            "zhanli": 141540000,
+            "hero": [
+                4,
+                3,
+                7,
+                35
+            ]
+        },
+        "shengfuList": [
+            1,
+            2,
+            2,
+            4,
+            2,
+            2
+        ]
+    },
+    {
+        "id": 748,
+        "no": 140104,
+        "AInfo": {
+            "name": "27-热血战歌",
+            "zhanli": 150340000,
+            "hero": [
+                3,
+                36,
+                14,
+                34
+            ]
+        },
+        "BInfo": {
+            "name": "43-不如氪金",
+            "zhanli": 121780000,
+            "hero": [
+                4,
+                7,
+                23,
+                5
+            ]
+        },
+        "shengfuList": [
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1
+        ]
+    },
+    {
+        "id": 749,
+        "no": 140105,
+        "AInfo": {
+            "name": "49-ZCY",
+            "zhanli": 138550000,
+            "hero": [
+                4,
+                33,
+                7,
+                35
+            ]
+        },
+        "BInfo": {
+            "name": "12-叶某人",
+            "zhanli": 91440000,
+            "hero": [
+                4,
+                33,
+                38,
+                35
+            ]
+        },
+        "shengfuList": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            1
+        ]
+    },
+    {
+        "id": 750,
+        "no": 140106,
+        "AInfo": {
+            "name": "43-闹笑话的绅士",
+            "zhanli": 141540000,
+            "hero": [
+                4,
+                3,
+                7,
+                35
+            ]
+        },
+        "BInfo": {
+            "name": "27-热血战歌",
+            "zhanli": 150340000,
+            "hero": [
+                3,
+                36,
+                14,
+                34
+            ]
+        },
+        "shengfuList": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1
+        ]
+    },
+    {
+        "id": 751,
+        "no": 140201,
+        "AInfo": {
+            "name": "69-伴宫星自",
+            "zhanli": 214340000,
+            "hero": [
+                5,
+                4,
+                7,
+                41
+            ]
+        },
+        "BInfo": {
+            "name": "77-啾啾",
+            "zhanli": 81640000,
+            "hero": [
+                4,
+                33,
+                41,
+                35
+            ]
+        },
+        "shengfuList": [
+            1,
+            3,
+            1,
+            2,
+            2,
+            3,
+            2,
+            1
+        ]
+    },
+    {
+        "id": 752,
+        "no": 140202,
+        "AInfo": {
+            "name": "75-Luo",
+            "zhanli": 92290000,
+            "hero": [
+                13,
+                30,
+                6,
+                22
+            ]
+        },
+        "BInfo": {
+            "name": "119-逆光",
+            "zhanli": 108430000,
+            "hero": [
+                6,
+                13,
+                5,
+                1
+            ]
+        },
+        "shengfuList": [
+            1,
+            4,
+            2,
+            1,
+            1,
+            4,
+            2,
+            2
+        ]
+    },
+    {
+        "id": 753,
+        "no": 140203,
+        "AInfo": {
+            "name": "69-卓一塑业",
+            "zhanli": 158920000,
+            "hero": [
+                4,
+                41,
+                5,
+                13
+            ]
+        },
+        "BInfo": {
+            "name": "74-章武觉昭",
+            "zhanli": 64440000,
+            "hero": [
+                20,
+                21,
+                12,
+                1
+            ]
+        },
+        "shengfuList": [
+            1,
+            3,
+            1,
+            3,
+            1
+        ]
+    },
+    {
+        "id": 754,
+        "no": 140204,
+        "AInfo": {
+            "name": "117-不过须臾",
+            "zhanli": 125530000,
+            "hero": [
+                3,
+                20,
+                36,
+                12
+            ]
+        },
+        "BInfo": {
+            "name": "101-大土",
+            "zhanli": 95560000,
+            "hero": [
+                3,
+                34,
+                16,
+                17
+            ]
+        },
+        "shengfuList": [
+            1,
+            2,
+            1,
+            3,
+            1,
+            1
+        ]
+    },
+    {
+        "id": 755,
+        "no": 140205,
+        "AInfo": {
+            "name": "69-伴宫星自",
+            "zhanli": 214340000,
+            "hero": [
+                5,
+                4,
+                7,
+                41
+            ]
+        },
+        "BInfo": {
+            "name": "119-逆光",
+            "zhanli": 108430000,
+            "hero": [
+                6,
+                13,
+                5,
+                1
+            ]
+        },
+        "shengfuList": [
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1
+        ]
+    },
+    {
+        "id": 756,
+        "no": 140206,
+        "AInfo": {
+            "name": "69-卓一塑业",
+            "zhanli": 158920000,
+            "hero": [
+                4,
+                41,
+                5,
+                13
+            ]
+        },
+        "BInfo": {
+            "name": "117-不过须臾",
+            "zhanli": 125530000,
+            "hero": [
+                3,
+                20,
+                36,
+                12
+            ]
+        },
+        "shengfuList": [
+            2,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+        ]
+    },
+    {
+        "id": 757,
+        "no": 140301,
+        "AInfo": {
+            "name": "129-句号",
+            "zhanli": 158490000,
+            "hero": [
+                3,
+                6,
+                13,
+                1
+            ]
+        },
+        "BInfo": {
+            "name": "190-神秘人物",
+            "zhanli": 98690000,
+            "hero": [
+                6,
+                13,
+                20,
+                22
+            ]
+        },
+        "shengfuList": [
+            3,
+            3,
+            3,
+            3,
+            3
+        ]
+    },
+    {
+        "id": 758,
+        "no": 140302,
+        "AInfo": {
+            "name": "144-九霄环佩",
+            "zhanli": 211000000,
+            "hero": [
+                4,
+                7,
+                5,
+                41
+            ]
+        },
+        "BInfo": {
+            "name": "157-#",
+            "zhanli": 83130000,
+            "hero": [
+                5,
+                41,
+                1,
+                13
+            ]
+        },
+        "shengfuList": [
+            2,
+            1,
+            1,
+            3,
+            1,
+            1
+        ]
+    },
+    {
+        "id": 759,
+        "no": 140303,
+        "AInfo": {
+            "name": "177-烟头烫外星人",
+            "zhanli": 81090000,
+            "hero": [
+                11,
+                5,
+                41,
+                28
+            ]
+        },
+        "BInfo": {
+            "name": "170-花开的季节",
+            "zhanli": 166070000,
+            "hero": [
+                4,
+                5,
+                23,
+                11
+            ]
+        },
+        "shengfuList": [
+            4,
+            4,
+            1,
+            4,
+            4,
+            2
+        ]
+    },
+    {
+        "id": 760,
+        "no": 140304,
+        "AInfo": {
+            "name": "159-Jason",
+            "zhanli": 103960000,
+            "hero": [
+                5,
+                4,
+                41,
+                1
+            ]
+        },
+        "BInfo": {
+            "name": "191-理解力",
+            "zhanli": 94580000,
+            "hero": [
+                6,
+                13,
+                20,
+                22
+            ]
+        },
+        "shengfuList": [
+            2,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1
+        ]
+    },
+    {
+        "id": 761,
+        "no": 140305,
+        "AInfo": {
+            "name": "129-句号",
+            "zhanli": 158490000,
+            "hero": [
+                3,
+                6,
+                13,
+                1
+            ]
+        },
+        "BInfo": {
+            "name": "144-九霄环佩",
+            "zhanli": 211000000,
+            "hero": [
+                4,
+                7,
+                5,
+                41
+            ]
+        },
+        "shengfuList": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            1
+        ]
+    },
+    {
+        "id": 762,
+        "no": 140306,
+        "AInfo": {
+            "name": "170-花开的季节",
+            "zhanli": 166070000,
+            "hero": [
+                4,
+                5,
+                23,
+                11
+            ]
+        },
+        "BInfo": {
+            "name": "159-Jason",
+            "zhanli": 103960000,
+            "hero": [
+                5,
+                4,
+                41,
+                1
+            ]
+        },
+        "shengfuList": [
+            2,
+            2,
+            2,
+            1,
+            2,
+            1,
+            2
+        ]
+    },
+    {
+        "id": 763,
+        "no": 140401,
+        "AInfo": {
+            "name": "200-镇魂CSI",
+            "zhanli": 130060000,
+            "hero": [
+                7,
+                3,
+                4,
+                29
+            ]
+        },
+        "BInfo": {
+            "name": "208-杀破猪",
+            "zhanli": 125540000,
+            "hero": [
+                3,
+                2,
+                22,
+                37
+            ]
+        },
+        "shengfuList": [
+            1,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+        ]
+    },
+    {
+        "id": 764,
+        "no": 140402,
+        "AInfo": {
+            "name": "206-电量不足",
+            "zhanli": 135180000,
+            "hero": [
+                5,
+                3,
+                11,
+                41
+            ]
+        },
+        "BInfo": {
+            "name": "194-On鸠",
+            "zhanli": 73170000,
+            "hero": [
+                38,
+                11,
+                29,
+                8
+            ]
+        },
+        "shengfuList": [
+            1,
+            3,
+            1,
+            3,
+            1
+        ]
+    },
+    {
+        "id": 765,
+        "no": 140403,
+        "AInfo": {
+            "name": "242-Prul",
+            "zhanli": 48400000,
+            "hero": [
+                4,
+                35,
+                33,
+                7
+            ]
+        },
+        "BInfo": {
+            "name": "211-。",
+            "zhanli": 35770000,
+            "hero": [
+                22,
+                2,
+                37,
+                9
+            ]
+        },
+        "shengfuList": [
+            1,
+            2,
+            3,
+            3,
+            1,
+            1
+        ]
+    },
+    {
+        "id": 766,
+        "no": 140404,
+        "AInfo": {
+            "name": "200-黑曜",
+            "zhanli": 82370000,
+            "hero": [
+                37,
+                32,
+                22,
+                6
+            ]
+        },
+        "BInfo": {
+            "name": "194-Dang",
+            "zhanli": 70850000,
+            "hero": [
+                6,
+                15,
+                13,
+                1
+            ]
+        },
+        "shengfuList": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            2
+        ]
+    },
+    {
+        "id": 767,
+        "no": 140405,
+        "AInfo": {
+            "name": "208-杀破猪",
+            "zhanli": 125540000,
+            "hero": [
+                3,
+                2,
+                22,
+                37
+            ]
+        },
+        "BInfo": {
+            "name": "206-电量不足",
+            "zhanli": 135180000,
+            "hero": [
+                5,
+                3,
+                11,
+                41
+            ]
+        },
+        "shengfuList": [
+            3,
+            3,
+            3,
+            3,
+            3
+        ]
+    },
+    {
+        "id": 768,
+        "no": 140406,
+        "AInfo": {
+            "name": "242-Prul",
+            "zhanli": 48400000,
+            "hero": [
+                4,
+                35,
+                33,
+                7
+            ]
+        },
+        "BInfo": {
+            "name": "194-Dang",
+            "zhanli": 70850000,
+            "hero": [
+                6,
+                15,
+                13,
+                1
+            ]
+        },
+        "shengfuList": [
+            4,
+            2,
+            4,
+            4,
+            4,
+            4
+        ]
+    },
+    {
+        "id": 769,
+        "no": 140501,
+        "AInfo": {
+            "name": "262-陈炜鹏",
+            "zhanli": 134530000,
+            "hero": [
+                3,
+                34,
+                29,
+                16
+            ]
+        },
+        "BInfo": {
+            "name": "318-糯米糍滋",
+            "zhanli": 101090000,
+            "hero": [
+                6,
+                13,
+                5,
+                4
+            ]
+        },
+        "shengfuList": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            1
+        ]
+    },
+    {
+        "id": 770,
+        "no": 140502,
+        "AInfo": {
+            "name": "320-马甲",
+            "zhanli": 84100000,
+            "hero": [
+                37,
+                3,
+                22,
+                32
+            ]
+        },
+        "BInfo": {
+            "name": "281-惊蛰",
+            "zhanli": 75290000,
+            "hero": [
+                1,
+                5,
+                41,
+                4
+            ]
+        },
+        "shengfuList": [
+            1,
+            4,
+            2,
+            3,
+            2,
+            4,
+            2
+        ]
+    },
+    {
+        "id": 771,
+        "no": 140503,
+        "AInfo": {
+            "name": "277-橘子来了",
+            "zhanli": 51490000,
+            "hero": [
+                33,
+                2,
+                42,
+                10
+            ]
+        },
+        "BInfo": {
+            "name": "298-守誓",
+            "zhanli": 85410000,
+            "hero": [
+                6,
+                13,
+                22,
+                39
+            ]
+        },
+        "shengfuList": [
+            4,
+            4,
+            4,
+            4,
+            4
+        ]
+    },
+    {
+        "id": 772,
+        "no": 140504,
+        "AInfo": {
+            "name": "281-太阳出来去爬",
+            "zhanli": 127090000,
+            "hero": [
+                3,
+                41,
+                5,
+                20
+            ]
+        },
+        "BInfo": {
+            "name": "292-空白",
+            "zhanli": 102210000,
+            "hero": [
+                4,
+                33,
+                35,
+                7
+            ]
+        },
+        "shengfuList": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1
+        ]
+    },
+    {
+        "id": 773,
+        "no": 140505,
+        "AInfo": {
+            "name": "262-陈炜鹏",
+            "zhanli": 134530000,
+            "hero": [
+                3,
+                34,
+                29,
+                16
+            ]
+        },
+        "BInfo": {
+            "name": "281-惊蛰",
+            "zhanli": 75290000,
+            "hero": [
+                1,
+                5,
+                41,
+                4
+            ]
+        },
+        "shengfuList": [
+            3,
+            3,
+            3,
+            3,
+            3
+        ]
+    },
+    {
+        "id": 774,
+        "no": 140506,
+        "AInfo": {
+            "name": "298-守誓",
+            "zhanli": 85410000,
+            "hero": [
+                6,
+                13,
+                22,
+                39
+            ]
+        },
+        "BInfo": {
+            "name": "281-太阳出来去爬",
+            "zhanli": 127090000,
+            "hero": [
+                3,
+                41,
+                5,
+                20
+            ]
+        },
+        "shengfuList": [
+            1,
+            2,
+            2,
+            1,
+            2,
+            1,
+            2,
+            2
+        ]
+    },
+    {
+        "id": 775,
+        "no": 140601,
+        "AInfo": {
+            "name": "333-贪吃的饕餮",
+            "zhanli": 53140000,
+            "hero": [
+                36,
+                34,
+                3,
+                40
+            ]
+        },
+        "BInfo": {
+            "name": "354-Sky",
+            "zhanli": 87600000,
+            "hero": [
+                5,
+                41,
+                20,
+                1
+            ]
+        },
+        "shengfuList": [
+            4,
+            4,
+            4,
+            4,
+            4
+        ]
+    },
+    {
+        "id": 776,
+        "no": 140602,
+        "AInfo": {
+            "name": "333-Tong",
+            "zhanli": 64540000,
+            "hero": [
+                2,
+                22,
+                30,
+                39
+            ]
+        },
+        "BInfo": {
+            "name": "369-云山",
+            "zhanli": 66050000,
+            "hero": [
+                41,
+                4,
+                5,
+                15
+            ]
+        },
+        "shengfuList": [
+            1,
+            3,
+            2,
+            1,
+            1,
+            3
+        ]
+    },
+    {
+        "id": 777,
+        "no": 140603,
+        "AInfo": {
+            "name": "337-Luo",
+            "zhanli": 112470000,
+            "hero": [
+                4,
+                5,
+                41,
+                11
+            ]
+        },
+        "BInfo": {
+            "name": "354-洎信",
+            "zhanli": 89550000,
+            "hero": [
+                6,
+                32,
+                37,
+                22
+            ]
+        },
+        "shengfuList": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1
+        ]
+    },
+    {
+        "id": 778,
+        "no": 140604,
+        "AInfo": {
+            "name": "337-小趴菜",
+            "zhanli": 85840000,
+            "hero": [
+                38,
+                29,
+                4,
+                41
+            ]
+        },
+        "BInfo": {
+            "name": "354-无语到没话说",
+            "zhanli": 109730000,
+            "hero": [
+                5,
+                41,
+                4,
+                11
+            ]
+        },
+        "shengfuList": [
+            1,
+            2,
+            2,
+            2,
+            1,
+            1,
+            2
+        ]
+    },
+    {
+        "id": 779,
+        "no": 140605,
+        "AInfo": {
+            "name": "354-Sky",
+            "zhanli": 87600000,
+            "hero": [
+                5,
+                41,
+                20,
+                1
+            ]
+        },
+        "BInfo": {
+            "name": "333-Tong",
+            "zhanli": 64540000,
+            "hero": [
+                2,
+                22,
+                30,
+                39
+            ]
+        },
+        "shengfuList": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1
+        ]
+    },
+    {
+        "id": 780,
+        "no": 140606,
+        "AInfo": {
+            "name": "337-Luo",
+            "zhanli": 112470000,
+            "hero": [
+                4,
+                5,
+                41,
+                11
+            ]
+        },
+        "BInfo": {
+            "name": "354-无语到没话说",
+            "zhanli": 109730000,
+            "hero": [
+                5,
+                41,
+                4,
+                11
+            ]
+        },
+        "shengfuList": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            2
+        ]
+    },
+    {
+        "id": 781,
+        "no": 140701,
+        "AInfo": {
+            "name": "395-豹米花",
+            "zhanli": 90900000,
+            "hero": [
+                5,
+                11,
+                41,
+                4
+            ]
+        },
+        "BInfo": {
+            "name": "397-救祓少女",
+            "zhanli": 116110000,
+            "hero": [
+                4,
+                11,
+                28,
+                35
+            ]
+        },
+        "shengfuList": [
+            3,
+            3,
+            3,
+            3,
+            3
+        ]
+    },
+    {
+        "id": 782,
+        "no": 140702,
+        "AInfo": {
+            "name": "393-一轮明月",
+            "zhanli": 187600000,
+            "hero": [
+                3,
+                34,
+                17,
+                4
+            ]
+        },
+        "BInfo": {
+            "name": "393-五五开",
+            "zhanli": 52880000,
+            "hero": [
+                33,
+                9,
+                42,
+                10
+            ]
+        },
+        "shengfuList": [
+            1,
+            3,
+            2,
+            2,
+            2,
+            3,
+            1,
+            1
+        ]
+    },
+    {
+        "id": 783,
+        "no": 140703,
+        "AInfo": {
+            "name": "385-WO笑笑",
+            "zhanli": 111890000,
+            "hero": [
+                4,
+                7,
+                5,
+                41
+            ]
+        },
+        "BInfo": {
+            "name": "401-单",
+            "zhanli": 34890000,
+            "hero": [
+                22,
+                2,
+                30,
+                39
+            ]
+        },
+        "shengfuList": [
+            3,
+            3,
+            3,
+            3,
+            3
+        ]
+    },
+    {
+        "id": 784,
+        "no": 140704,
+        "AInfo": {
+            "name": "398-一只奶黄包",
+            "zhanli": 154450000,
+            "hero": [
+                17,
+                37,
+                32,
+                3
+            ]
+        },
+        "BInfo": {
+            "name": "433-听风就是雨",
+            "zhanli": 64360000,
+            "hero": [
+                15,
+                5,
+                41,
+                1
+            ]
+        },
+        "shengfuList": [
+            3,
+            3,
+            3,
+            3,
+            3
+        ]
+    },
+    {
+        "id": 785,
+        "no": 140705,
+        "AInfo": {
+            "name": "395-豹米花",
+            "zhanli": 90900000,
+            "hero": [
+                5,
+                11,
+                41,
+                4
+            ]
+        },
+        "BInfo": {
+            "name": "393-一轮明月",
+            "zhanli": 187600000,
+            "hero": [
+                3,
+                34,
+                17,
+                4
+            ]
+        },
+        "shengfuList": [
+            1,
+            4,
+            2,
+            4,
+            1,
+            4,
+            2
+        ]
+    },
+    {
+        "id": 786,
+        "no": 140706,
+        "AInfo": {
+            "name": "385-WO笑笑",
+            "zhanli": 111890000,
+            "hero": [
+                4,
+                7,
+                5,
+                41
+            ]
+        },
+        "BInfo": {
+            "name": "398-一只奶黄包",
+            "zhanli": 154450000,
+            "hero": [
+                17,
+                37,
+                32,
+                3
+            ]
+        },
+        "shengfuList": [
+            1,
+            2,
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1
+        ]
+    },
+    {
+        "id": 787,
+        "no": 140801,
+        "AInfo": {
+            "name": "467-寂风",
+            "zhanli": 73400000,
+            "hero": [
+                5,
+                41,
+                15,
+                4
+            ]
+        },
+        "BInfo": {
+            "name": "458-换个发牌员吧",
+            "zhanli": 90730000,
+            "hero": [
+                34,
+                16,
+                17,
+                3
+            ]
+        },
+        "shengfuList": [
+            2,
+            2,
+            4,
+            1,
+            1,
+            2,
+            4
+        ]
+    },
+    {
+        "id": 788,
+        "no": 140802,
+        "AInfo": {
+            "name": "481-王某某",
+            "zhanli": 63750000,
+            "hero": [
+                5,
+                11,
+                4,
+                41
+            ]
+        },
+        "BInfo": {
+            "name": "449-974577",
+            "zhanli": 59420000,
+            "hero": [
+                9,
+                29,
+                36,
+                34
+            ]
+        },
+        "shengfuList": [
+            1,
+            4,
+            1,
+            3,
+            1,
+            4,
+            1
+        ]
+    },
+    {
+        "id": 789,
+        "no": 140803,
+        "AInfo": {
+            "name": "468-9527",
+            "zhanli": 113960000,
+            "hero": [
+                4,
+                38,
+                5,
+                41
+            ]
+        },
+        "BInfo": {
+            "name": "489-米花町电线杆",
+            "zhanli": 60350000,
+            "hero": [
+                13,
+                41,
+                1,
+                5
+            ]
+        },
+        "shengfuList": [
+            3,
+            3,
+            3,
+            3,
+            3
+        ]
+    },
+    {
+        "id": 790,
+        "no": 140804,
+        "AInfo": {
+            "name": "506-脉冲",
+            "zhanli": 48280000,
+            "hero": [
+                4,
+                35,
+                11,
+                8
+            ]
+        },
+        "BInfo": {
+            "name": "481-张三",
+            "zhanli": 45910000,
+            "hero": [
+                6,
+                39,
+                22,
+                13
+            ]
+        },
+        "shengfuList": [
+            2,
+            2,
+            1,
+            4,
+            1,
+            1,
+            1,
+            4,
+            1
+        ]
+    },
+    {
+        "id": 791,
+        "no": 140805,
+        "AInfo": {
+            "name": "458-换个发牌员吧",
+            "zhanli": 90730000,
+            "hero": [
+                34,
+                16,
+                17,
+                3
+            ]
+        },
+        "BInfo": {
+            "name": "481-王某某",
+            "zhanli": 63750000,
+            "hero": [
+                5,
+                11,
+                4,
+                41
+            ]
+        },
+        "shengfuList": [
+            1,
+            3,
+            2,
+            1,
+            2,
+            3,
+            2,
+            2,
+            2
+        ]
+    },
+    {
+        "id": 792,
+        "no": 140806,
+        "AInfo": {
+            "name": "468-9527",
+            "zhanli": 113960000,
+            "hero": [
+                4,
+                38,
+                5,
+                41
+            ]
+        },
+        "BInfo": {
+            "name": "506-脉冲",
+            "zhanli": 48280000,
+            "hero": [
+                4,
+                35,
+                11,
+                8
+            ]
+        },
+        "shengfuList": [
+            3,
+            3,
+            3,
+            3,
+            3
         ]
     }
 ]

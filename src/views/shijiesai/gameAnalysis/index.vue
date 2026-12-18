@@ -32,7 +32,8 @@ const menuItems = computed(() => {
         { label: "种族选取表", index: 3 },
         { label: "种族胜率表", index: 5 },
         { label: "各族剩余", index: 6 },
-        { label: "选手详情", index: 7 }
+        { label: "选手详情", index: 7 },
+        { label: "选手战力排名", index: 9 }
     ];
     if (parseInt(gameType as string) - 7 > 0) {
         items.push({ label: "上届种族对比", index: 2 });
@@ -59,6 +60,8 @@ function goIndex(index: number) {
         router.push("/gameAnalysis/zhongzuLeft");
     } else if (index == 7) {
         router.push("/gameAnalysis/playerDetail");
+    } else if (index == 9) {
+        router.push("/gameAnalysis/zhanliRank");
     }
 }
 

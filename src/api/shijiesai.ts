@@ -2,7 +2,8 @@ import { get, post, del } from "../utils/request";
 
 export interface XuanshouInfoType {
   name?: string;
-  kedu?: number;
+  /** 战力（14届起为 Excel 战力*10000；旧届为原氪金度数值） */
+  zhanli?: number;
   hero: number[];
 }
 

@@ -3,7 +3,7 @@
         <div class="toolbar">
             <h1 class="title">第{{ gameType }}届世界赛</h1>
             <div class="actions">
-                <a-button type="primary" :disabled="gameType != '13'" @click="add">新增对局</a-button>
+                <a-button type="primary" :disabled="gameType != '14'" @click="add">新增对局</a-button>
                 <a-button type="primary" danger @click="analysis">数据分析</a-button>
                 <a-button @click="goBack">返回</a-button>
             </div>
@@ -29,12 +29,12 @@
 import { ref, onMounted } from "vue";
 import { message } from "ant-design-vue";
 import { zhanquList, changciList } from "@/utils/func";
-import { shijiesaiDelete, shijiesaiInfoList, type ShijiesaiInfoListType } from "@/api/shijiesai";
+import { shijiesaiData } from "@/data/shijiesaiData/all";
 import router from "@/router";
 import MyTabel from "@/components/table.vue";
+import { isSuperAdmin } from "@/utils/admin";
 
 const gameType = sessionStorage.getItem("gameType");
-import { isSuperAdmin } from "@/utils/admin";
 const isAdmin = isSuperAdmin();
 const tableLoading = ref(false);
 const currentPage = ref(1);
@@ -64,20 +64,15 @@ function mapMatch(e: any, gt: number) {
     };
 }
 
-async function getList() {
+function getList() {
     tableLoading.value = true;
     try {
         const gt = parseInt(gameType as string);
-        const params: ShijiesaiInfoListType = {
-            pageSize: pageSize.value,
-            pageNo: currentPage.value,
-            gameType: gt
-        };
-        const res = await shijiesaiInfoList(params);
-        if (res.status == 200) {
-            total.value = res.data.total ?? 0;
-            data.value = (res.data.data || []).map((e: any) => mapMatch(e, gt));
-        }
+        const list = shijiesaiData
+            .filter((e: any) => Math.floor(e.no / 10000) === gt)
+            .map((e: any) => mapMatch(e, gt));
+        total.value = list.length;
+        data.value = list;
     } finally {
         tableLoading.value = false;
     }
@@ -103,11 +98,11 @@ function changePage(page: number, size: number) {
     getList();
 }
 
-async function deleteOk(id: number) {
-    const res = await shijiesaiDelete(id);
-    if (res.data.code == 200) message.success("删除成功");
-    else message.error("删除失败");
-    getList();
+function deleteOk(id: number) {
+    // 列表数据来自本地 all.ts，删除仅影响当前页展示；永久删除请改源文件
+    data.value = data.value.filter((e) => e.id !== id);
+    total.value = data.value.length;
+    message.success("已从当前列表移除（本地静态数据）");
 }
 
 function analysis() {
