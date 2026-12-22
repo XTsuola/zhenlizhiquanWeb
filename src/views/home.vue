@@ -164,10 +164,10 @@ const whereList: WhereItem[] = [{
     bgColor: TOOL_COLORS[3],
     log: "模拟站位"
 }, {
-    name: "26级预览",
-    url: "/cardLv26",
+    name: "比赛统计",
+    url: "/gameMenu",
     bgColor: TOOL_COLORS[0],
-    log: "26级预览"
+    log: "比赛统计"
 }, {
     name: "英雄胜率",
     url: "/heroWR",

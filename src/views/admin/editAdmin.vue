@@ -55,6 +55,7 @@ const allMenuList = [
     // { name: "魔塔小游戏", path: "/game/mota", color: "#6b4a8b", roles: ["super", "normal"] },
     { name: "金主赛", path: "/jinzhusai", color: "#c9a227", roles: ["super", "normal"] },
     { name: "比赛统计", path: "/gameMenu", color: "#4f9bc4", roles: ["super", "normal"] },
+    { name: "26级预览", path: "/cardLv26", color: "#5a8fc0", roles: ["super", "normal"] },
     { name: "英雄评测", path: "/heroList?tab=review", color: "#4a7c59", roles: ["super", "normal"] },
     { name: "魔盒通关", path: "/moheAdmin", color: "#5b7c99", roles: ["super", "normal"] },
 ];

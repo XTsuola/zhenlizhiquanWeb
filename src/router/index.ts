@@ -16,6 +16,7 @@ const ADMIN_GUARD_PATHS = [
   { path: "/answerAdmin", superOnly: true },
   { path: "/skinDiyAdmin", superOnly: true },
   { path: "/moheAdmin", superOnly: false },
+  { path: "/cardLv26", superOnly: false },
   // { path: "/jinzhusai", superOnly: false }
 ] as const;
 
