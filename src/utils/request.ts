@@ -40,14 +40,5 @@ export const get = <T = any>(url: string, params?: object, config?: AxiosRequest
 export const post = <T = any>(url: string, data?: unknown, config?: AxiosRequestConfig) =>
   request<T>({ ...config, url, method: "post", data });
 
-export const patch = <T = any>(url: string, data?: unknown, config?: AxiosRequestConfig) =>
-  request<T>({ ...config, url, method: "patch", data });
-
 export const del = <T = any>(url: string, params?: object, config?: AxiosRequestConfig) =>
   request<T>({ ...config, url, method: "delete", params });
-
-export const delBody = <T = any>(url: string, data?: unknown, config?: AxiosRequestConfig) =>
-  request<T>({ ...config, url, method: "delete", data });
-
-export { service };
-export default request;

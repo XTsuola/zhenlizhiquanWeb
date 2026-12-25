@@ -46,6 +46,3 @@ export const cardDiyAdd = (data: CardDiyAddType) => post("/cardDiy/add", data);
 
 /** 临时修改许愿卡牌 */
 export const cardDiyUpdateTemp = (data: CardDiyAddType) => post("/cardDiy/updateTemp", data);
-
-/** 修改许愿卡牌 */
-export const cardDiyUpdate = (data: CardDiyAddType) => post("/cardDiy/update", data);

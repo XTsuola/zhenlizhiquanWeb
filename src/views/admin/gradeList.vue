@@ -126,7 +126,7 @@
             :width="isNarrow ? '92%' : 520"
             centered
         >
-            <Detail v-if="detailVisible" :detailData="detailData" />
+            <Detail v-if="detailVisible" :detailData="detailData" :enableSummons="true" />
             <template #footer>
                 <a-button @click="detailVisible = false">关闭</a-button>
             </template>
@@ -138,7 +138,7 @@
 import { ref, reactive, computed, onMounted, onBeforeUnmount, defineAsyncComponent } from "vue";
 import { message } from "ant-design-vue";
 import { cardZhenyinList, costList, cardQualityList, tabList, allValuesInArray } from "@/utils/func";
-import { getAllCardList, updateCardGrade, updateCardTag } from "@/api/card";
+import { updateCardGrade, updateCardTag } from "@/api/card";
 import router from "@/router";
 import MyTabel from "@/components/table.vue";
 
@@ -384,8 +384,9 @@ async function saveTag() {
 async function getOriginalData() {
     tableLoading.value = true;
     try {
-        const res = await getAllCardList();
-        if (res.status == 200) originalData.value = res.data.data;
+        const mod = await import("@/data/cardData/card_new");
+        const cardData = (mod as any).default ?? mod;
+        originalData.value = Array.isArray(cardData) ? cardData : [];
         getList();
     } finally {
         tableLoading.value = false;

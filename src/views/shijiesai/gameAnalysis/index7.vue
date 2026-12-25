@@ -255,17 +255,6 @@ onMounted(() => {
     color: #1f2937;
 }
 
-.tip {
-    margin-bottom: 10px;
-    padding: 8px 12px;
-    border-radius: 8px;
-    background: #f0f7ff;
-    border: 1px solid #dbeafe;
-    color: #4b5563;
-    font-size: 12px;
-    line-height: 1.4;
-}
-
 .summary-card {
     margin-bottom: 10px;
     padding: 10px;

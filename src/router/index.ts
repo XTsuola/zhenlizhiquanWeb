@@ -51,6 +51,11 @@ const routeList: RouteRecordRaw[] = [
     component: () => import("@/views/zhongzu/cardOutlineList.vue")
   },
   {
+    path: "/cardBalance",
+    name: "cardBalance",
+    component: () => import("@/views/zhongzu/cardBalance.vue")
+  },
+  {
     path: "/cardLv26",
     name: "cardLv26",
     component: () => import("@/views/zhongzu/cardLv26.vue")

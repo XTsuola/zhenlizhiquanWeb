@@ -9,8 +9,6 @@ export const isSuperAdmin = () => {
   return role === "super" || role === "admin";
 };
 
-export const isNormalAdmin = () => sessionStorage.getItem(ADMIN_KEY) === "normal";
-
 /** 任意管理员（超级 / 普通） */
 export const isAdmin = () => {
   const role = sessionStorage.getItem(ADMIN_KEY);
@@ -30,15 +28,4 @@ export const setAdminRole = (role: AdminRole) => {
 
 export const clearAdminRole = () => {
   sessionStorage.removeItem(ADMIN_KEY);
-};
-
-/** 普通管理员可访问的路径 */
-export const NORMAL_ADMIN_PATHS = ["/msgDetail", "/cardGrade", "/gradeOutline", "/moheAdmin", "/cardLv26", "/admin"] as const;
-
-export const canAccessAdminPath = (path: string) => {
-  if (isSuperAdmin()) return true;
-  if (!isAdmin()) return false;
-  return (NORMAL_ADMIN_PATHS as readonly string[]).some(
-    (p) => path === p || path.startsWith(`${p}/`)
-  );
 };

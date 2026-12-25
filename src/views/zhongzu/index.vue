@@ -28,7 +28,8 @@
         </div>
         <a-modal v-model:open="visible" destroyOnClose title="详细信息" :maskClosable="false"
             :width="isNarrow ? '92%' : 520" centered>
-            <Detail v-if="visible" :detailData="detailData" :level="formState.level" :hideGrade="true" />
+            <Detail v-if="visible" :detailData="detailData" :level="formState.level" :hideGrade="true"
+                :enableSummons="true" />
             <template #footer>
                 <a-button @click="cancel">关闭</a-button>
             </template>
@@ -95,6 +96,7 @@ function getList() {
     }
     data.value = list.map((item) => ({
         ...item,
+        new: false,
         img: IMG_PREFIX + item.img
     }));
 }
@@ -136,8 +138,10 @@ async function getOriginalData() {
     tableLoading.value = true;
     try {
         const zhenyin = parseInt(sessionStorage.getItem("zhenyin") || "0", 10);
-        const { gradeData } = await import("@/data/z_otherData/gradeData");
-        originalData.value = gradeData.filter((item: any) => item.zhenyin === zhenyin);
+        const mod = await import("@/data/cardData/card_new");
+        const cardData = (mod as any).default ?? mod;
+        const list = Array.isArray(cardData) ? cardData : [];
+        originalData.value = list.filter((item: any) => item.zhenyin === zhenyin);
         getList();
     } finally {
         tableLoading.value = false;

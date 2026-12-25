@@ -286,13 +286,15 @@ function cardImg(name: string) {
 
 async function getBaseData() {
     imgData.value = [];
-    const { gradeData } = await import("@/data/z_otherData/gradeData");
+    const mod = await import("@/data/cardData/card_new");
+    const cardData = (mod as any).default ?? mod;
+    const allCards = Array.isArray(cardData) ? cardData : [];
     const obj: any = heroTable.find((e: any) => e.id == prop.myObj.heroId);
     zhu.value = obj.zhu;
     fu.value = obj.fu;
     const list: any = [
-        ...gradeData.filter((e: any) => e.zhenyin == zhu.value),
-        ...gradeData.filter((e: any) => e.zhenyin == fu.value)
+        ...allCards.filter((e: any) => e.zhenyin == zhu.value),
+        ...allCards.filter((e: any) => e.zhenyin == fu.value)
     ];
     cardMenu.value = list.map((e: any) => ({
         id: e.id,

@@ -90,7 +90,7 @@
             </template>
         </a-modal>
         <a-modal v-model:open="visible2" destroyOnClose title="详细信息" :maskClosable="false" :width="isNarrow ? '94%' : 420" centered>
-            <Detail :detailData="detailData" />
+            <Detail :detailData="detailData" :enableSummons="true" />
             <template #footer>
                 <a-button @click="visible2 = false">关闭</a-button>
             </template>
@@ -225,12 +225,14 @@ function mapCard(e: any) {
 }
 
 async function initCards() {
-    const { gradeData } = await import("@/data/z_otherData/gradeData");
+    const mod = await import("@/data/cardData/card_new");
+    const cardData = (mod as any).default ?? mod;
+    const list = Array.isArray(cardData) ? cardData : [];
     const blues: number[] = [];
     const purples: number[] = [];
     const golds: number[] = [];
     for (let i = 0; i < cardList.length; i++) {
-        const obj: any = gradeData.find((e: any) => e.name == cardList[i]);
+        const obj: any = list.find((e: any) => e.name == cardList[i]);
         if (!obj) continue;
         const grade = JSON.parse(obj.grade)[0];
         const qulaity = obj.quality;

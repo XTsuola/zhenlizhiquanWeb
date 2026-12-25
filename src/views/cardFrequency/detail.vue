@@ -99,7 +99,7 @@ const columns = [
 const tableLoading = ref(false);
 const tableData = ref<any[]>([]);
 const cardMenu = ref<any[]>([]);
-const gradeDataCache = ref<any[]>([]);
+const cardDataCache = ref<any[]>([]);
 const head = ref("英雄");
 const title = ref("详细信息");
 const visible = ref(false);
@@ -184,11 +184,12 @@ function getBadgeStyle(quality: number) {
     return { ...base, backgroundColor: "#e5e7eb", color: "#374151" };
 }
 
-async function ensureGradeData() {
-    if (gradeDataCache.value.length) return gradeDataCache.value;
-    const { gradeData } = await import("@/data/z_otherData/gradeData");
-    gradeDataCache.value = gradeData;
-    return gradeData;
+async function ensureCardData() {
+    if (cardDataCache.value.length) return cardDataCache.value;
+    const mod = await import("@/data/cardData/card_new");
+    const cardData = (mod as any).default ?? mod;
+    cardDataCache.value = Array.isArray(cardData) ? cardData : [];
+    return cardDataCache.value;
 }
 
 async function getList() {
@@ -245,8 +246,8 @@ async function showModal(type: number, record: any) {
 }
 
 async function showCardDetail(data: any) {
-    const gradeData = await ensureGradeData();
-    const obj: any = gradeData.find((e: any) => e.id == data.cardId);
+    const cardData = await ensureCardData();
+    const obj: any = cardData.find((e: any) => e.id == data.cardId);
     if (!obj) return;
     nowDetail.id = obj.id;
     nowDetail.name = obj.name;
@@ -262,10 +263,10 @@ async function showCardDetail(data: any) {
 }
 
 async function getOriginalData() {
-    const gradeData = await ensureGradeData();
+    const cardData = await ensureCardData();
     const list: any[] = [
-        ...gradeData.filter((e: any) => e.zhenyin == heroInfo.zhu),
-        ...gradeData.filter((e: any) => e.zhenyin == heroInfo.fu)
+        ...cardData.filter((e: any) => e.zhenyin == heroInfo.zhu),
+        ...cardData.filter((e: any) => e.zhenyin == heroInfo.fu)
     ];
     cardMenu.value = list.map((e: any) => ({
         id: e.id,

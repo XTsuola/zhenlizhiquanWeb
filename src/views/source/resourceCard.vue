@@ -259,7 +259,7 @@ function goBack() {
 }
 
 @media (min-width: 768px) {
-    .page {
+    .resourceCard {
         padding: 16px 20px;
         max-width: 960px;
         margin: 0 auto;

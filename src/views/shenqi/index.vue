@@ -25,7 +25,8 @@
             <MyTabel :columnsData="columns" :dataSource="data" :rowClass="true" :loading="tableLoading"
                 @detail="showModal" />
         </div>
-        <a-modal v-model:open="visible" destroyOnClose title="详细信息" :maskClosable="false">
+        <a-modal v-model:open="visible" destroyOnClose title="详细信息" :maskClosable="false"
+            :width="isNarrow ? '92%' : 520" centered>
             <Detail v-if="visible" :detailData="detailData" />
             <template #footer>
                 <a-button @click="cancel">关闭</a-button>
@@ -35,13 +36,14 @@
 </template>
 
 <script lang="ts" setup>
-import { ref, reactive, onMounted, defineAsyncComponent } from "vue";
+import { ref, reactive, onMounted, onBeforeUnmount, defineAsyncComponent } from "vue";
 import { shenqiQualityList, typeList } from "@/utils/func";
 import router from "@/router";
 import MyTabel from "@/components/table.vue";
 const Detail = defineAsyncComponent(() => import("../model/detailShenqi.vue"));
 
 const IMG_PREFIX = import.meta.env.VITE_APP_BASE_URL + "shenqiImg";
+const isNarrow = ref(window.innerWidth < 576);
 const tableLoading = ref(false);
 const originalData = ref<any[]>([]);
 const formState = reactive<{
@@ -83,6 +85,10 @@ const columns = [
         width: 72
     }
 ];
+
+function onResize() {
+    isNarrow.value = window.innerWidth < 576;
+}
 
 function getList() {
     let list = originalData.value;
@@ -145,7 +151,13 @@ async function getOriginalData() {
 }
 
 onMounted(() => {
+    onResize();
+    window.addEventListener("resize", onResize);
     getOriginalData();
+});
+
+onBeforeUnmount(() => {
+    window.removeEventListener("resize", onResize);
 });
 </script>
 

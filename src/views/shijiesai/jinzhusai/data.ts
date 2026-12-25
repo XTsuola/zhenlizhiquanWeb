@@ -175,10 +175,6 @@ export function getRosterPlayer(id: number): RosterPlayer | undefined {
   return roster.find((p) => p.id === id);
 }
 
-export function getRoundRecord(p: RosterPlayer | undefined, round: BracketRound): RoundRecord | undefined {
-  return p?.rounds[round];
-}
-
 export function getRoundResults(p: RosterPlayer | undefined, round: BracketRound = "128"): number[] {
   return p?.rounds[round]?.results ?? [];
 }

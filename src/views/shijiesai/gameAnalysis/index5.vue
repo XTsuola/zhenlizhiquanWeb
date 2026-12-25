@@ -7,9 +7,18 @@
         <a-spin :spinning="tableLoading" class="spin-wrap">
             <div class="list-head">
                 <div class="col-name">种族</div>
-                <div class="col-total">综合</div>
-                <div class="col-sub"><span class="type-tag type-tag--zhu">主</span></div>
-                <div class="col-sub"><span class="type-tag type-tag--fu">副</span></div>
+                <button type="button" class="col-total sort-head" @click="toggleSort('total')">
+                    总胜率<span class="sort-mark">{{ sortMark("total") }}</span>
+                </button>
+                <button type="button" class="col-total sort-head" @click="toggleSort('top4')">
+                    4强胜率<span class="sort-mark">{{ sortMark("top4") }}</span>
+                </button>
+                <button type="button" class="col-sub sort-head" @click="toggleSort('zhu')">
+                    <span class="type-tag type-tag--zhu">主</span><span class="sort-mark">{{ sortMark("zhu") }}</span>
+                </button>
+                <button type="button" class="col-sub sort-head" @click="toggleSort('fu')">
+                    <span class="type-tag type-tag--fu">副</span><span class="sort-mark">{{ sortMark("fu") }}</span>
+                </button>
             </div>
             <div class="race-list">
                 <section
@@ -27,37 +36,73 @@
                             <span class="rate-main">{{ race.totalRate }}</span>
                             <span class="rate-sub">{{ race.totalSheng }}胜 {{ race.totalBai }}败</span>
                         </div>
+                        <div class="col-total">
+                            <span class="rate-main">{{ race.top4Rate }}</span>
+                            <span class="rate-sub">{{ race.top4Sheng }}胜 {{ race.top4Bai }}败</span>
+                        </div>
                         <div class="col-sub">
                             <span class="type-tag type-tag--zhu type-tag--inline">主</span>
                             <span class="rate-val">{{ race.zhuRate }}</span>
                             <span class="rate-sub">{{ race.zhuSheng }}胜 {{ race.zhuBai }}败</span>
+                            <span class="rate-sub rate-sub--top4">4强 {{ race.top4ZhuRate }}</span>
                         </div>
                         <div class="col-sub">
                             <span class="type-tag type-tag--fu type-tag--inline">副</span>
                             <span class="rate-val">{{ race.fuRate }}</span>
                             <span class="rate-sub">{{ race.fuSheng }}胜 {{ race.fuBai }}败</span>
+                            <span class="rate-sub rate-sub--top4">4强 {{ race.top4FuRate }}</span>
                         </div>
                     </div>
                     <div v-show="expandedId === race.id" class="race-heroes">
-                        <div class="hero-group">
-                            <div class="hero-group-title"><span class="type-tag type-tag--zhu">主</span>种族英雄</div>
-                            <div v-if="race.heroListZhu.length" class="hero-chips">
-                                <span v-for="item in race.heroListZhu" :key="'z-' + item.id" class="chip">
-                                    {{ item.name }}<b>{{ item.rate }}</b>
-                                    <small>{{ item.sheng }}胜{{ item.bai }}败</small>
-                                </span>
+                        <div class="hero-scope" :class="{ 'hero-scope--first': sortKey !== 'top4' }">
+                            <div class="hero-scope-title">总胜率 · 英雄详情</div>
+                            <div class="hero-scope-grid">
+                                <div class="hero-group">
+                                    <div class="hero-group-title"><span class="type-tag type-tag--zhu">主</span>种族英雄</div>
+                                    <div v-if="race.heroListZhu.length" class="hero-chips">
+                                        <span v-for="item in race.heroListZhu" :key="'z-' + item.id" class="chip">
+                                            {{ item.name }}<b>{{ item.rate }}</b>
+                                            <small>{{ item.sheng }}胜{{ item.bai }}败</small>
+                                        </span>
+                                    </div>
+                                    <div v-else class="hero-empty">暂无</div>
+                                </div>
+                                <div class="hero-group">
+                                    <div class="hero-group-title"><span class="type-tag type-tag--fu">副</span>种族英雄</div>
+                                    <div v-if="race.heroListFu.length" class="hero-chips">
+                                        <span v-for="item in race.heroListFu" :key="'f-' + item.id" class="chip chip--fu">
+                                            {{ item.name }}<b>{{ item.rate }}</b>
+                                            <small>{{ item.sheng }}胜{{ item.bai }}败</small>
+                                        </span>
+                                    </div>
+                                    <div v-else class="hero-empty">暂无</div>
+                                </div>
                             </div>
-                            <div v-else class="hero-empty">暂无</div>
                         </div>
-                        <div class="hero-group">
-                            <div class="hero-group-title"><span class="type-tag type-tag--fu">副</span>种族英雄</div>
-                            <div v-if="race.heroListFu.length" class="hero-chips">
-                                <span v-for="item in race.heroListFu" :key="'f-' + item.id" class="chip chip--fu">
-                                    {{ item.name }}<b>{{ item.rate }}</b>
-                                    <small>{{ item.sheng }}胜{{ item.bai }}败</small>
-                                </span>
+                        <div class="hero-scope hero-scope--top4" :class="{ 'hero-scope--first': sortKey === 'top4' }">
+                            <div class="hero-scope-title">4强胜率 · 英雄详情</div>
+                            <div class="hero-scope-grid">
+                                <div class="hero-group">
+                                    <div class="hero-group-title"><span class="type-tag type-tag--zhu">主</span>种族英雄</div>
+                                    <div v-if="race.heroListZhuTop4.length" class="hero-chips">
+                                        <span v-for="item in race.heroListZhuTop4" :key="'z4-' + item.id" class="chip">
+                                            {{ item.name }}<b>{{ item.rate }}</b>
+                                            <small>{{ item.sheng }}胜{{ item.bai }}败</small>
+                                        </span>
+                                    </div>
+                                    <div v-else class="hero-empty">暂无</div>
+                                </div>
+                                <div class="hero-group">
+                                    <div class="hero-group-title"><span class="type-tag type-tag--fu">副</span>种族英雄</div>
+                                    <div v-if="race.heroListFuTop4.length" class="hero-chips">
+                                        <span v-for="item in race.heroListFuTop4" :key="'f4-' + item.id" class="chip chip--fu">
+                                            {{ item.name }}<b>{{ item.rate }}</b>
+                                            <small>{{ item.sheng }}胜{{ item.bai }}败</small>
+                                        </span>
+                                    </div>
+                                    <div v-else class="hero-empty">暂无</div>
+                                </div>
                             </div>
-                            <div v-else class="hero-empty">暂无</div>
                         </div>
                     </div>
                 </section>
@@ -77,6 +122,9 @@ const tableLoading = ref(false);
 const title = ref(gameType);
 const data = ref<any>([]);
 const expandedId = ref<number | null>(null);
+type SortKey = "total" | "top4" | "zhu" | "fu";
+const sortKey = ref<SortKey>("total");
+const sortDesc = ref(true);
 
 const RACE_LIST = ["帝国", "隐秘", "禅意", "港口", "炼狱", "蛮石", "冬神"];
 
@@ -88,8 +136,14 @@ function createRaceData() {
         zhuBai: 0,
         fuSheng: 0,
         fuBai: 0,
+        top4ZhuSheng: 0,
+        top4ZhuBai: 0,
+        top4FuSheng: 0,
+        top4FuBai: 0,
         heroZhu: {} as Record<number, { sheng: number; bai: number }>,
-        heroFu: {} as Record<number, { sheng: number; bai: number }>
+        heroFu: {} as Record<number, { sheng: number; bai: number }>,
+        heroZhuTop4: {} as Record<number, { sheng: number; bai: number }>,
+        heroFuTop4: {} as Record<number, { sheng: number; bai: number }>
     }));
 }
 
@@ -128,14 +182,23 @@ function addResult(
     raceId: number,
     heroId: number,
     type: "zhu" | "fu",
-    win: boolean
+    win: boolean,
+    isTop4: boolean
 ) {
     const item = race[raceId - 1];
     if (type === "zhu") {
         win ? item.zhuSheng++ : item.zhuBai++;
+        if (isTop4) {
+            win ? item.top4ZhuSheng++ : item.top4ZhuBai++;
+            addHeroResult(item.heroZhuTop4, heroId, win);
+        }
         addHeroResult(item.heroZhu, heroId, win);
     } else {
         win ? item.fuSheng++ : item.fuBai++;
+        if (isTop4) {
+            win ? item.top4FuSheng++ : item.top4FuBai++;
+            addHeroResult(item.heroFuTop4, heroId, win);
+        }
         addHeroResult(item.heroFu, heroId, win);
     }
 }
@@ -161,6 +224,44 @@ function toggleExpand(id: number) {
     expandedId.value = expandedId.value === id ? null : id;
 }
 
+function sortMark(key: SortKey) {
+    if (sortKey.value !== key) return "";
+    return sortDesc.value ? "↓" : "↑";
+}
+
+function sortValue(race: any, key: SortKey) {
+    if (key === "total") return race._totalRate;
+    if (key === "top4") return race._top4Rate;
+    if (key === "zhu") return race._zhuRate;
+    return race._fuRate;
+}
+
+function gameCount(race: any, key: SortKey) {
+    if (key === "total") return race.totalSheng + race.totalBai;
+    if (key === "top4") return race.top4Sheng + race.top4Bai;
+    if (key === "zhu") return race.zhuSheng + race.zhuBai;
+    return race.fuSheng + race.fuBai;
+}
+
+function applySort() {
+    const dir = sortDesc.value ? -1 : 1;
+    data.value = [...data.value].sort((a: any, b: any) => {
+        const diff = sortValue(a, sortKey.value) - sortValue(b, sortKey.value);
+        if (diff) return diff * dir;
+        return (gameCount(b, sortKey.value) - gameCount(a, sortKey.value)) * (sortDesc.value ? 1 : -1);
+    });
+}
+
+function toggleSort(key: SortKey) {
+    if (sortKey.value === key) {
+        sortDesc.value = !sortDesc.value;
+    } else {
+        sortKey.value = key;
+        sortDesc.value = true;
+    }
+    applySort();
+}
+
 function getList() {
     tableLoading.value = true;
     try {
@@ -170,6 +271,8 @@ function getList() {
             (e: any) => Math.floor(e.no / 10000) === gt && e.no % 100 >= 1 && e.no % 100 <= 8
         );
         for (let i = 0; i < matchList.length; i++) {
+            const round = matchList[i].no % 100;
+            const isTop4 = round >= 5 && round <= 6;
             for (let j = 0; j < matchList[i].shengfuList.length; j++) {
                 const n = matchList[i].shengfuList[j];
                 if (n != 1 && n != 2) continue;
@@ -177,15 +280,15 @@ function getList() {
                 const bHero: any = heroTable.find((e: any) => e.id == matchList[i].BInfo.hero[j % 4]);
                 if (!aHero || !bHero) continue;
                 if (n == 1) {
-                    addResult(raceData, aHero.zhu, aHero.id, "zhu", true);
-                    addResult(raceData, bHero.zhu, bHero.id, "zhu", false);
-                    addResult(raceData, aHero.fu, aHero.id, "fu", true);
-                    addResult(raceData, bHero.fu, bHero.id, "fu", false);
+                    addResult(raceData, aHero.zhu, aHero.id, "zhu", true, isTop4);
+                    addResult(raceData, bHero.zhu, bHero.id, "zhu", false, isTop4);
+                    addResult(raceData, aHero.fu, aHero.id, "fu", true, isTop4);
+                    addResult(raceData, bHero.fu, bHero.id, "fu", false, isTop4);
                 } else {
-                    addResult(raceData, aHero.zhu, aHero.id, "zhu", false);
-                    addResult(raceData, bHero.zhu, bHero.id, "zhu", true);
-                    addResult(raceData, aHero.fu, aHero.id, "fu", false);
-                    addResult(raceData, bHero.fu, bHero.id, "fu", true);
+                    addResult(raceData, aHero.zhu, aHero.id, "zhu", false, isTop4);
+                    addResult(raceData, bHero.zhu, bHero.id, "zhu", true, isTop4);
+                    addResult(raceData, aHero.fu, aHero.id, "fu", false, isTop4);
+                    addResult(raceData, bHero.fu, bHero.id, "fu", true, isTop4);
                 }
             }
         }
@@ -196,6 +299,11 @@ function getList() {
                 const totalSheng = e.zhuSheng + e.fuSheng;
                 const totalBai = e.zhuBai + e.fuBai;
                 const total = formatRate(totalSheng, totalBai);
+                const top4Zhu = formatRate(e.top4ZhuSheng, e.top4ZhuBai);
+                const top4Fu = formatRate(e.top4FuSheng, e.top4FuBai);
+                const top4Sheng = e.top4ZhuSheng + e.top4FuSheng;
+                const top4Bai = e.top4ZhuBai + e.top4FuBai;
+                const top4 = formatRate(top4Sheng, top4Bai);
                 return {
                     ...e,
                     zhuRate: zhu.text,
@@ -204,11 +312,21 @@ function getList() {
                     totalBai,
                     totalRate: total.text,
                     _totalRate: total.rate,
+                    _zhuRate: zhu.rate,
+                    _fuRate: fu.rate,
+                    _top4Rate: top4Sheng + top4Bai ? top4.rate : -1,
+                    top4Sheng,
+                    top4Bai,
+                    top4Rate: top4Sheng + top4Bai ? top4.text : "-",
+                    top4ZhuRate: e.top4ZhuSheng + e.top4ZhuBai ? top4Zhu.text : "-",
+                    top4FuRate: e.top4FuSheng + e.top4FuBai ? top4Fu.text : "-",
                     heroListZhu: toHeroList(e.heroZhu),
-                    heroListFu: toHeroList(e.heroFu)
+                    heroListFu: toHeroList(e.heroFu),
+                    heroListZhuTop4: toHeroList(e.heroZhuTop4),
+                    heroListFuTop4: toHeroList(e.heroFuTop4)
                 };
-            })
-            .sort((a: any, b: any) => b._totalRate - a._totalRate || b.totalSheng + b.totalBai - (a.totalSheng + a.totalBai));
+            });
+        applySort();
     } finally {
         tableLoading.value = false;
     }
@@ -281,7 +399,7 @@ onMounted(() => {
 
 .list-head {
     display: grid;
-    grid-template-columns: 72px 1fr 1fr 1fr;
+    grid-template-columns: 64px 1fr 1fr 0.9fr 0.9fr;
     align-items: center;
     gap: 8px;
     padding: 8px 14px;
@@ -296,6 +414,27 @@ onMounted(() => {
         font-weight: 700;
         color: #374151;
     }
+}
+
+.sort-head {
+    appearance: none;
+    border: none;
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+}
+
+.sort-mark {
+    min-width: 10px;
+    font-size: 11px;
+    color: #2563eb;
 }
 
 .type-tag {
@@ -349,7 +488,7 @@ onMounted(() => {
 
 .race-summary {
     display: grid;
-    grid-template-columns: 72px 1fr 1fr 1fr;
+    grid-template-columns: 64px 1fr 1fr 0.9fr 0.9fr;
     align-items: center;
     gap: 8px;
     padding: 12px 14px;
@@ -408,12 +547,43 @@ onMounted(() => {
     white-space: nowrap;
 }
 
+.rate-sub--top4 {
+    color: #64748b;
+}
+
 .race-heroes {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0;
+    display: flex;
+    flex-direction: column;
     border-top: 1px solid #f0f2f5;
     background: #fafbfc;
+}
+
+.hero-scope {
+    order: 2;
+
+    &--first {
+        order: 1;
+    }
+
+    & + .hero-scope {
+        border-top: 1px solid #f0f2f5;
+    }
+}
+
+.hero-scope-title {
+    padding: 10px 14px 0;
+    font-size: 12px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.hero-scope--top4 .hero-scope-title {
+    color: #1d4ed8;
+}
+
+.hero-scope-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
 }
 
 .hero-group {
@@ -489,13 +659,13 @@ onMounted(() => {
     }
 
     .list-head {
-        grid-template-columns: 96px 1fr 1fr 1fr;
+        grid-template-columns: 88px 1fr 1fr 1fr 1fr;
         padding: 8px 16px;
         font-size: 13px;
     }
 
     .race-summary {
-        grid-template-columns: 96px 1fr 1fr 1fr;
+        grid-template-columns: 88px 1fr 1fr 1fr 1fr;
         padding: 14px 16px;
     }
 

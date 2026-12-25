@@ -193,12 +193,18 @@ function showModal(record: any) {
 async function load() {
     tableLoading.value = true;
     try {
-        const [heroRes, cardsRes] = await Promise.all([getHeroList(), getFrequencyCardsAll()]);
-        if (heroRes.status == 200) {
-            originalData.value = heroRes.data.data || [];
+        const { heroTable } = await import("@/data/heroData/index");
+        const [heroRes, cardsRes] = await Promise.allSettled([getHeroList(), getFrequencyCardsAll()]);
+        const agentMap = new Map<number, unknown>();
+        if (heroRes.status === "fulfilled" && heroRes.value.status == 200 && Array.isArray(heroRes.value.data.data)) {
+            for (const item of heroRes.value.data.data) agentMap.set(Number(item.id), item.agent);
         }
-        if (cardsRes.data.code == 200) {
-            cardsData.value = cardsRes.data.data || [];
+        originalData.value = (heroTable as any[]).map((item) => ({
+            ...item,
+            agent: agentMap.has(item.id) ? agentMap.get(item.id) : item.agent
+        }));
+        if (cardsRes.status === "fulfilled" && cardsRes.value.data.code == 200) {
+            cardsData.value = cardsRes.value.data.data || [];
         }
         applyFilter();
     } catch {

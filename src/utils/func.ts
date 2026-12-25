@@ -29,10 +29,6 @@ export function formatDate2(date: Date | string | number) {
   return `${year}-${month}-${day}`;
 }
 
-export function getNowDate() {
-  return formatDate2(new Date());
-}
-
 function optionsFrom<T extends string | number>(
   items: Array<[string, T]>
 ): Option<T>[] {
@@ -48,8 +44,6 @@ export const zhenyinList = [
   "蛮石旷野",
   "冬神使徒"
 ];
-
-export const qualityList = ["白", "蓝", "紫", "橙"];
 
 export const cardZhenyinList: Option[] = [
   { label: "全部", value: "" },
@@ -74,15 +68,6 @@ export const shenqiQualityList: Option[] = [
 export const costList: Option[] = [
   { label: "全部", value: "" },
   ...Array.from({ length: 10 }, (_, i) => ({ label: `${i}费`, value: i }))
-];
-
-/** 费用从高到低 */
-export const costList2: Option[] = [
-  { label: "全部", value: "" },
-  ...Array.from({ length: 10 }, (_, i) => {
-    const v = 9 - i;
-    return { label: `${v}费`, value: v };
-  })
 ];
 
 export const typeList: Option[] = [
@@ -117,57 +102,6 @@ export const shengfuSelect = optionsFrom([
   ["战败（无效）", 4]
 ]);
 
-/** 原始卡牌数据转换（本地脚本/导入用） */
-export function getShenqiList(data: any[]) {
-  return data.map((item) => ({
-    name: item.name,
-    zhenyin: 7,
-    quality: qualityList.findIndex((q) => q == item.quality),
-    type: item.type,
-    img: item.img,
-    data: item.data.map((row: any[]) => ({ effect: row[0] }))
-  }));
-}
-
-export function getHeroList(data: any[]) {
-  return data.map((item) => ({
-    name: item.name,
-    zhu: zhenyinList.findIndex((z) => z == item.zhu) + 1,
-    fu: zhenyinList.findIndex((z) => z == item.fu) + 1,
-    quality: qualityList.findIndex((q) => q == item.quality) + 1,
-    skillName: item.skillName,
-    img: item.img,
-    data: item.data.map((row: any[]) => ({ effect: row[0] }))
-  }));
-}
-
-export const qingshuBase2 = {
-  backgroundTitle: "(1)游戏背景：",
-  background:
-    "每位玩家都将扮演公主的追求者，游戏目的是成为最后一个被淘汰者，这样便可以将自己的情书送给公主，从而获得一颗公主的爱心。 当爱心达到一定数量时，你便可以迎娶公主，走向人生巅峰。",
-  roleTitle: "(2)游戏角色：",
-  roleIntroduce: [
-    "1.（侍卫）：共5张。指定一名玩家猜出其一张名字不是侍卫的卡，如果该名玩家持有这张卡，则他淘汰出局。",
-    "2.（牧师）：共2张。查看另一名玩家的手牌。",
-    "3.（男爵）：共2张。选择另一名玩家，与其比较手牌点数大小，较小者淘汰出局。",
-    "4.（侍女）：共2张。直到你的下一个回合，忽略其他玩家的卡牌对你的影响。",
-    "5.（王子）：共2张。选择场上一名还在游戏中的玩家，被指定的玩家弃掉手牌，然后摸一张新的牌。",
-    "6.（国王）：共1张。将你手上的卡与你选择的另一名玩家交换。",
-    "7.（女伯爵）：共1张。如果你手上有女伯爵并且有着国王或者王子的时候，你必须弃置女伯爵。",
-    "8.（公主）：共1张。如果你弃置或者打出这张牌，你将直接淘汰出局。"
-  ],
-  role: [
-    { id: 1, name: "侍卫" },
-    { id: 2, name: "牧师" },
-    { id: 3, name: "男爵" },
-    { id: 4, name: "侍女" },
-    { id: 5, name: "王子" },
-    { id: 6, name: "国王" },
-    { id: 7, name: "女伯爵" },
-    { id: 8, name: "公主" }
-  ]
-};
-
 export const qingshuBase = {
   backgroundTitle: "(1)游戏背景：",
   background:
@@ -194,27 +128,6 @@ export const qingshuBase = {
     { id: 8, name: "永夜女王" }
   ]
 };
-
-export function calculateCarsRatio(grade: { grade: string }[]) {
-  const counts = [0, 0, 0, 0, 0, 0, 0]; // d..ss mapped by grade 0..6
-  for (const e of grade) {
-    const g = JSON.parse(e.grade)[0] as number;
-    if (g >= 0 && g <= 6) counts[g]++;
-  }
-  const pct = (v: number) => `${(v / 6.35).toFixed(2)}%`;
-  return {
-    d: pct(counts[0]),
-    c: pct(counts[1]),
-    b: pct(counts[2]),
-    a: pct(counts[3]),
-    aa: pct(counts[4]),
-    s: pct(counts[5]),
-    ss: pct(counts[6])
-  };
-}
-
-export const tabList1 = ["护甲", "回血", "洞察", "传承", "践踏", "先攻", "禁疗", "磐龙", "协战", "穿透", "冰封", "迟缓", "守军", "神佑", "魔免", "魂歌", "隐形", "连击", "亡语", "沉默", "魔防", "跳费", "压费", "召唤"
-];
 
 /** 筛选标签（value 从 1 起） */
 export const tabList: Option<number>[] = ["护甲", "回血", "洞察", "传承", "践踏", "先攻", "禁疗", "磐龙", "协战", "穿透", "冰封", "迟缓", "守军", "神佑", "魔免", "魂歌", "隐形", "连击", "亡语", "沉默", "魔防", "压费", "跳费", "召唤", "过牌", "机制"].map((label, i) => ({ label, value: i + 1 }));

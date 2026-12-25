@@ -39,9 +39,23 @@
             <div class="row">
                 <div class="label">效果描述</div>
                 <div class="value">
-                    <div class="effect">{{ currentEffect }}</div>
+                    <div class="effect">
+                        <template v-for="(part, i) in effectParts" :key="'e-' + i">
+                            <a v-if="part.link" href="javascript:;" class="summon-link"
+                                @click.prevent="openSummon(part)">{{ part.text }}</a>
+                            <template v-else>{{ part.text }}</template>
+                        </template>
+                    </div>
                 </div>
             </div>
+            <a-modal v-model:open="summonVisible" destroyOnClose title="召唤详情" :maskClosable="false"
+                :width="isNarrow ? '92%' : 520" centered :zIndex="1100 + summonStack">
+                <DetailCard v-if="summonVisible && summonDetail" :detailData="summonDetail" :level="summonLevel"
+                    :hideGrade="true" :enableSummons="true" />
+                <template #footer>
+                    <a-button @click="summonVisible = false">关闭</a-button>
+                </template>
+            </a-modal>
             <div class="row row--last">
                 <div class="label">英雄品质</div>
                 <div class="value">
@@ -55,25 +69,111 @@
 </template>
 
 <script lang="ts" setup>
-import { ref, computed, watch } from "vue";
+import { ref, computed, watch, onMounted, onBeforeUnmount, defineAsyncComponent } from "vue";
 import { zhenyinList } from "@/utils/func";
+
+const DetailCard = defineAsyncComponent(() => import("./detailCard.vue"));
+const IMG_PREFIX = import.meta.env.VITE_APP_BASE_URL + "cardImg";
+let cardMapPromise: Promise<Map<number, any>> | null = null;
+
+function loadCardMap() {
+    if (!cardMapPromise) {
+        cardMapPromise = import("@/data/cardData/card_new").then((mod: any) => {
+            const list = mod.default ?? mod;
+            const map = new Map<number, any>();
+            if (Array.isArray(list)) {
+                for (const card of list) map.set(Number(card.id), card);
+            }
+            return map;
+        });
+    }
+    return cardMapPromise;
+}
 
 const prop = defineProps<{
     detailData: any;
 }>();
-
+const isNarrow = ref(typeof window !== "undefined" ? window.innerWidth < 576 : false);
 const nowlevel = ref(14);
 const maxLevel = computed(() => {
     const len = prop.detailData?.data?.length || 0;
     return Math.max(len - 1, 0);
 });
-
-const currentEffect = computed(() => {
+const currentLevelData = computed(() => {
     const list = prop.detailData?.data;
-    if (!list?.length) return "-";
-    const item = list[Math.min(nowlevel.value, list.length - 1)];
-    return item?.effect || "-";
+    if (!list?.length) return null;
+    return list[Math.min(nowlevel.value, list.length - 1)];
 });
+type EffectPart = { text: string; link?: boolean; id?: number; lv?: number };
+function parseEffectParts(effect: string, summons: any[]): EffectPart[] {
+    const parts: EffectPart[] = [];
+    const re = /【([^】]+)】/g;
+    let last = 0;
+    let summonIdx = 0;
+    let lastSummon: any = null;
+    let match: RegExpExecArray | null;
+    while ((match = re.exec(effect))) {
+        if (match.index > last) parts.push({ text: effect.slice(last, match.index) });
+        const inner = match[1];
+        if (inner.includes("-lv")) {
+            const lvFromText = Number((inner.match(/-lv(\d+)/) || [])[1]);
+            let summon = summons[summonIdx];
+            if (Array.isArray(summon) && summon.length === 1 && Array.isArray(summon[0])) summon = summon[0];
+            if (Array.isArray(summon) && summon.length >= 2 && !Array.isArray(summon[0])) {
+                lastSummon = summon;
+                summonIdx++;
+            } else if (Array.isArray(lastSummon) && lastSummon.length >= 2 && Number(lastSummon[1]) === lvFromText) {
+                summon = lastSummon;
+            }
+            if (Array.isArray(summon) && summon.length >= 2) {
+                parts.push({
+                    text: match[0],
+                    link: true,
+                    id: Number(summon[0]),
+                    lv: Number(summon[1])
+                });
+            } else {
+                parts.push({ text: match[0] });
+            }
+        } else {
+            parts.push({ text: match[0] });
+        }
+        last = match.index + match[0].length;
+    }
+    if (last < effect.length) parts.push({ text: effect.slice(last) });
+    return parts.length ? parts : [{ text: effect }];
+}
+const effectParts = computed<EffectPart[]>(() => {
+    const item = currentLevelData.value;
+    const effect = String(item?.effect || item || "-");
+    const summons = Array.isArray(item?.summons) ? item.summons : [];
+    return parseEffectParts(effect, summons);
+});
+const summonVisible = ref(false);
+const summonDetail = ref<any>(null);
+const summonLevel = ref<number | undefined>(undefined);
+const summonStack = ref(0);
+
+async function openSummon(part: EffectPart) {
+    if (!part.link || part.id == null) return;
+    const map = await loadCardMap();
+    const card = map.get(Number(part.id));
+    if (!card) return;
+    summonDetail.value = {
+        id: card.id,
+        name: card.name,
+        zhenyin: card.zhenyin,
+        quality: card.quality,
+        cost: card.cost,
+        type: card.type,
+        img: IMG_PREFIX + card.img,
+        grade: "",
+        data: card.data
+    };
+    summonLevel.value = Number(part.lv) || 1;
+    summonStack.value += 1;
+    summonVisible.value = true;
+}
 
 const qualityToneClass = computed(() => {
     const q = Number(prop.detailData.quality);
@@ -83,7 +183,6 @@ const qualityToneClass = computed(() => {
     if (q === 1) return "tone-white";
     return "";
 });
-
 const qualityColorList = [
     { label: "橙色", value: 4, color: "orange" },
     { label: "紫色", value: 3, color: "purple" },
@@ -99,6 +198,10 @@ function getQualityColor(quality: number) {
     return qualityColorList.find((e) => e.value == quality)?.color || "#cccccc";
 }
 
+function onResize() {
+    isNarrow.value = window.innerWidth < 576;
+}
+
 watch(
     () => prop.detailData?.name,
     () => {
@@ -106,6 +209,15 @@ watch(
     },
     { immediate: true }
 );
+
+onMounted(() => {
+    onResize();
+    window.addEventListener("resize", onResize);
+});
+
+onBeforeUnmount(() => {
+    window.removeEventListener("resize", onResize);
+});
 </script>
 
 <style lang="less" scoped>
@@ -219,6 +331,13 @@ watch(
     border: 1px solid var(--line-soft);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
     color: #374151;
+}
+
+.summon-link {
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
 }
 
 .avatar-wrap {

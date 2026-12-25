@@ -578,15 +578,6 @@ export const players: JinzhusaiPlayer[] = roster.map((r) => ({
   data: BRACKET_ROUNDS.map((k) => r.rounds[k]?.results).filter((x): x is number[] => !!x?.length) as MatchSeries[]
 }));
 
-export function getPlayerName(id: number): string {
-  return players[id - 1]?.name || `${id}号选手`;
-}
-
-export function getPlayerZhanli(id: number): number {
-  const v = players[id - 1]?.zhanli;
-  return Number.isFinite(v) ? Number(Number(v).toFixed(2)) : 0;
-}
-
 export type PlayerSlotInfo = {
   id: number;
   name: string;

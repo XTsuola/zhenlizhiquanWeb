@@ -114,7 +114,7 @@
                 <div>对手弃牌：</div>
                 <div
                     style="display: flex;justify-content: flex-start;align-items: center;padding: 8px 0;min-height: 101px;width: 100%;flex-wrap: wrap;margin-bottom: 20px;">
-                    <div class="cardBox" v-for="(item, index) in yourDisCards">
+                    <div class="cardBox" v-for="(item, _) in yourDisCards">
                         <img v-if="item == 1" :src="img1" />
                         <img v-if="item == 2" :src="img2" />
                         <img v-if="item == 3" :src="img3" />
@@ -382,10 +382,6 @@ onBeforeUnmount(() => {
         right: 5px;
         bottom: 5px;
     }
-}
-
-.bold {
-    font-weight: bold;
 }
 
 .bottom8 {

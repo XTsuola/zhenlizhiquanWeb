@@ -1,7 +1,4 @@
 /** 英雄评测分数：1 白 · 2 蓝 · 3 紫 · 4 橙 · 5 红 */
-export const HERO_SCORE_MIN = 1;
-export const HERO_SCORE_MAX = 5;
-
 export type HeroScore = 1 | 2 | 3 | 4 | 5;
 
 export const SCORE_COLORS: Record<HeroScore, string> = {

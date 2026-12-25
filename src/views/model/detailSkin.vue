@@ -10,7 +10,7 @@
         <div class="detail-body">
             <div class="row">
                 <div class="label">种族</div>
-                <div class="value">{{ zhenyinList[prop.detailData.zhenyin - 1] || "-" }}</div>
+                <div class="value">{{ zhenyinList[(card?.zhenyin || 0) - 1] || "-" }}</div>
             </div>
             <div class="row">
                 <div class="label">星级</div>
@@ -30,15 +30,23 @@
                 </div>
             </div>
             <div class="row">
-                <div class="label">属性</div>
+                <div class="label">攻击</div>
                 <div class="value">
-                    <span class="strong">{{ prop.detailData.shuxing || "-" }}</span>
+                    <span v-if="isSpell">/</span>
+                    <span v-else class="strong strong--atk">{{ cardAttack }}</span>
+                </div>
+            </div>
+            <div class="row">
+                <div class="label">生命</div>
+                <div class="value">
+                    <span v-if="isSpell">/</span>
+                    <span v-else class="strong strong--hp">{{ cardLife }}</span>
                 </div>
             </div>
             <div class="row">
                 <div class="label">原始效果</div>
                 <div class="value">
-                    <div class="effect">{{ prop.detailData.origin || "-" }}</div>
+                    <div class="effect">{{ cardEffect }}</div>
                 </div>
             </div>
             <div class="row">
@@ -50,7 +58,7 @@
             <div class="row">
                 <div class="label">卡牌费用</div>
                 <div class="value">
-                    <span class="strong strong--atk">{{ prop.detailData.cost }}</span>
+                    <span class="strong strong--atk">{{ card?.cost ?? "-" }}</span>
                     <span class="unit">费</span>
                 </div>
             </div>
@@ -71,18 +79,45 @@ import { zhenyinList } from "@/utils/func";
 const prop = defineProps<{
     detailData: any;
 }>();
-const nowlevel = ref(4);
-const maxLevel = computed(() => Math.max((prop.detailData?.effect?.length || 1) - 1, 0));
+const nowlevel = ref(0);
+const card = ref<any>(null);
+const maxLevel = computed(() => Math.max((prop.detailData?.data?.length || 1) - 1, 0));
 const currentEffect = computed(() => {
-    const list = prop.detailData?.effect;
+    const list = prop.detailData?.data;
     if (!list?.length) return "-";
-    return list[Math.min(nowlevel.value, list.length - 1)] || "-";
+    const item = list[Math.min(nowlevel.value, list.length - 1)];
+    return item?.effect || "-";
+});
+const cardLevel = computed(() => {
+    const list = card.value?.data;
+    if (!list?.length) return null;
+    return list[list.length - 1];
+});
+const cardEffect = computed(() => cardLevel.value?.effect || "-");
+const cardAttack = computed(() => cardLevel.value?.attack ?? "-");
+const cardLife = computed(() => cardLevel.value?.life ?? "-");
+const isSpell = computed(() => {
+    const type = card.value?.type;
+    if (type == 2 || type == 3 || type == 4) return true;
+    return Number(cardAttack.value) === 0 && Number(cardLife.value) === 0;
 });
 
+async function loadCard() {
+    const cardId = prop.detailData?.cardId;
+    if (cardId == null) {
+        card.value = null;
+        return;
+    }
+    const mod = await import("@/data/cardData/card_new");
+    const list = (mod as any).default ?? mod;
+    card.value = Array.isArray(list) ? list.find((item: any) => item.id == cardId) || null : null;
+}
+
 watch(
-    () => prop.detailData?.name,
+    () => [prop.detailData?.cardId, prop.detailData?.data],
     () => {
-        nowlevel.value = Math.min(4, maxLevel.value);
+        nowlevel.value = maxLevel.value;
+        loadCard();
     },
     { immediate: true }
 );
@@ -179,6 +214,10 @@ watch(
 
     &--atk {
         color: #4f9bc4;
+    }
+
+    &--hp {
+        color: #e06b7a;
     }
 }
 

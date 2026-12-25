@@ -21,7 +21,10 @@
             </div>
             <div class="row">
                 <div class="label">消耗</div>
-                <div class="value">{{ prop.detailData.cost }}</div>
+                <div class="value value--stack">
+                    <span>{{ prop.detailData.cost }}</span>
+                    <span v-if="costChanged" class="before-line">调整前 {{ prop.compareData.cost }}</span>
+                </div>
             </div>
             <div class="row">
                 <div class="label">图片</div>
@@ -33,41 +36,70 @@
             </div>
             <div class="row">
                 <div class="label">攻击</div>
-                <div class="value">
+                <div class="value value--stack">
                     <span v-if="isSpell">/</span>
                     <span v-else class="strong strong--atk">{{ currentData?.attack ?? "-" }}</span>
+                    <span v-if="attackChanged" class="before-line">调整前 {{ oldCurrentData?.attack ?? "-" }}</span>
                 </div>
             </div>
             <div class="row">
                 <div class="label">生命</div>
-                <div class="value">
+                <div class="value value--stack">
                     <span v-if="isSpell">/</span>
                     <span v-else class="strong strong--hp">{{ currentData?.life ?? "-" }}</span>
+                    <span v-if="lifeChanged" class="before-line">调整前 {{ oldCurrentData?.life ?? "-" }}</span>
                 </div>
             </div>
             <div class="row">
                 <div class="label">效果描述</div>
-                <div class="value">
-                    <div class="effect">{{ currentData?.effect || "-" }}</div>
+                <div class="value value--stack">
+                    <div class="effect">
+                        <template v-for="(part, i) in effectParts" :key="'e-' + i">
+                            <a v-if="part.link" href="javascript:;" class="summon-link"
+                                @click.prevent="openSummon(part)">{{ part.text }}</a>
+                            <template v-else>{{ part.text }}</template>
+                        </template>
+                    </div>
+                    <div v-if="effectChanged" class="effect effect--before">
+                        <span class="before-tag">调整前</span>
+                        {{ oldCurrentData?.effect || "-" }}
+                    </div>
                 </div>
             </div>
+            <a-modal v-model:open="summonVisible" destroyOnClose title="召唤详情" :maskClosable="false"
+                :width="isNarrow ? '92%' : 520" centered :zIndex="1100 + summonStack">
+                <DetailCard v-if="summonVisible && summonDetail" :detailData="summonDetail" :level="summonLevel"
+                    :hideGrade="true" :enableSummons="prop.enableSummons" />
+                <template #footer>
+                    <a-button @click="summonVisible = false">关闭</a-button>
+                </template>
+            </a-modal>
             <div v-if="relatedSkins.length" class="row">
                 <div class="label">皮肤效果</div>
                 <div class="value">
                     <div class="skin-list">
                         <div v-for="(value, i) in relatedSkins" :key="value.name + i" class="skin-item">
                             <span class="skin-name">【{{ value.name }}】</span>
-                            <span class="skin-effect">{{ value.effect?.at?.(-1) ?? value.effect }}</span>
+                            <span class="skin-effect">
+                                <template v-for="(part, j) in skinEffectParts(value)" :key="'s-' + i + '-' + j">
+                                    <a v-if="part.link" href="javascript:;" class="summon-link"
+                                        @click.prevent="openSummon(part)">{{ part.text }}</a>
+                                    <template v-else>{{ part.text }}</template>
+                                </template>
+                            </span>
                         </div>
                     </div>
                 </div>
             </div>
             <div class="row">
                 <div class="label">卡牌品质</div>
-                <div class="value">
+                <div class="value value--stack">
                     <a-tag :color="getQualityColor(prop.detailData.quality)">
                         {{ getQualityName(prop.detailData.quality) }}
                     </a-tag>
+                    <span v-if="qualityChanged" class="before-line">
+                        调整前 {{ getQualityName(prop.compareData.quality) }}
+                    </span>
                 </div>
             </div>
             <div v-if="!shouldHideGrade" class="row" :class="{ 'row--last': showLine <= 1 }">
@@ -103,25 +135,48 @@
 </template>
 
 <script lang="ts" setup>
-import { ref, computed, onMounted, onBeforeUnmount, nextTick } from "vue";
+import { ref, computed, onMounted, onBeforeUnmount, nextTick, defineAsyncComponent } from "vue";
 import { useRoute } from "vue-router";
 import { init } from "echarts";
 import { zhenyinList } from "@/utils/func";
 import { skinData } from "@/data/skinData/skinData";
 
+const DetailCard = defineAsyncComponent(() => import("./detailCard.vue"));
+const IMG_PREFIX = import.meta.env.VITE_APP_BASE_URL + "cardImg";
+let cardMapPromise: Promise<Map<number, any>> | null = null;
+
+function loadCardMap() {
+    if (!cardMapPromise) {
+        cardMapPromise = import("@/data/cardData/card_new").then((mod: any) => {
+            const list = mod.default ?? mod;
+            const map = new Map<number, any>();
+            if (Array.isArray(list)) {
+                for (const card of list) map.set(Number(card.id), card);
+            }
+            return map;
+        });
+    }
+    return cardMapPromise;
+}
+
 const route = useRoute();
 const prop = defineProps({
     detailData: { type: Object, required: true },
+    compareData: { type: Object, default: null },
     level: { type: Number, default: undefined },
     /** 为 true 时隐藏卡牌评级（提升曲线仍可用） */
-    hideGrade: { type: Boolean, default: false }
+    hideGrade: { type: Boolean, default: false },
+    enableSummons: { type: Boolean, default: false }
 });
+const isNarrow = ref(typeof window !== "undefined" ? window.innerWidth < 576 : false);
 /** 卡牌大纲页默认隐藏评级；也可用 hideGrade 强制隐藏 */
 const shouldHideGrade = computed(
     () =>
         prop.hideGrade === true ||
         route.name === "cardOutline" ||
         route.path === "/cardOutline" ||
+        route.name === "cardBalance" ||
+        route.path === "/cardBalance" ||
         route.name === "cardLv26" ||
         route.path === "/cardLv26" ||
         route.name === "zhongzu" ||
@@ -136,9 +191,123 @@ const currentData = computed(() => {
     if (!list?.length) return null;
     return list[Math.min(nowlevel.value, list.length - 1)];
 });
+const oldCurrentData = computed(() => {
+    const list = prop.compareData?.data;
+    if (!list?.length) return null;
+    return list[Math.min(nowlevel.value, list.length - 1)];
+});
+const hasCompare = computed(() => Boolean(prop.compareData));
+const costChanged = computed(
+    () => hasCompare.value && prop.compareData.cost != prop.detailData.cost
+);
+const qualityChanged = computed(
+    () => hasCompare.value && prop.compareData.quality != prop.detailData.quality
+);
+const attackChanged = computed(
+    () =>
+        hasCompare.value &&
+        !isSpell.value &&
+        oldCurrentData.value?.attack != currentData.value?.attack
+);
+const lifeChanged = computed(
+    () =>
+        hasCompare.value &&
+        !isSpell.value &&
+        oldCurrentData.value?.life != currentData.value?.life
+);
+const effectChanged = computed(
+    () =>
+        hasCompare.value &&
+        String(oldCurrentData.value?.effect || "") !== String(currentData.value?.effect || "")
+);
+type EffectPart = { text: string; link?: boolean; id?: number; lv?: number };
+function parseEffectParts(effect: string, summons: any[], enabled: boolean): EffectPart[] {
+    if (!enabled) return [{ text: effect }];
+    const parts: EffectPart[] = [];
+    const re = /【([^】]+)】/g;
+    let last = 0;
+    let summonIdx = 0;
+    let lastSummon: any = null;
+    let match: RegExpExecArray | null;
+    while ((match = re.exec(effect))) {
+        if (match.index > last) parts.push({ text: effect.slice(last, match.index) });
+        const inner = match[1];
+        if (inner.includes("-lv")) {
+            const lvFromText = Number((inner.match(/-lv(\d+)/) || [])[1]);
+            let summon = summons[summonIdx];
+            if (Array.isArray(summon) && summon.length === 1 && Array.isArray(summon[0])) summon = summon[0];
+            if (Array.isArray(summon) && summon.length >= 2 && !Array.isArray(summon[0])) {
+                lastSummon = summon;
+                summonIdx++;
+            } else if (Array.isArray(lastSummon) && lastSummon.length >= 2 && Number(lastSummon[1]) === lvFromText) {
+                summon = lastSummon;
+            }
+            if (Array.isArray(summon) && summon.length >= 2) {
+                parts.push({
+                    text: match[0],
+                    link: true,
+                    id: Number(summon[0]),
+                    lv: Number(summon[1])
+                });
+            } else {
+                parts.push({ text: match[0] });
+            }
+        } else {
+            parts.push({ text: match[0] });
+        }
+        last = match.index + match[0].length;
+    }
+    if (last < effect.length) parts.push({ text: effect.slice(last) });
+    return parts.length ? parts : [{ text: effect }];
+}
+const effectParts = computed<EffectPart[]>(() => {
+    const effect = String(currentData.value?.effect || "-");
+    const summons = Array.isArray(currentData.value?.summons) ? currentData.value.summons : [];
+    return parseEffectParts(effect, summons, prop.enableSummons);
+});
+const summonVisible = ref(false);
+const summonDetail = ref<any>(null);
+const summonLevel = ref<number | undefined>(undefined);
+const summonStack = ref(0);
+
+async function openSummon(part: EffectPart) {
+    if (!part.link || part.id == null) return;
+    const map = await loadCardMap();
+    const card = map.get(Number(part.id));
+    if (!card) return;
+    summonDetail.value = {
+        id: card.id,
+        name: card.name,
+        zhenyin: card.zhenyin,
+        quality: card.quality,
+        cost: card.cost,
+        type: card.type,
+        img: IMG_PREFIX + card.img,
+        grade: "",
+        data: card.data
+    };
+    summonLevel.value = Number(part.lv) || 1;
+    summonStack.value += 1;
+    summonVisible.value = true;
+}
 const relatedSkins = computed(() =>
     (skinData as any[]).filter((e) => e.cardId == prop.detailData.id)
 );
+
+function skinLevelData(skin: any) {
+    return skin?.data?.at?.(-1) || null;
+}
+function skinEffectText(skin: any) {
+    const last = skinLevelData(skin);
+    if (last?.effect) return last.effect;
+    return skin?.effect?.at?.(-1) ?? skin?.effect ?? "-";
+}
+function skinEffectParts(skin: any) {
+    const last = skinLevelData(skin);
+    const effect = String(last?.effect || skinEffectText(skin) || "-");
+    const summons = Array.isArray(last?.summons) ? last.summons : [];
+    return parseEffectParts(effect, summons, prop.enableSummons);
+}
 const qualityToneClass = computed(() => {
     const q = Number(prop.detailData.quality);
     if (q === 4) return "tone-orange";
@@ -344,6 +513,30 @@ onBeforeUnmount(() => {
         gap: 8px;
         flex-wrap: wrap;
     }
+
+    &--stack {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+}
+
+.before-line {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.4;
+}
+
+.before-tag {
+    display: inline-block;
+    margin-right: 6px;
+    padding: 0 5px;
+    border-radius: 4px;
+    background: #64748b;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 18px;
 }
 
 .strong {
@@ -371,6 +564,18 @@ onBeforeUnmount(() => {
     border: 1px solid var(--line-soft);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
     color: #374151;
+}
+
+.effect--before {
+    background: #f8fafc;
+    color: #64748b;
+}
+
+.summon-link {
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
 }
 
 .skin-list {

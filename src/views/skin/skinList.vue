@@ -44,6 +44,7 @@ const Detail = defineAsyncComponent(() => import("../model/detailSkin.vue"));
 const IMG_PREFIX = import.meta.env.VITE_APP_BASE_URL + "skinImg";
 const tableLoading = ref(false);
 const originalData = ref<any[]>([]);
+const cardMap = ref<Map<number, any>>(new Map());
 const visible = ref(false);
 const data = ref<any[]>([]);
 const isNarrow = ref(window.innerWidth < 576);
@@ -67,13 +68,10 @@ const formState = reactive<{
 });
 const detailData = reactive({
     name: "",
-    zhenyin: "",
     skill: "",
     img: "",
-    shuxing: "",
-    origin: "",
-    effect: "",
-    cost: null as number | null,
+    cardId: null as number | null,
+    data: [] as any[],
     remark: ""
 });
 const columns = [
@@ -86,6 +84,10 @@ function onResize() {
     isNarrow.value = window.innerWidth < 576;
 }
 
+function cardOf(item: any) {
+    return cardMap.value.get(Number(item.cardId));
+}
+
 function getList() {
     let list = originalData.value;
     const name = formState.name.trim();
@@ -93,10 +95,10 @@ function getList() {
         list = list.filter((item) => item.name.includes(name));
     }
     if (formState.cost != null && formState.cost !== ("" as any)) {
-        list = list.filter((item) => item.cost == formState.cost);
+        list = list.filter((item) => cardOf(item)?.cost == formState.cost);
     }
     if (formState.zhenyin != null) {
-        list = list.filter((item) => item.zhenyin == formState.zhenyin);
+        list = list.filter((item) => cardOf(item)?.zhenyin == formState.zhenyin);
     }
     data.value = list.map((item) => ({
         ...item,
@@ -121,13 +123,10 @@ function goBack() {
 
 function showModal(_: number, record: any) {
     detailData.name = record.name;
-    detailData.zhenyin = record.zhenyin;
-    detailData.shuxing = record.shuxing;
-    detailData.origin = record.origin;
+    detailData.cardId = record.cardId;
     detailData.skill = record.skill;
-    detailData.cost = record.cost;
     detailData.img = record.img;
-    detailData.effect = record.effect;
+    detailData.data = record.data;
     detailData.remark = record.remark;
     visible.value = true;
 }
@@ -135,7 +134,16 @@ function showModal(_: number, record: any) {
 async function getOriginalData() {
     tableLoading.value = true;
     try {
-        const { skinData } = await import("@/data/skinData/skinData");
+        const [{ skinData }, cardMod] = await Promise.all([
+            import("@/data/skinData/skinData"),
+            import("@/data/cardData/card_new")
+        ]);
+        const cards = (cardMod as any).default ?? cardMod;
+        const map = new Map<number, any>();
+        if (Array.isArray(cards)) {
+            for (const card of cards) map.set(Number(card.id), card);
+        }
+        cardMap.value = map;
         originalData.value = skinData;
         getList();
     } finally {

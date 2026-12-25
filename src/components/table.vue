@@ -17,6 +17,13 @@
                         <img class="cell-img cell-img--click" :src="record.img" alt=""
                             @click="emits('detail', 3, record)" />
                     </template>
+                    <template v-else-if="column.key === 'name'">
+                        <span class="name-cell">
+                            <span>{{ text }}</span>
+                            <span v-if="record.adjustTag" class="adjust-badge" :class="{ 'adjust-badge--before': record.adjustTag === '调整前' }">{{ record.adjustTag }}</span>
+                            <span v-else-if="record.new" class="adjust-badge">调整</span>
+                        </span>
+                    </template>
                     <template v-else-if="column.key === 'headImg3'">
                         <a-badge :count="record.cardsCount" :number-style="{ backgroundColor: 'skyblue' }" show-zero>
                             <img class="cell-img" :src="record.img" alt="" />
@@ -469,6 +476,31 @@ function formatDiff(now: number, last: number, isRate = false) {
     color: #374151;
 }
 
+.name-cell {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+}
+
+.adjust-badge {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    height: 18px;
+    padding: 0 6px;
+    border-radius: 4px;
+    background: #dc2626;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.adjust-badge--before {
+    background: #64748b;
+}
+
 .tagBg {
     margin: 0;
     color: #ffffff;
@@ -557,6 +589,15 @@ function formatDiff(now: number, last: number, isRate = false) {
     border-bottom-color: #cfd3d8 !important;
 }
 
+:deep(.adjust) {
+    background-color: #fff4d6 !important;
+}
+
+:deep(.adjust > td) {
+    background-color: #fff4d6 !important;
+    border-bottom-color: #f0b429 !important;
+}
+
 :deep(.red) {
     background-color: #fdeaea !important;
 }
@@ -618,6 +659,10 @@ function formatDiff(now: number, last: number, isRate = false) {
 
 :deep(.ant-table-tbody > tr.red:hover > td) {
     background-color: #f9dede !important;
+}
+
+:deep(.ant-table-tbody > tr.adjust:hover > td) {
+    background-color: #ffe7a8 !important;
 }
 
 :deep(.ant-table.ant-table-bordered > .ant-table-container > .ant-table-content > table > thead > tr > th),

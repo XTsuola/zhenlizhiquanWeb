@@ -44,10 +44,12 @@ function readHeroInfo() {
 }
 
 async function buildTable() {
-    const { gradeData } = await import("@/data/z_otherData/gradeData");
+    const mod = await import("@/data/cardData/card_new");
+    const cardData = (mod as any).default ?? mod;
+    const allCards = Array.isArray(cardData) ? cardData : [];
     let list: any[] = [
-        ...gradeData.filter((e: any) => e.zhenyin == heroInfo.zhu),
-        ...gradeData.filter((e: any) => e.zhenyin == heroInfo.fu)
+        ...allCards.filter((e: any) => e.zhenyin == heroInfo.zhu),
+        ...allCards.filter((e: any) => e.zhenyin == heroInfo.fu)
     ].map((e: any) => ({
         name: e.name,
         quality: e.quality,

@@ -1,4 +1,4 @@
-[
+export default [
     {
         "id": 1,
         "name": "小镇民兵",
@@ -11311,7 +11311,7 @@
         "quality": 3,
         "cost": 8,
         "type": 1,
-        "img": "/simangdiguo/rongguangbaolei.jpg",
+        "img": "/simangdiguo/rongguangbilei.jpg",
         "grade": "[1]",
         "tag": "[1,8,13]",
         "data": [
@@ -13168,12 +13168,12 @@
     },
     {
         "id": 100,
-        "name": "学仆-基础型",
+        "name": "学仆-基本型",
         "zhenyin": 2,
         "quality": 1,
         "cost": 0,
         "type": 1,
-        "img": "/yinmizhe/xuepu_jichuxing.jpg",
+        "img": "/yinmizhe/xuepu_jibenxing.jpg",
         "grade": "[1]",
         "tag": "",
         "data": [

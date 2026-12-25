@@ -3,13 +3,6 @@ import { get, post, request } from "../utils/request";
 /** 魔盒通关英雄列表（按次数降序） */
 export const getMoheList = () => get("/mohe/list");
 
-/** 单个英雄通关图 */
-export const getMoheImages = (params: { id?: number; heroKey?: string }) =>
-  get("/mohe/images", params);
-
-/** 手动同步 hero → mohe */
-export const syncMohe = () => post("/mohe/sync");
-
 /** 上传通关阵容图 */
 export const uploadMoheImage = (payload: {
   file: File;

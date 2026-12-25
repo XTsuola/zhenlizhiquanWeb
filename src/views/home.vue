@@ -30,7 +30,6 @@
 </template>
 
 <script lang="ts" setup>
-import { ref } from "vue";
 import { logAdd } from '@/api/log';
 import router from '@/router';
 
@@ -164,10 +163,10 @@ const whereList: WhereItem[] = [{
     bgColor: TOOL_COLORS[3],
     log: "模拟站位"
 }, {
-    name: "比赛统计",
-    url: "/gameMenu",
+    name: "平衡调整",
+    url: "/cardBalance",
     bgColor: TOOL_COLORS[0],
-    log: "比赛统计"
+    log: "平衡调整"
 }, {
     name: "英雄胜率",
     url: "/heroWR",

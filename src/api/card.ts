@@ -10,9 +10,6 @@ export interface UpdateCardTagType {
     tag: number[];
 }
 
-/** 获取单个种族卡牌 */
-export const getCardList = (zhenyin: number) => get("/card/list", { zhenyin }, { timeout: 0 });
-
 /** 获取所有卡牌 */
 export const getAllCardList = () => get("/cardAll/list", undefined, { timeout: 0 });
 

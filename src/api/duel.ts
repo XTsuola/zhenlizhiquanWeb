@@ -93,9 +93,6 @@ export const duelRoomCreate = (data: { userId: string; name?: string }) =>
 export const duelRoomJoin = (data: { userId: string; name?: string; roomId: number }) =>
     post<ApiOk<DuelView>>("/duel/room/join", data);
 
-export const duelRoomDetail = (id: number, userId: string) =>
-    get<ApiOk<DuelView>>("/duel/room/detail", { id, userId });
-
 export const duelPick = (data: { userId: string; roomId: number; faction: FactionId }) =>
     post<ApiOk<DuelView>>("/duel/pick", data);
 

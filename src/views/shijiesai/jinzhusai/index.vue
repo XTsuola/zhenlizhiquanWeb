@@ -6,7 +6,6 @@
                 <p class="subtitle">128 人单败 · 八区：每区 16 人（1–16 … 113–128）</p>
             </div>
             <div class="toolbar-actions">
-                <!-- <a-button size="small" @click="goAdmin">管理后台</a-button> -->
                 <a-button
                     size="small"
                     :type="viewMode === 'roster' ? 'primary' : 'default'"
@@ -1218,27 +1217,6 @@ function isOut(id: number | undefined, roundTitle?: string) {
     return isEliminated(p);
 }
 
-function buildLaterRounds(prevMatchCount: number, fromTitleIdx: number, fromSpan: number): RoundView[] {
-    const rounds: RoundView[] = [];
-    let matchCount = prevMatchCount / 2;
-    let span = fromSpan;
-    let titleIdx = fromTitleIdx;
-    while (matchCount >= 1) {
-        rounds.push({
-            title: ROUND_TITLES[titleIdx] || `第${titleIdx + 1}轮`,
-            matches: Array.from({ length: matchCount }, () => ({
-                a: null,
-                b: null,
-                span
-            }))
-        });
-        matchCount /= 2;
-        span *= 2;
-        titleIdx++;
-    }
-    return rounds;
-}
-
 type ZoneView = {
     key: string;
     label: string;
@@ -1649,10 +1627,6 @@ const rightActiveMatches = computed(() => {
     return rightRounds.value[idx]?.matches || [];
 });
 
-function goAdmin() {
-    router.push("/admin");
-}
-
 function goHome() {
     router.push("/home");
 }
@@ -2025,78 +1999,8 @@ function goHeroWinRate() {
     color: #fde047;
 }
 
-.roster-table .zhanli-heroes,
-.roster-table .result-chips {
+.roster-table .zhanli-heroes {
     margin-top: 0;
-}
-
-.result-chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px;
-}
-
-.result-chip {
-    display: inline-flex;
-    align-items: center;
-    height: 20px;
-    padding: 0 6px;
-    border-radius: 999px;
-    font-size: 11px;
-    font-weight: 800;
-    line-height: 1;
-    background: #e2e8f0;
-    color: #475569;
-}
-
-.result-chip.result-1 {
-    background: #dcfce7;
-    color: #15803d;
-}
-
-.result-chip.result-2 {
-    background: #fee2e2;
-    color: #b91c1c;
-}
-
-.result-chip.result-3 {
-    background: #ecfccb;
-    color: #4d7c0f;
-}
-
-.result-chip.result-4 {
-    background: #ffedd5;
-    color: #c2410c;
-}
-
-.result-chip.result-5 {
-    background: #e2e8f0;
-    color: #64748b;
-}
-
-.roster-table tr.over-yi .result-1 {
-    background: #14532d;
-    color: #86efac;
-}
-
-.roster-table tr.over-yi .result-2 {
-    background: #7f1d1d;
-    color: #fecaca;
-}
-
-.roster-table tr.over-yi .result-3 {
-    background: #3f6212;
-    color: #d9f99d;
-}
-
-.roster-table tr.over-yi .result-4 {
-    background: #7c2d12;
-    color: #fed7aa;
-}
-
-.roster-table tr.over-yi .result-5 {
-    background: #334155;
-    color: #cbd5e1;
 }
 
 .controls {
@@ -2922,12 +2826,6 @@ function goHeroWinRate() {
     width: max-content;
     transform-origin: 0 0;
     overflow: visible;
-}
-
-.quarters-side {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
 }
 
 .half {

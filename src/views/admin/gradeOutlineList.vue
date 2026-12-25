@@ -52,7 +52,7 @@
         </div>
         <a-modal v-model:open="visible" destroyOnClose title="详细信息" :maskClosable="false"
             :width="isNarrow ? '92%' : 520" centered>
-            <Detail v-if="visible" :detailData="detailData" />
+            <Detail v-if="visible" :detailData="detailData" :enableSummons="true" />
             <template #footer>
                 <a-button @click="visible = false">关闭</a-button>
             </template>
@@ -236,8 +236,9 @@ function toggleSort() {
 async function getOriginalData() {
     tableLoading.value = true;
     try {
-        const { gradeData } = await import("@/data/z_otherData/gradeData");
-        originalData.value = gradeData;
+        const mod = await import("@/data/cardData/card_new");
+        const cardData = (mod as any).default ?? mod;
+        originalData.value = Array.isArray(cardData) ? cardData : [];
         getList();
     } finally {
         tableLoading.value = false;

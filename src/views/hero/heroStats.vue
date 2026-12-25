@@ -214,9 +214,13 @@ async function getList() {
     tableLoading.value = true;
     try {
         let list = originalData.value;
-        const res = await getFrequencyCardsAll();
-        if (res.data.code == 200) {
-            cardsData.value = res.data.data;
+        try {
+            const res = await getFrequencyCardsAll();
+            if (res.data.code == 200) {
+                cardsData.value = res.data.data;
+            }
+        } catch {
+            cardsData.value = [];
         }
         const name = formState.name.trim();
         const agent = formState.agent.trim();
@@ -327,10 +331,20 @@ async function saveAgent() {
 async function getOriginalData() {
     tableLoading.value = true;
     try {
-        const res = await getHeroList();
-        if (res.status == 200) {
-            originalData.value = res.data.data;
+        const { heroTable } = await import("@/data/heroData/index");
+        const agentMap = new Map<number, unknown>();
+        try {
+            const res = await getHeroList();
+            if (res.status == 200 && Array.isArray(res.data.data)) {
+                for (const item of res.data.data) agentMap.set(Number(item.id), item.agent);
+            }
+        } catch {
+            // 代理人仍走接口；技能数据以本地 heroTable 为准
         }
+        originalData.value = (heroTable as any[]).map((item) => ({
+            ...item,
+            agent: agentMap.has(item.id) ? agentMap.get(item.id) : item.agent
+        }));
         await getList();
     } finally {
         tableLoading.value = false;
